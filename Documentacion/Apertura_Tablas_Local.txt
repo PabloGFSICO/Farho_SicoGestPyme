@@ -1,0 +1,25 @@
+FORMULARIOS CON APERTURA DE TABLAS LOCAL MODIFICADOS:
+-----------------------------------------------------
+	- frmConsultaHistoricoOF
+	- frmConsultaPedidosPro
+	- frmConsultaRecepciones	
+	- frmHistoricoExpediciones
+	- frmInFacturasClientes	
+	- frmInfAlbaranesVendedor
+	- frmInfClientesFacturar	
+	- frmInfMensualReciclajes
+	- frmInfoResumenFacturacion
+	- frmInforesumenrecibos
+	- frmInfPedidosPro
+	- frmInfReciclaje	
+	- frmInfVentas
+	- frmRemesas
+
+---------------------------------------------------------
+
+PENDIENTE DE LEER AÑOS ANTERIORES:
+	- frmInfPedidosProCartera
+	- frmInfOfertas
+	- frmInfPedidosCli
+	- frmInfPedidosCliCartera
+	- frmInfAlbaranesSinFacturar

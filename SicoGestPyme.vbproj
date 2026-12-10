@@ -1,0 +1,2598 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{E7D59C30-762F-4F74-BD99-CF859FE1FF8B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>SicoGestPyme.My.MyApplication</StartupObject>
+    <RootNamespace>SicoGestPyme</RootNamespace>
+    <AssemblyName>SicoGestPyme</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>4</ApplicationRevision>
+    <ApplicationVersion>1.2.3.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>SicoGestPyme.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>SicoGestPyme.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Sico.TodasResoluciones.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="C1.Win.C1FlexGrid.4, Version=4.6.20112.624, Culture=neutral, PublicKeyToken=79882d576c6336da" />
+    <Reference Include="C1.Win.C1FlexGrid.Classic.4, Version=4.6.20112.624, Culture=neutral, PublicKeyToken=79882d576c6336da, processorArchitecture=MSIL" />
+    <Reference Include="Impinj.OctaneSdk, Version=3.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\OctaneSDK.3.0.0\lib\net461\Impinj.OctaneSdk.dll</HintPath>
+    </Reference>
+    <Reference Include="ImpresionDocumentos, Version=1.0.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Librerias\ImpresionDocumentos.dll</HintPath>
+    </Reference>
+    <Reference Include="ImpresionTickets">
+      <HintPath>..\Librerias\ImpresionTickets.dll</HintPath>
+    </Reference>
+    <Reference Include="LLRP, Version=10.34.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\libltknet-sdk.10.34.0\lib\net461\LLRP.dll</HintPath>
+    </Reference>
+    <Reference Include="LLRP.Impinj, Version=10.34.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\libltknet-sdk.10.34.0\lib\net461\LLRP.Impinj.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\Program Files (x86)\Microsoft Visual Studio 10.0\Visual Studio Tools for Office\PIA\Office12\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic.PowerPacks.Vs, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="NetSpell.SpellChecker">
+      <HintPath>..\Librerias\NetSpell.SpellChecker.dll</HintPath>
+    </Reference>
+    <Reference Include="Opc.Ua.Client">
+      <HintPath>..\Librerias\OPC_Cliente\Opc.Ua.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Opc.Ua.Core">
+      <HintPath>..\Librerias\OPC_Cliente\Opc.Ua.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="PdfSharp">
+      <HintPath>..\Librerias\PdfSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Renci.SshNet, Version=2016.1.0.0, Culture=neutral, PublicKeyToken=1cee9f8bde3db106, processorArchitecture=MSIL">
+      <HintPath>packages\SSH.NET.2016.1.0\lib\net40\Renci.SshNet.dll</HintPath>
+    </Reference>
+    <Reference Include="RFIDImpinjLibSico">
+      <HintPath>..\Librerias462\RFIDImpinjLibSico.dll</HintPath>
+    </Reference>
+    <Reference Include="SicoBBDD, Version=4.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Librerias\SicoBBDD.dll</HintPath>
+    </Reference>
+    <Reference Include="SicoCertificadosV6">
+      <HintPath>..\Librerias\SicoCertificadosV6.dll</HintPath>
+    </Reference>
+    <Reference Include="SicoClases, Version=4.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Librerias\SicoClases.dll</HintPath>
+    </Reference>
+    <Reference Include="SicoClasesNET2013, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Librerias\SicoClasesNET2013.dll</HintPath>
+    </Reference>
+    <Reference Include="SicoDocumental, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Librerias\SicoDocumental.dll</HintPath>
+    </Reference>
+    <Reference Include="SicoLstNet2013, Version=1.0.6339.35001, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Librerias\SicoLstNet2013.dll</HintPath>
+    </Reference>
+    <Reference Include="SicontrolesWindowsNET, Version=4.1.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Librerias\SicontrolesWindowsNET.dll</HintPath>
+    </Reference>
+    <Reference Include="SicoRed, Version=4.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Librerias\SicoRed.dll</HintPath>
+    </Reference>
+    <Reference Include="SicoRichTextBox">
+      <HintPath>..\Librerias\SicoRichTextBox.dll</HintPath>
+    </Reference>
+    <Reference Include="SicoWordEditor">
+      <HintPath>..\Librerias\SicoWordEditor.dll</HintPath>
+    </Reference>
+    <Reference Include="Siemens.UAClientHelper">
+      <HintPath>..\Librerias\OPC_Cliente\Siemens.UAClientHelper.dll</HintPath>
+    </Reference>
+    <Reference Include="SQLHelp">
+      <HintPath>..\Librerias\SQLHelp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IdentityModel" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Speech" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\HerramientasComunesNETSQL\Editor\CoolPreviewControl\CoolPrintPreviewControl.vb">
+      <Link>Editor\CoolPreviewControl\CoolPrintPreviewControl.vb</Link>
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Editor\CoolPreviewControl\CoolPrintPreviewDialog.Designer.vb">
+      <Link>Editor\CoolPreviewControl\CoolPrintPreviewDialog.Designer.vb</Link>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Editor\CoolPreviewControl\CoolPrintPreviewDialog.vb">
+      <Link>Editor\CoolPreviewControl\CoolPrintPreviewDialog.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Editor\CoolPreviewControl\PageImageList.vb">
+      <Link>Editor\CoolPreviewControl\PageImageList.vb</Link>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Editor\EditorClases\clsObjetoE.vb">
+      <Link>Editor\EditorClases\clsObjetoE.vb</Link>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Editor\EditorClases\ClsReglaE.vb">
+      <Link>Editor\EditorClases\ClsReglaE.vb</Link>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Editor\EditorClases\clsVariablesE.vb">
+      <Link>Editor\EditorClases\clsVariablesE.vb</Link>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Editor\EditorModulos\modEditor.vb">
+      <Link>Editor\EditorModulos\modEditor.vb</Link>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Editor\frmEditor.Designer.vb">
+      <Link>Editor\frmEditor.Designer.vb</Link>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Editor\frmEditor.vb">
+      <Link>Editor\frmEditor.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Editor\FrmImprimirMailMerge.Designer.vb">
+      <Link>Editor\FrmImprimirMailMerge.Designer.vb</Link>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Editor\FrmImprimirMailMerge.vb">
+      <Link>Editor\FrmImprimirMailMerge.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmBusquedaSelectivaSQL.designer.vb">
+      <Link>Formularios\frmBusquedaSelectivaSQL.designer.vb</Link>
+      <DependentUpon>frmBusquedaSelectivaSQL.vb</DependentUpon>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmBusquedaSelectivaSQL.vb">
+      <Link>Formularios\frmBusquedaSelectivaSQL.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmBusquedaSQLNotas.designer.vb">
+      <Link>Formularios\frmBusquedaSQLNotas.designer.vb</Link>
+      <DependentUpon>frmBusquedaSQLNotas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmBusquedaSQLNotas.vb">
+      <Link>Formularios\frmBusquedaSQLNotas.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmConfigConexionDatos.designer.vb">
+      <Link>Formularios\frmConfigConexionDatos.designer.vb</Link>
+      <DependentUpon>frmConfigConexionDatos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmConfigConexionDatos.vb">
+      <Link>Formularios\frmConfigConexionDatos.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmConfigListadorMaestros.designer.vb">
+      <Link>Formularios\frmConfigListadorMaestros.designer.vb</Link>
+      <DependentUpon>frmConfigListadorMaestros.vb</DependentUpon>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmConfigListadorMaestros.vb">
+      <Link>Formularios\frmConfigListadorMaestros.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmConfigServicioSQL.designer.vb">
+      <Link>Formularios\frmConfigServicioSQL.designer.vb</Link>
+      <DependentUpon>frmConfigServicioSQL.vb</DependentUpon>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmConfigServicioSQL.vb">
+      <Link>Formularios\frmConfigServicioSQL.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmLicenciaLicx.designer.vb">
+      <Link>Formularios\frmLicenciaLicx.designer.vb</Link>
+      <DependentUpon>frmLicenciaLicx.vb</DependentUpon>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmLicenciaLicx.vb">
+      <Link>Formularios\frmLicenciaLicx.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmListadorMaestros.designer.vb">
+      <Link>Formularios\frmListadorMaestros.designer.vb</Link>
+      <DependentUpon>frmListadorMaestros.vb</DependentUpon>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmListadorMaestros.vb">
+      <Link>Formularios\frmListadorMaestros.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmMessage.designer.vb">
+      <Link>Formularios\frmMessage.designer.vb</Link>
+      <DependentUpon>frmMessage.vb</DependentUpon>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmMessage.vb">
+      <Link>Formularios\frmMessage.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmQuerySQL.designer.vb">
+      <Link>Formularios\frmQuerySQL.designer.vb</Link>
+      <DependentUpon>frmQuerySQL.vb</DependentUpon>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmQuerySQL.vb">
+      <Link>Formularios\frmQuerySQL.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmTablaBuscaSQL.designer.vb">
+      <Link>Formularios\frmTablaBuscaSQL.designer.vb</Link>
+      <DependentUpon>frmTablaBuscaSQL.vb</DependentUpon>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Formularios\frmTablaBuscaSQL.vb">
+      <Link>Formularios\frmTablaBuscaSQL.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Clases\clsOpc.vb" />
+    <Compile Include="Formularios\frmConfigEndPointOPC.designer.vb">
+      <DependentUpon>frmConfigEndPointOPC.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConfigEndPointOPC.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\FrmInfVtasClientes.Designer.vb">
+      <DependentUpon>FrmInfVtasClientes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\FrmInfVtasClientes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmVisorAccionesUsuarios.designer.vb">
+      <DependentUpon>frmVisorAccionesUsuarios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmVisorAccionesUsuarios.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Modulos\ModLopd.vb">
+      <Link>Modulos\ModLopd.vb</Link>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Modulos\modMessage.vb">
+      <Link>Modulos\modMessage.vb</Link>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Modulos\modOCXListadorSQL.vb">
+      <Link>Modulos\modOCXListadorSQL.vb</Link>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Modulos\modRutinasSQL.vb">
+      <Link>Modulos\modRutinasSQL.vb</Link>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\Modulos\modTextos.vb">
+      <Link>Modulos\modTextos.vb</Link>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\SicoEditor\frmeditorsico.designer.vb">
+      <Link>SicoEditor\frmeditorsico.designer.vb</Link>
+      <DependentUpon>frmeditorsico.vb</DependentUpon>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\SicoEditor\frmeditorsico.vb">
+      <Link>SicoEditor\frmeditorsico.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\SicoEditor\frmMergemail.designer.vb">
+      <Link>SicoEditor\frmMergemail.designer.vb</Link>
+      <DependentUpon>frmMergemail.vb</DependentUpon>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\SicoEditor\frmMergemail.vb">
+      <Link>SicoEditor\frmMergemail.vb</Link>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="..\HerramientasComunesNETSQL\SicoEditor\Sicoeditor.vb">
+      <Link>SicoEditor\Sicoeditor.vb</Link>
+    </Compile>
+    <Compile Include="Clases\clsArrayControles.vb" />
+    <Compile Include="Clases\clsColordialog.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Clases\clsNavegaGrid.vb" />
+    <Compile Include="Clases\clsObjetoE.vb" />
+    <Compile Include="Formularios\Copiaseguridad.designer.vb">
+      <DependentUpon>Copiaseguridad.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Copiaseguridad.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmAjusteStockInicial.Designer.vb">
+      <DependentUpon>frmAjusteStockInicial.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmAjusteStockInicial.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmAlbaranesPDF.designer.vb">
+      <DependentUpon>frmAlbaranesPDF.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmAlbaranesPDF.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmAsignacionRecuento.Designer.vb">
+      <DependentUpon>frmAsignacionRecuento.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmAsignacionRecuento.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\FrmBorrarFrasCobradas.Designer.vb">
+      <DependentUpon>FrmBorrarFrasCobradas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\FrmBorrarFrasCobradas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmBorrarRecuentoValidado.Designer.vb">
+      <DependentUpon>frmBorrarRecuentoValidado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmBorrarRecuentoValidado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmBuscaCertificados.Designer.vb">
+      <DependentUpon>frmBuscaCertificados.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmBuscaCertificados.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmBuscaSinNumero.Designer.vb">
+      <DependentUpon>frmBuscaSinNumero.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmBuscaSinNumero.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmBusquedaSQL.Designer.vb">
+      <DependentUpon>frmBusquedaSQL.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmBusquedaSQL.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmBusquedaSQLSiconta.Designer.vb">
+      <DependentUpon>frmBusquedaSQLSiconta.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmBusquedaSQLSiconta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmCompruebaFtras.designer.vb">
+      <DependentUpon>frmCompruebaFtras.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmCompruebaFtras.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConceptosReparaciones.Designer.vb">
+      <DependentUpon>frmConceptosReparaciones.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConceptosReparaciones.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConfigImportacionAmazon.Designer.vb">
+      <DependentUpon>frmConfigImportacionAmazon.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConfigImportacionAmazon.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConfigEtiquetaPComercial.designer.vb">
+      <DependentUpon>frmConfigEtiquetaPComercial.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConfigEtiquetaPComercial.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConsultaHistoricoOF.Designer.vb">
+      <DependentUpon>frmConsultaHistoricoOF.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConsultaHistoricoOF.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmGestionDevProveedor.Designer.vb">
+      <DependentUpon>frmGestionDevProveedor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmGestionDevProveedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmGestionDesechos.Designer.vb">
+      <DependentUpon>frmGestionDesechos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmGestionDesechos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmGestionReparaciones.Designer.vb">
+      <DependentUpon>frmGestionReparaciones.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmGestionReparaciones.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmGestionTransformados.Designer.vb">
+      <DependentUpon>frmGestionTransformados.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmGestionTransformados.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmGestionRechazos.Designer.vb">
+      <DependentUpon>frmGestionRechazos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmGestionRechazos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmAbonoReparacion.designer.vb">
+      <DependentUpon>frmAbonoReparacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmAbonoReparacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfVentas.designer.vb">
+      <DependentUpon>frmInfVentas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfVentas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmNuevaReparacion.designer.vb">
+      <DependentUpon>frmNuevaReparacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmNuevaReparacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmImportacionPedidosAmazon.designer.vb">
+      <DependentUpon>frmImportacionPedidosAmazon.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmImportacionPedidosAmazon.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmPasacobros.Designer.vb">
+      <DependentUpon>frmPasacobros.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmPasacobros.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmPreFacturarExpediciones.designer.vb">
+      <DependentUpon>frmPreFacturarExpediciones.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmPreFacturarExpediciones.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfRecuentosValidados.Designer.vb">
+      <DependentUpon>frmInfRecuentosValidados.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfRecuentosValidados.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmHistoricoExpediciones.designer.vb">
+      <DependentUpon>frmHistoricoExpediciones.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmHistoricoExpediciones.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmDevProveedorManual.designer.vb">
+      <DependentUpon>frmDevProveedorManual.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmDevProveedorManual.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmRecepcionReparacionesRFID.designer.vb">
+      <DependentUpon>frmRecepcionReparacionesRFID.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmRecepcionReparacionesRFID.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmHistoricoReparacionNSerie.designer.vb">
+      <DependentUpon>frmHistoricoReparacionNSerie.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmHistoricoReparacionNSerie.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmTransformacionManual.designer.vb">
+      <DependentUpon>frmTransformacionManual.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmTransformacionManual.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmUltimosTestOK.designer.vb">
+      <DependentUpon>frmUltimosTestOK.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmUltimosTestOK.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmSelecImpresionRFID.Designer.vb">
+      <DependentUpon>frmSelecImpresionRFID.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmSelecImpresionRFID.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConfigEtiquetaEmisores.designer.vb">
+      <DependentUpon>frmConfigEtiquetaEmisores.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConfigEtiquetaEmisores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmEliminarAluminiosAsignados.designer.vb">
+      <DependentUpon>frmEliminarAluminiosAsignados.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmEliminarAluminiosAsignados.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmEmbalaje.designer.vb">
+      <DependentUpon>frmEmbalaje.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmEmbalaje.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConceptosRechazos.Designer.vb">
+      <DependentUpon>frmConceptosRechazos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConceptosRechazos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfConsultaFabricacion.Designer.vb">
+      <DependentUpon>frmInfConsultaFabricacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfConsultaFabricacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfPedidosCli.designer.vb">
+      <DependentUpon>frmInfPedidosCli.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfPedidosCli.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfPedidosCliCartera.designer.vb">
+      <DependentUpon>frmInfPedidosCliCartera.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfPedidosCliCartera.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmExpedicion.Designer.vb">
+      <DependentUpon>frmExpedicion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmExpedicion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmNSeriesCompras.designer.vb">
+      <DependentUpon>frmNSeriesCompras.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmNSeriesCompras.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmSelecNSerie.designer.vb">
+      <DependentUpon>frmSelecNSerie.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmSelecNSerie.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmImportarPedidoCli.designer.vb">
+      <DependentUpon>frmImportarPedidoCli.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmImportarPedidoCli.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmNSeries.designer.vb">
+      <DependentUpon>frmNSeries.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmNSeries.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmRechazoTest.Designer.vb">
+      <DependentUpon>frmRechazoTest.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmRechazoTest.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConfigEtiquetaAluminios.designer.vb">
+      <DependentUpon>frmConfigEtiquetaAluminios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConfigEtiquetaAluminios.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConfigIss.Designer.vb">
+      <DependentUpon>frmConfigIss.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConfigIss.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmPruebasRFID.Designer.vb">
+      <DependentUpon>frmPruebasRFID.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmPruebasRFID.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmImpresionEtiquetasRFID.designer.vb">
+      <DependentUpon>frmImpresionEtiquetasRFID.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmImpresionEtiquetasRFID.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConfigLectorRFID.designer.vb">
+      <DependentUpon>frmConfigLectorRFID.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConfigLectorRFID.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConfigEtiquetaCarenados.designer.vb">
+      <DependentUpon>frmConfigEtiquetaCarenados.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConfigEtiquetaCarenados.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConfigPaseconta.Designer.vb">
+      <DependentUpon>frmConfigPaseconta.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConfigPaseconta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmCreacionOrdenStock.designer.vb">
+      <DependentUpon>frmCreacionOrdenStock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmCreacionOrdenStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmFabricacionCarenado.designer.vb">
+      <DependentUpon>frmFabricacionCarenado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmFabricacionCarenado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmSelecExpedicion.designer.vb">
+      <DependentUpon>frmSelecExpedicion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmSelecExpedicion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmUltimosLeidos.designer.vb">
+      <DependentUpon>frmUltimosLeidos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmUltimosLeidos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmSelecPedidoCliente.designer.vb">
+      <DependentUpon>frmSelecPedidoCliente.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmSelecPedidoCliente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmRechazoManual.designer.vb">
+      <DependentUpon>frmRechazoManual.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmRechazoManual.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmTester.designer.vb">
+      <DependentUpon>frmTester.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmTester.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmPedidoFabricacion.designer.vb">
+      <DependentUpon>frmPedidoFabricacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmPedidoFabricacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmOrdenFabricacion.designer.vb">
+      <DependentUpon>frmOrdenFabricacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmOrdenFabricacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmOrdenesFabricacion.designer.vb">
+      <DependentUpon>frmOrdenesFabricacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmOrdenesFabricacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmFacturaInfAEAT.Designer.vb">
+      <DependentUpon>frmFacturaInfAEAT.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmFacturaInfAEAT.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmFtraReciticativas.Designer.vb">
+      <DependentUpon>frmFtraReciticativas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmFtraReciticativas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInCompasVentas.designer.vb">
+      <DependentUpon>frmInCompasVentas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInCompasVentas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfalbaranessindeta.designer.vb">
+      <DependentUpon>frmInfalbaranessindeta.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfalbaranessindeta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfReciclaje.Designer.vb">
+      <DependentUpon>frmInfReciclaje.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfReciclaje.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfMoviLotes.designer.vb">
+      <DependentUpon>frmInfMoviLotes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfMoviLotes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmPasaalbaranes.designer.vb">
+      <DependentUpon>frmPasaalbaranes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmPasaalbaranes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmCierreAño.designer.vb">
+      <DependentUpon>frmCierreAño.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmCierreAño.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmCompruebareferencias.designer.vb">
+      <DependentUpon>frmCompruebareferencias.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmCompruebareferencias.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConsultaOfertas.Designer.vb">
+      <DependentUpon>frmConsultaOfertas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConsultaOfertas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmBuscaOferta.Designer.vb">
+      <DependentUpon>frmBuscaOferta.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmBuscaOferta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmCalculoRecibos.Designer.vb">
+      <DependentUpon>frmCalculoRecibos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmCalculoRecibos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmCobrosAPlazos.Designer.vb">
+      <DependentUpon>frmCobrosAPlazos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmCobrosAPlazos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmCompruebaAlmacen.designer.vb">
+      <DependentUpon>frmCompruebaAlmacen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmCompruebaAlmacen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConsultaemails.designer.vb">
+      <DependentUpon>frmConsultaemails.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConsultaemails.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConsultaventas.Designer.vb">
+      <DependentUpon>frmConsultaventas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConsultaventas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmEstaproveedorticulos.Designer.vb">
+      <DependentUpon>frmEstaproveedorticulos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmEstaproveedorticulos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmEstaclientearticulos.Designer.vb">
+      <DependentUpon>frmEstaclientearticulos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmEstaclientearticulos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmEstaProveedor.Designer.vb">
+      <DependentUpon>frmEstaProveedor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmEstaProveedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmEstavendedorarticulos.Designer.vb">
+      <DependentUpon>frmEstavendedorarticulos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmEstavendedorarticulos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmEstacliente.Designer.vb">
+      <DependentUpon>frmEstacliente.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmEstacliente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmEstaarticulos.Designer.vb">
+      <DependentUpon>frmEstaarticulos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmEstaarticulos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmEstaVendedor.Designer.vb">
+      <DependentUpon>frmEstaVendedor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmEstaVendedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmFacturacionAlbaranes.Designer.vb">
+      <DependentUpon>frmFacturacionAlbaranes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmFacturacionAlbaranes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmFacturacionSelectiva.designer.vb">
+      <DependentUpon>frmFacturacionSelectiva.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmFacturacionSelectiva.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmFacturasPDF.designer.vb">
+      <DependentUpon>frmFacturasPDF.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmFacturasPDF.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmFacturasPdfEmail.designer.vb">
+      <DependentUpon>frmFacturasPdfEmail.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmFacturasPdfEmail.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmFrasPdteCobro.Designer.vb">
+      <DependentUpon>frmFrasPdteCobro.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmFrasPdteCobro.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfCobros.Designer.vb">
+      <DependentUpon>frmInfCobros.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfCobros.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfcompruebareferencias.Designer.vb">
+      <DependentUpon>frmInfcompruebareferencias.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfcompruebareferencias.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfcomprasproveedor.designer.vb">
+      <DependentUpon>frmInfcomprasproveedor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfcomprasproveedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfcomprasproarticulos.designer.vb">
+      <DependentUpon>frmInfcomprasproarticulos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfcomprasproarticulos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfInventarioParaPedidos.designer.vb">
+      <DependentUpon>frmInfInventarioParaPedidos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfInventarioParaPedidos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmLibroMovimientosClientes.designer.vb">
+      <DependentUpon>frmLibroMovimientosClientes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmLibroMovimientosClientes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmLibroMovimientosProveedores.designer.vb">
+      <DependentUpon>frmLibroMovimientosProveedores.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmLibroMovimientosProveedores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmModificaPrecios.Designer.vb">
+      <DependentUpon>frmModificaPrecios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmModificaPrecios.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfventascliaticulos.designer.vb">
+      <DependentUpon>frmInfventascliaticulos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfventascliaticulos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfventasvendearticulos.designer.vb">
+      <DependentUpon>frmInfventasvendearticulos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfventasvendearticulos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfventasclientes.designer.vb">
+      <DependentUpon>frmInfventasclientes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfventasclientes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfventasarticulos.designer.vb">
+      <DependentUpon>frmInfventasarticulos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfventasarticulos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfventasvendedores.designer.vb">
+      <DependentUpon>frmInfventasvendedores.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfventasvendedores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInforesumenrecibos.designer.vb">
+      <DependentUpon>frmInforesumenrecibos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInforesumenrecibos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmImpresionrecibos.designer.vb">
+      <DependentUpon>frmImpresionrecibos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmImpresionrecibos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmModelosRemesa.Designer.vb">
+      <DependentUpon>frmModelosRemesa.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmModelosRemesa.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmModificaRecibos.Designer.vb">
+      <DependentUpon>frmModificaRecibos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmModificaRecibos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmPasaDatosConta.Designer.vb">
+      <DependentUpon>frmPasaDatosConta.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmPasaDatosConta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmPasaestadisticascompras.designer.vb">
+      <DependentUpon>frmPasaestadisticascompras.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmPasaestadisticascompras.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmPasafacturas.Designer.vb">
+      <DependentUpon>frmPasafacturas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmPasafacturas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmPasaremesas.Designer.vb">
+      <DependentUpon>frmPasaremesas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmPasaremesas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmPedidosClientes.Designer.vb">
+      <DependentUpon>frmPedidosClientes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmPedidosClientes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmSalir.designer.vb">
+      <DependentUpon>frmSalir.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmSalir.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmsegualba.designer.vb">
+      <DependentUpon>frmsegualba.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmsegualba.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmRegularizapmc.designer.vb">
+      <DependentUpon>frmRegularizapmc.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmRegularizapmc.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmReimpresionFacturas.designer.vb">
+      <DependentUpon>frmReimpresionFacturas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmReimpresionFacturas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmRemesas.Designer.vb">
+      <DependentUpon>frmRemesas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmRemesas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmformaspagoobsoletas.designer.vb">
+      <DependentUpon>frmformaspagoobsoletas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmformaspagoobsoletas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmLecturaAluminio.designer.vb">
+      <DependentUpon>frmLecturaAluminio.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmLecturaAluminio.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmLlenado.designer.vb">
+      <DependentUpon>frmLlenado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmLlenado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmSelecCarenados.designer.vb">
+      <DependentUpon>frmSelecCarenados.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmSelecCarenados.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmSelecAlimentacion.designer.vb">
+      <DependentUpon>frmSelecAlimentacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmSelecAlimentacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmSelecOperario.designer.vb">
+      <DependentUpon>frmSelecOperario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmSelecOperario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmSinmovimientos.designer.vb">
+      <DependentUpon>frmSinmovimientos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmSinmovimientos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmTecladoNumerico.designer.vb">
+      <DependentUpon>frmTecladoNumerico.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmTecladoNumerico.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmVaciaestadisticascompras.designer.vb">
+      <DependentUpon>frmVaciaestadisticascompras.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmVaciaestadisticascompras.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmVaciaestadisticas.designer.vb">
+      <DependentUpon>frmVaciaestadisticas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmVaciaestadisticas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmPasaestadisticas.designer.vb">
+      <DependentUpon>frmPasaestadisticas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmPasaestadisticas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmRegulariza.designer.vb">
+      <DependentUpon>frmRegulariza.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmRegulariza.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmIniciaralmacen.designer.vb">
+      <DependentUpon>frmIniciaralmacen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmIniciaralmacen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmArticulos.Designer.vb">
+      <DependentUpon>frmArticulos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmArticulos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmBorrapreciotarifa.designer.vb">
+      <DependentUpon>frmBorrapreciotarifa.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmBorrapreciotarifa.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmBuscaAlbaran.Designer.vb">
+      <DependentUpon>frmBuscaAlbaran.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmBuscaAlbaran.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmCambiaAno.designer.vb">
+      <DependentUpon>frmCambiaAno.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmCambiaAno.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmCertificados.Designer.vb">
+      <DependentUpon>frmCertificados.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmCertificados.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConsultaRecepciones.Designer.vb">
+      <DependentUpon>frmConsultaRecepciones.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConsultaRecepciones.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmDescuentosClientes.Designer.vb">
+      <DependentUpon>frmDescuentosClientes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmDescuentosClientes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmDestinoPedidos.Designer.vb">
+      <DependentUpon>frmDestinoPedidos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmDestinoPedidos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmExportaArticulosExcel.designer.vb">
+      <DependentUpon>frmExportaArticulosExcel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmExportaArticulosExcel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmDirempre.Designer.vb">
+      <DependentUpon>frmDirempre.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmDirempre.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmFACE.Designer.vb">
+      <DependentUpon>frmFACE.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmFACE.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmFacturaE.Designer.vb">
+      <DependentUpon>frmFacturaE.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmFacturaE.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmGrabacionAlbaranes.Designer.vb">
+      <DependentUpon>frmGrabacionAlbaranes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmGrabacionAlbaranes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmdescuentaOfertas.designer.vb">
+      <DependentUpon>frmdescuentaOfertas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmdescuentaOfertas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmDesfacturaalbaranes.designer.vb">
+      <DependentUpon>frmDesfacturaalbaranes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmDesfacturaalbaranes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInforesumenfacturacion.designer.vb">
+      <DependentUpon>frmInforesumenfacturacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInforesumenfacturacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfMensualReciclajes.designer.vb">
+      <DependentUpon>frmInfMensualReciclajes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfMensualReciclajes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfretenciones.designer.vb">
+      <DependentUpon>frmInfretenciones.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfretenciones.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfacturasclientes.designer.vb">
+      <DependentUpon>frmInfacturasclientes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfacturasclientes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmalmacencero.designer.vb">
+      <DependentUpon>frmalmacencero.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmalmacencero.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmSaca_Certi.Designer.vb">
+      <DependentUpon>frmSaca_Certi.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmSaca_Certi.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmStock.designer.vb">
+      <DependentUpon>frmStock.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmsuprimefacturas.designer.vb">
+      <DependentUpon>frmsuprimefacturas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmsuprimefacturas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmImportaalbaranes.designer.vb">
+      <DependentUpon>frmImportaalbaranes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmImportaalbaranes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmImportarPedidoPro.designer.vb">
+      <DependentUpon>frmImportarPedidoPro.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmImportarPedidoPro.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmImportatarifas.designer.vb">
+      <DependentUpon>frmImportatarifas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmImportatarifas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmImportaArti.designer.vb">
+      <DependentUpon>frmImportaArti.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmImportaArti.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmImpoortaOfertas.designer.vb">
+      <DependentUpon>frmImpoortaOfertas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmImpoortaOfertas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInnegativos.designer.vb">
+      <DependentUpon>frmInnegativos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInnegativos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfclientesfacturar.designer.vb">
+      <DependentUpon>frmInfclientesfacturar.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfclientesfacturar.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfdescuadrados.designer.vb">
+      <DependentUpon>frmInfdescuadrados.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfdescuadrados.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfArtinovalorados.designer.vb">
+      <DependentUpon>frmInfArtinovalorados.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfArtinovalorados.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfalbaranesvendedor.designer.vb">
+      <DependentUpon>frmInfalbaranesvendedor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfalbaranesvendedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfdestinos.designer.vb">
+      <DependentUpon>frmInfdestinos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfdestinos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfABC.designer.vb">
+      <DependentUpon>frmInfABC.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfABC.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfMinimoMaximo.designer.vb">
+      <DependentUpon>frmInfMinimoMaximo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfMinimoMaximo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfalbaranessinfacturar.designer.vb">
+      <DependentUpon>frmInfalbaranessinfacturar.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfalbaranessinfacturar.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmMinimopedidos.Designer.vb">
+      <DependentUpon>frmMinimopedidos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmMinimopedidos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmSelecPedidoProveedor.designer.vb">
+      <DependentUpon>frmSelecPedidoProveedor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmSelecPedidoProveedor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmSupresionreferencia.designer.vb">
+      <DependentUpon>frmSupresionreferencia.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmSupresionreferencia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmPonpaiscbarras.designer.vb">
+      <DependentUpon>frmPonpaiscbarras.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmPonpaiscbarras.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmCambiafamilia.designer.vb">
+      <DependentUpon>frmCambiafamilia.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmCambiafamilia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmCopiadtos.designer.vb">
+      <DependentUpon>frmCopiadtos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmCopiadtos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmSelecLote.Designer.vb">
+      <DependentUpon>frmSelecLote.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmSelecLote.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmEnvioEmail.Designer.vb">
+      <DependentUpon>frmEnvioEmail.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmEnvioEmail.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmNumeradores.Designer.vb">
+      <DependentUpon>frmNumeradores.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmNumeradores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmArticulosPendRec.Designer.vb">
+      <DependentUpon>frmArticulosPendRec.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmArticulosPendRec.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConsultaPedidosPro.Designer.vb">
+      <DependentUpon>frmConsultaPedidosPro.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConsultaPedidosPro.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfPedidosPro.designer.vb">
+      <DependentUpon>frmInfPedidosPro.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfPedidosPro.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfPedidosProCartera.designer.vb">
+      <DependentUpon>frmInfPedidosProCartera.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfPedidosProCartera.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmNecesidadesCompra.Designer.vb">
+      <DependentUpon>frmNecesidadesCompra.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmNecesidadesCompra.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConfigGenerales.Designer.vb">
+      <DependentUpon>frmConfigGenerales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConfigGenerales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmLugarEntrega.Designer.vb">
+      <DependentUpon>frmLugarEntrega.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmLugarEntrega.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmClientes.Designer.vb">
+      <DependentUpon>frmClientes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmClientes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfOfertas.designer.vb">
+      <DependentUpon>frmInfOfertas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfOfertas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmOfertas.Designer.vb">
+      <DependentUpon>frmOfertas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmOfertas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfInventario.Designer.vb">
+      <DependentUpon>frmInfInventario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfInventario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfCaducidades.Designer.vb">
+      <DependentUpon>frmInfCaducidades.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfCaducidades.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmLotes.Designer.vb">
+      <DependentUpon>frmLotes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmLotes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmInfTraspasosAlmacen.designer.vb">
+      <DependentUpon>frmInfTraspasosAlmacen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmInfTraspasosAlmacen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmListadoPVP.Designer.vb">
+      <DependentUpon>frmListadoPVP.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmListadoPVP.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmListadoTarifas.Designer.vb">
+      <DependentUpon>frmListadoTarifas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmListadoTarifas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmPedidosProveedores.Designer.vb">
+      <DependentUpon>frmPedidosProveedores.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmPedidosProveedores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmRecepciones.Designer.vb">
+      <DependentUpon>frmRecepciones.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmRecepciones.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmResiduos.Designer.vb">
+      <DependentUpon>frmResiduos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmResiduos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmAcreedores.Designer.vb">
+      <DependentUpon>frmAcreedores.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmAcreedores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmAlmacenes.Designer.vb">
+      <DependentUpon>frmAlmacenes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmAlmacenes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmBancos.Designer.vb">
+      <DependentUpon>frmBancos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmBancos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmCompRiesgo.Designer.vb">
+      <DependentUpon>frmCompRiesgo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmCompRiesgo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmFamilias.Designer.vb">
+      <DependentUpon>frmFamilias.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmFamilias.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmFormasPago.Designer.vb">
+      <DependentUpon>frmFormasPago.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmFormasPago.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmAccesoUsuarios.Designer.vb">
+      <DependentUpon>frmAccesoUsuarios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmAccesoUsuarios.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmAcercaDe.Designer.vb">
+      <DependentUpon>frmAcercaDe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmAcercaDe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmAgenciasTransporte.Designer.vb">
+      <DependentUpon>frmAgenciasTransporte.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmAgenciasTransporte.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmConfigEmail.Designer.vb">
+      <DependentUpon>frmConfigEmail.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmConfigEmail.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmEmpresaActiva.Designer.vb">
+      <DependentUpon>frmEmpresaActiva.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmEmpresaActiva.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmIVAS.Designer.vb">
+      <DependentUpon>frmIVAS.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmIVAS.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmIVAS_anteriores.Designer.vb">
+      <DependentUpon>frmIVAS_anteriores.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmIVAS_anteriores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmMenu.designer.vb">
+      <DependentUpon>frmMenu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmMenu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmNotas.Designer.vb">
+      <DependentUpon>frmNotas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmNotas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmEmpresas.Designer.vb">
+      <DependentUpon>frmEmpresas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmEmpresas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmPortada.Designer.vb">
+      <DependentUpon>frmPortada.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmPortada.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmProveedores.Designer.vb">
+      <DependentUpon>frmProveedores.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmProveedores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmSectores.Designer.vb">
+      <DependentUpon>frmSectores.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmSectores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmTarifas.Designer.vb">
+      <DependentUpon>frmTarifas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmTarifas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmTiposPago.Designer.vb">
+      <DependentUpon>frmTiposPago.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmTiposPago.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmTraspasoAlmacenes.Designer.vb">
+      <DependentUpon>frmTraspasoAlmacenes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmTraspasoAlmacenes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmValidacionRecuentos.Designer.vb">
+      <DependentUpon>frmValidacionRecuentos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmValidacionRecuentos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmVariacionPrecios.Designer.vb">
+      <DependentUpon>frmVariacionPrecios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmVariacionPrecios.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmVendedores.Designer.vb">
+      <DependentUpon>frmVendedores.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmVendedores.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\frmZonas.Designer.vb">
+      <DependentUpon>frmZonas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\frmZonas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\UserControl1.Designer.vb">
+      <DependentUpon>UserControl1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\UserControl1.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Modulos\modAcceso.vb" />
+    <Compile Include="Modulos\modArchivoDocumental.vb" />
+    <Compile Include="..\HerramientasComunesNETSQL\Modulos\modConexionSiconta.vb">
+      <Link>Modulos\modConexionSiconta.vb</Link>
+    </Compile>
+    <Compile Include="Modulos\modConexionSQL.vb" />
+    <Compile Include="Modulos\ModDefiniciontickets.vb" />
+    <Compile Include="Modulos\modImpresionFactura.vb" />
+    <Compile Include="Modulos\modRFID.vb" />
+    <Compile Include="Modulos\modSicoGest.vb" />
+    <Compile Include="Modulos\modDefinicionImpresos.vb" />
+    <Compile Include="Modulos\modStock.vb" />
+    <Compile Include="Modulos\modFabricacion.vb" />
+    <Compile Include="Modulos\modConfiguraciones.vb" />
+    <Compile Include="..\HerramientasComunesNETSQL\Modulos\modEmail.vb">
+      <Link>Modulos\modEmail.vb</Link>
+    </Compile>
+    <Compile Include="Modulos\OPCUAClient.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\Editor\CoolPreviewControl\CoolPrintPreviewControl.resx">
+      <Link>Editor\CoolPreviewControl\CoolPrintPreviewControl.resx</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\Editor\CoolPreviewControl\CoolPrintPreviewDialog.resx">
+      <Link>Editor\CoolPreviewControl\CoolPrintPreviewDialog.resx</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\Editor\frmEditor.resx">
+      <Link>Editor\frmEditor.resx</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\Editor\FrmImprimirMailMerge.resx">
+      <Link>Editor\FrmImprimirMailMerge.resx</Link>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\Formularios\frmBusquedaSelectivaSQL.resx">
+      <Link>Formularios\frmBusquedaSelectivaSQL.resx</Link>
+      <DependentUpon>frmBusquedaSelectivaSQL.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\Formularios\frmBusquedaSQLNotas.resx">
+      <Link>Formularios\frmBusquedaSQLNotas.resx</Link>
+      <DependentUpon>frmBusquedaSQLNotas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\Formularios\frmConfigConexionDatos.resx">
+      <Link>Formularios\frmConfigConexionDatos.resx</Link>
+      <DependentUpon>frmConfigConexionDatos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\Formularios\frmConfigListadorMaestros.resx">
+      <Link>Formularios\frmConfigListadorMaestros.resx</Link>
+      <DependentUpon>frmConfigListadorMaestros.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\Formularios\frmConfigServicioSQL.resx">
+      <Link>Formularios\frmConfigServicioSQL.resx</Link>
+      <DependentUpon>frmConfigServicioSQL.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\Formularios\frmLicenciaLicx.resx">
+      <Link>Formularios\frmLicenciaLicx.resx</Link>
+      <DependentUpon>frmLicenciaLicx.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\Formularios\frmListadorMaestros.resx">
+      <Link>Formularios\frmListadorMaestros.resx</Link>
+      <DependentUpon>frmListadorMaestros.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\Formularios\frmMessage.resx">
+      <Link>Formularios\frmMessage.resx</Link>
+      <DependentUpon>frmMessage.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\Formularios\frmQuerySQL.resx">
+      <Link>Formularios\frmQuerySQL.resx</Link>
+      <DependentUpon>frmQuerySQL.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\Formularios\frmTablaBuscaSQL.resx">
+      <Link>Formularios\frmTablaBuscaSQL.resx</Link>
+      <DependentUpon>frmTablaBuscaSQL.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConfigEndPointOPC.resx">
+      <DependentUpon>frmConfigEndPointOPC.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\FrmInfVtasClientes.resx">
+      <DependentUpon>FrmInfVtasClientes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmVisorAccionesUsuarios.resx">
+      <DependentUpon>frmVisorAccionesUsuarios.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\SicoEditor\frmeditorsico.resx">
+      <Link>SicoEditor\frmeditorsico.resx</Link>
+      <DependentUpon>frmeditorsico.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\HerramientasComunesNETSQL\SicoEditor\frmMergemail.resx">
+      <Link>SicoEditor\frmMergemail.resx</Link>
+      <DependentUpon>frmMergemail.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\Copiaseguridad.resx">
+      <DependentUpon>Copiaseguridad.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmAjusteStockInicial.resx">
+      <DependentUpon>frmAjusteStockInicial.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmAlbaranesPDF.resx">
+      <DependentUpon>frmAlbaranesPDF.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmAsignacionRecuento.resx">
+      <DependentUpon>frmAsignacionRecuento.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\FrmBorrarFrasCobradas.resx">
+      <DependentUpon>FrmBorrarFrasCobradas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmBorrarRecuentoValidado.resx">
+      <DependentUpon>frmBorrarRecuentoValidado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmBuscaCertificados.resx">
+      <DependentUpon>frmBuscaCertificados.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmBuscaSinNumero.resx">
+      <DependentUpon>frmBuscaSinNumero.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmBusquedaSQL.resx">
+      <DependentUpon>frmBusquedaSQL.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmBusquedaSQLSiconta.resx">
+      <DependentUpon>frmBusquedaSQLSiconta.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmCompruebaFtras.resx">
+      <DependentUpon>frmCompruebaFtras.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConceptosReparaciones.resx">
+      <DependentUpon>frmConceptosReparaciones.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConfigImportacionAmazon.resx">
+      <DependentUpon>frmConfigImportacionAmazon.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConfigEtiquetaPComercial.resx">
+      <DependentUpon>frmConfigEtiquetaPComercial.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConsultaHistoricoOF.resx">
+      <DependentUpon>frmConsultaHistoricoOF.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmGestionDevProveedor.resx">
+      <DependentUpon>frmGestionDevProveedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmGestionDesechos.resx">
+      <DependentUpon>frmGestionDesechos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmGestionReparaciones.resx">
+      <DependentUpon>frmGestionReparaciones.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmGestionTransformados.resx">
+      <DependentUpon>frmGestionTransformados.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmGestionRechazos.resx">
+      <DependentUpon>frmGestionRechazos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmAbonoReparacion.resx">
+      <DependentUpon>frmAbonoReparacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfVentas.resx">
+      <DependentUpon>frmInfVentas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmNuevaReparacion.resx">
+      <DependentUpon>frmNuevaReparacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmImportacionPedidosAmazon.resx">
+      <DependentUpon>frmImportacionPedidosAmazon.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmPasacobros.resx">
+      <DependentUpon>frmPasacobros.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmPreFacturarExpediciones.resx">
+      <DependentUpon>frmPreFacturarExpediciones.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfRecuentosValidados.resx">
+      <DependentUpon>frmInfRecuentosValidados.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmHistoricoExpediciones.resx">
+      <DependentUpon>frmHistoricoExpediciones.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmDevProveedorManual.resx">
+      <DependentUpon>frmDevProveedorManual.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmRecepcionReparacionesRFID.resx">
+      <DependentUpon>frmRecepcionReparacionesRFID.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmHistoricoReparacionNSerie.resx">
+      <DependentUpon>frmHistoricoReparacionNSerie.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmTransformacionManual.resx">
+      <DependentUpon>frmTransformacionManual.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmUltimosTestOK.resx">
+      <DependentUpon>frmUltimosTestOK.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmSelecImpresionRFID.resx">
+      <DependentUpon>frmSelecImpresionRFID.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConfigEtiquetaEmisores.resx">
+      <DependentUpon>frmConfigEtiquetaEmisores.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmEliminarAluminiosAsignados.resx">
+      <DependentUpon>frmEliminarAluminiosAsignados.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmEmbalaje.resx">
+      <DependentUpon>frmEmbalaje.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConceptosRechazos.resx">
+      <DependentUpon>frmConceptosRechazos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfConsultaFabricacion.resx">
+      <DependentUpon>frmInfConsultaFabricacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfPedidosCli.resx">
+      <DependentUpon>frmInfPedidosCli.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfPedidosCliCartera.resx">
+      <DependentUpon>frmInfPedidosCliCartera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmExpedicion.resx">
+      <DependentUpon>frmExpedicion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmNSeriesCompras.resx">
+      <DependentUpon>frmNSeriesCompras.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmSelecNSerie.resx">
+      <DependentUpon>frmSelecNSerie.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmImportarPedidoCli.resx">
+      <DependentUpon>frmImportarPedidoCli.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmNSeries.resx">
+      <DependentUpon>frmNSeries.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmRechazoTest.resx">
+      <DependentUpon>frmRechazoTest.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConfigEtiquetaAluminios.resx">
+      <DependentUpon>frmConfigEtiquetaAluminios.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConfigIss.resx">
+      <DependentUpon>frmConfigIss.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmPruebasRFID.resx">
+      <DependentUpon>frmPruebasRFID.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmImpresionEtiquetasRFID.resx">
+      <DependentUpon>frmImpresionEtiquetasRFID.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConfigLectorRFID.resx">
+      <DependentUpon>frmConfigLectorRFID.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConfigEtiquetaCarenados.resx">
+      <DependentUpon>frmConfigEtiquetaCarenados.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConfigPaseconta.resx">
+      <DependentUpon>frmConfigPaseconta.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmCreacionOrdenStock.resx">
+      <DependentUpon>frmCreacionOrdenStock.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmFabricacionCarenado.resx">
+      <DependentUpon>frmFabricacionCarenado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmSelecExpedicion.resx">
+      <DependentUpon>frmSelecExpedicion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmUltimosLeidos.resx">
+      <DependentUpon>frmUltimosLeidos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmSelecPedidoCliente.resx">
+      <DependentUpon>frmSelecPedidoCliente.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmRechazoManual.resx">
+      <DependentUpon>frmRechazoManual.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmTester.resx">
+      <DependentUpon>frmTester.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmPedidoFabricacion.resx">
+      <DependentUpon>frmPedidoFabricacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmOrdenFabricacion.resx">
+      <DependentUpon>frmOrdenFabricacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmOrdenesFabricacion.resx">
+      <DependentUpon>frmOrdenesFabricacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmFacturaInfAEAT.resx">
+      <DependentUpon>frmFacturaInfAEAT.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmFtraReciticativas.resx">
+      <DependentUpon>frmFtraReciticativas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInCompasVentas.resx">
+      <DependentUpon>frmInCompasVentas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfalbaranessindeta.resx">
+      <DependentUpon>frmInfalbaranessindeta.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfReciclaje.resx">
+      <DependentUpon>frmInfReciclaje.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfMoviLotes.resx">
+      <DependentUpon>frmInfMoviLotes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmPasaalbaranes.resx">
+      <DependentUpon>frmPasaalbaranes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmCierreAño.resx">
+      <DependentUpon>frmCierreAño.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmCompruebareferencias.resx">
+      <DependentUpon>frmCompruebareferencias.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConsultaOfertas.resx">
+      <DependentUpon>frmConsultaOfertas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmBuscaOferta.resx">
+      <DependentUpon>frmBuscaOferta.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmCalculoRecibos.resx">
+      <DependentUpon>frmCalculoRecibos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmCobrosAPlazos.resx">
+      <DependentUpon>frmCobrosAPlazos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmCompruebaAlmacen.resx">
+      <DependentUpon>frmCompruebaAlmacen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConsultaemails.resx">
+      <DependentUpon>frmConsultaemails.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConsultaventas.resx">
+      <DependentUpon>frmConsultaventas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmEstaproveedorticulos.resx">
+      <DependentUpon>frmEstaproveedorticulos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmEstaclientearticulos.resx">
+      <DependentUpon>frmEstaclientearticulos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmEstaProveedor.resx">
+      <DependentUpon>frmEstaProveedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmEstavendedorarticulos.resx">
+      <DependentUpon>frmEstavendedorarticulos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmEstacliente.resx">
+      <DependentUpon>frmEstacliente.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmEstaarticulos.resx">
+      <DependentUpon>frmEstaarticulos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmEstaVendedor.resx">
+      <DependentUpon>frmEstaVendedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmFacturacionAlbaranes.resx">
+      <DependentUpon>frmFacturacionAlbaranes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmFacturacionSelectiva.resx">
+      <DependentUpon>frmFacturacionSelectiva.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmFacturasPDF.resx">
+      <DependentUpon>frmFacturasPDF.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmFacturasPdfEmail.resx">
+      <DependentUpon>frmFacturasPdfEmail.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmFrasPdteCobro.resx">
+      <DependentUpon>frmFrasPdteCobro.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfCobros.resx">
+      <DependentUpon>frmInfCobros.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfcompruebareferencias.resx">
+      <DependentUpon>frmInfcompruebareferencias.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfcomprasproveedor.resx">
+      <DependentUpon>frmInfcomprasproveedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfcomprasproarticulos.resx">
+      <DependentUpon>frmInfcomprasproarticulos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfInventarioParaPedidos.resx">
+      <DependentUpon>frmInfInventarioParaPedidos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmLibroMovimientosClientes.resx">
+      <DependentUpon>frmLibroMovimientosClientes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmLibroMovimientosProveedores.resx">
+      <DependentUpon>frmLibroMovimientosProveedores.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmModificaPrecios.resx">
+      <DependentUpon>frmModificaPrecios.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfventascliaticulos.resx">
+      <DependentUpon>frmInfventascliaticulos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfventasvendearticulos.resx">
+      <DependentUpon>frmInfventasvendearticulos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfventasclientes.resx">
+      <DependentUpon>frmInfventasclientes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfventasarticulos.resx">
+      <DependentUpon>frmInfventasarticulos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfventasvendedores.resx">
+      <DependentUpon>frmInfventasvendedores.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInforesumenrecibos.resx">
+      <DependentUpon>frmInforesumenrecibos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmImpresionrecibos.resx">
+      <DependentUpon>frmImpresionrecibos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmModelosRemesa.resx">
+      <DependentUpon>frmModelosRemesa.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmModificaRecibos.resx">
+      <DependentUpon>frmModificaRecibos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmPasaDatosConta.resx">
+      <DependentUpon>frmPasaDatosConta.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmPasaestadisticascompras.resx">
+      <DependentUpon>frmPasaestadisticascompras.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmPasafacturas.resx">
+      <DependentUpon>frmPasafacturas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmPasaremesas.resx">
+      <DependentUpon>frmPasaremesas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmPedidosClientes.resx">
+      <DependentUpon>frmPedidosClientes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmSalir.resx">
+      <DependentUpon>frmSalir.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmsegualba.resx">
+      <DependentUpon>frmsegualba.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmRegularizapmc.resx">
+      <DependentUpon>frmRegularizapmc.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmReimpresionFacturas.resx">
+      <DependentUpon>frmReimpresionFacturas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmRemesas.resx">
+      <DependentUpon>frmRemesas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmformaspagoobsoletas.resx">
+      <DependentUpon>frmformaspagoobsoletas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmLecturaAluminio.resx">
+      <DependentUpon>frmLecturaAluminio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmLlenado.resx">
+      <DependentUpon>frmLlenado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmSelecCarenados.resx">
+      <DependentUpon>frmSelecCarenados.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmSelecAlimentacion.resx">
+      <DependentUpon>frmSelecAlimentacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmSelecOperario.resx">
+      <DependentUpon>frmSelecOperario.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmSinmovimientos.resx">
+      <DependentUpon>frmSinmovimientos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmTecladoNumerico.resx">
+      <DependentUpon>frmTecladoNumerico.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmVaciaestadisticascompras.resx">
+      <DependentUpon>frmVaciaestadisticascompras.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmVaciaestadisticas.resx">
+      <DependentUpon>frmVaciaestadisticas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmPasaestadisticas.resx">
+      <DependentUpon>frmPasaestadisticas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmRegulariza.resx">
+      <DependentUpon>frmRegulariza.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmIniciaralmacen.resx">
+      <DependentUpon>frmIniciaralmacen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmArticulos.resx">
+      <DependentUpon>frmArticulos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmBorrapreciotarifa.resx">
+      <DependentUpon>frmBorrapreciotarifa.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmBuscaAlbaran.resx">
+      <DependentUpon>frmBuscaAlbaran.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmCambiaAno.resx">
+      <DependentUpon>frmCambiaAno.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmCertificados.resx">
+      <DependentUpon>frmCertificados.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConsultaRecepciones.resx">
+      <DependentUpon>frmConsultaRecepciones.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmDescuentosClientes.resx">
+      <DependentUpon>frmDescuentosClientes.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmDestinoPedidos.resx">
+      <DependentUpon>frmDestinoPedidos.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmExportaArticulosExcel.resx">
+      <DependentUpon>frmExportaArticulosExcel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmDirempre.resx">
+      <DependentUpon>frmDirempre.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmFACE.resx">
+      <DependentUpon>frmFACE.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmFacturaE.resx">
+      <DependentUpon>frmFacturaE.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmGrabacionAlbaranes.resx">
+      <DependentUpon>frmGrabacionAlbaranes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmdescuentaOfertas.resx">
+      <DependentUpon>frmdescuentaOfertas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmDesfacturaalbaranes.resx">
+      <DependentUpon>frmDesfacturaalbaranes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInforesumenfacturacion.resx">
+      <DependentUpon>frmInforesumenfacturacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfMensualReciclajes.resx">
+      <DependentUpon>frmInfMensualReciclajes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfretenciones.resx">
+      <DependentUpon>frmInfretenciones.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfacturasclientes.resx">
+      <DependentUpon>frmInfacturasclientes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmalmacencero.resx">
+      <DependentUpon>frmalmacencero.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmSaca_Certi.resx">
+      <DependentUpon>frmSaca_Certi.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmStock.resx">
+      <DependentUpon>frmStock.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmsuprimefacturas.resx">
+      <DependentUpon>frmsuprimefacturas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmImportaalbaranes.resx">
+      <DependentUpon>frmImportaalbaranes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmImportarPedidoPro.resx">
+      <DependentUpon>frmImportarPedidoPro.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmImportatarifas.resx">
+      <DependentUpon>frmImportatarifas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmImportaArti.resx">
+      <DependentUpon>frmImportaArti.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmImpoortaOfertas.resx">
+      <DependentUpon>frmImpoortaOfertas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInnegativos.resx">
+      <DependentUpon>frmInnegativos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfclientesfacturar.resx">
+      <DependentUpon>frmInfclientesfacturar.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfdescuadrados.resx">
+      <DependentUpon>frmInfdescuadrados.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfArtinovalorados.resx">
+      <DependentUpon>frmInfArtinovalorados.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfalbaranesvendedor.resx">
+      <DependentUpon>frmInfalbaranesvendedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfdestinos.resx">
+      <DependentUpon>frmInfdestinos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfABC.resx">
+      <DependentUpon>frmInfABC.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfMinimoMaximo.resx">
+      <DependentUpon>frmInfMinimoMaximo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfalbaranessinfacturar.resx">
+      <DependentUpon>frmInfalbaranessinfacturar.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmMinimopedidos.resx">
+      <DependentUpon>frmMinimopedidos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmSelecPedidoProveedor.resx">
+      <DependentUpon>frmSelecPedidoProveedor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmSupresionreferencia.resx">
+      <DependentUpon>frmSupresionreferencia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmPonpaiscbarras.resx">
+      <DependentUpon>frmPonpaiscbarras.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmCambiafamilia.resx">
+      <DependentUpon>frmCambiafamilia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmCopiadtos.resx">
+      <DependentUpon>frmCopiadtos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmSelecLote.resx">
+      <DependentUpon>frmSelecLote.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmEnvioEmail.resx">
+      <DependentUpon>frmEnvioEmail.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmNumeradores.resx">
+      <DependentUpon>frmNumeradores.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmArticulosPendRec.resx">
+      <DependentUpon>frmArticulosPendRec.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConsultaPedidosPro.resx">
+      <DependentUpon>frmConsultaPedidosPro.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfPedidosPro.resx">
+      <DependentUpon>frmInfPedidosPro.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfPedidosProCartera.resx">
+      <DependentUpon>frmInfPedidosProCartera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmNecesidadesCompra.resx">
+      <DependentUpon>frmNecesidadesCompra.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConfigGenerales.resx">
+      <DependentUpon>frmConfigGenerales.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmLugarEntrega.resx">
+      <DependentUpon>frmLugarEntrega.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmClientes.resx">
+      <DependentUpon>frmClientes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfOfertas.resx">
+      <DependentUpon>frmInfOfertas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmOfertas.resx">
+      <DependentUpon>frmOfertas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfInventario.resx">
+      <DependentUpon>frmInfInventario.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfCaducidades.resx">
+      <DependentUpon>frmInfCaducidades.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmLotes.resx">
+      <DependentUpon>frmLotes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmInfTraspasosAlmacen.resx">
+      <DependentUpon>frmInfTraspasosAlmacen.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmListadoPVP.resx">
+      <DependentUpon>frmListadoPVP.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmListadoTarifas.resx">
+      <DependentUpon>frmListadoTarifas.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmPedidosProveedores.resx">
+      <DependentUpon>frmPedidosProveedores.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmRecepciones.resx">
+      <DependentUpon>frmRecepciones.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmResiduos.resx">
+      <DependentUpon>frmResiduos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmAcreedores.resx">
+      <DependentUpon>frmAcreedores.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmAlmacenes.resx">
+      <DependentUpon>frmAlmacenes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmBancos.resx">
+      <DependentUpon>frmBancos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmCompRiesgo.resx">
+      <DependentUpon>frmCompRiesgo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmFamilias.resx">
+      <DependentUpon>frmFamilias.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmFormasPago.resx">
+      <DependentUpon>frmFormasPago.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmAccesoUsuarios.resx">
+      <DependentUpon>frmAccesoUsuarios.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmAcercaDe.resx">
+      <DependentUpon>frmAcercaDe.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmAgenciasTransporte.resx">
+      <DependentUpon>frmAgenciasTransporte.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmConfigEmail.resx">
+      <DependentUpon>frmConfigEmail.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmEmpresaActiva.resx">
+      <DependentUpon>frmEmpresaActiva.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmIVAS.resx">
+      <DependentUpon>frmIVAS.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmIVAS_anteriores.resx">
+      <DependentUpon>frmIVAS_anteriores.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmMenu.resx">
+      <DependentUpon>frmMenu.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmNotas.resx">
+      <DependentUpon>frmNotas.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmEmpresas.resx">
+      <DependentUpon>frmEmpresas.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmPortada.resx">
+      <DependentUpon>frmPortada.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmProveedores.resx">
+      <DependentUpon>frmProveedores.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmSectores.resx">
+      <DependentUpon>frmSectores.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmTarifas.resx">
+      <DependentUpon>frmTarifas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmTiposPago.resx">
+      <DependentUpon>frmTiposPago.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmTraspasoAlmacenes.resx">
+      <DependentUpon>frmTraspasoAlmacenes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmValidacionRecuentos.resx">
+      <DependentUpon>frmValidacionRecuentos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmVariacionPrecios.resx">
+      <DependentUpon>frmVariacionPrecios.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmVendedores.resx">
+      <DependentUpon>frmVendedores.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\frmZonas.resx">
+      <DependentUpon>frmZonas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="SpeechLib">
+      <Guid>{C866CA3A-32F7-11D2-9602-00C04F8EE628}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="WIA">
+      <Guid>{94A0E92D-43C0-494E-AC29-FD45948A5221}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 %28x86 y x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Sico.TodasResoluciones.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DiseñoEtiquetas\Etiquetas\Etiquetas.vbproj">
+      <Project>{2c56b57c-d2ee-4444-bb80-ea0e7a1981db}</Project>
+      <Name>Etiquetas</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

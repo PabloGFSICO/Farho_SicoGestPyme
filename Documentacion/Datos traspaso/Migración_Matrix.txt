@@ -1,0 +1,94 @@
+Codigo	descripcion 	Longitud	Ancho	Altura	peso neto 	 bruto	Embalaje	PVP
+72024	"40,5 cm (16"") Misting Fan"	435	290	860	6,1	7,2	1,1	219,92
+72060	36 cm Wind Square	60	60	21	4,5	5,7	1,2	196,39
+72112	"105 cm (42"") Princess Euro chrom"	425	20	225	4,70	5,30	0,6	112,19
+72140	"132 cm (52"") Bendan White Finish W/LK"	595	325	223	7,60	8,70	1,1	220,32
+72180	"122 cm (48"") Halley white "	515	290	320	6,80	7,60	0,8	234,53
+72185	"105 cm (42"")†Vegas†white"	430	209	227	4,50	5,00	0,5	85,56
+72220	"132 cm (52"") Bendan silver"	595	325	223	7,60	8,70	1,1	223,76
+72557	"132 cm (52"")†Bendan†satin chr."	595	325	223	7,60	8,70	1,1	212,58
+72715	"51 cm (20"") Stand Fan"	595	250	595	8,50	10,50	2	155,44
+72716	"51 cm (20"") Floor Fan"	620	175	600	5,50	7,40	1,9	103,14
+78017	"132 cm (52"") Comet CF White"	640	225	325	7,70	8,60	0,9	166,89
+72020	"132 cm (52"") Urban Gale BR Nickel Finish 3 Blade"	645	240	225	5,00	5,80	0,8	144,44
+72021	"132 cm (52"") Urban Gale White Finish 3 Blade"	645	240	225	5,00	5,80	0,8	138,50
+72039	"183 cm (70"") Titanium fan "	845	250	253	7,9	 8,8†	0,9	557,22
+72052	"132 cm (52"") Alloy brushed nickel "	595	306	257	6,7	7,5	0,8	174,75
+72054	"122 cm (48"") stainless steel Ceiling fan"	615	232	220	6,6	7,3	0,7	235,11
+72073	"90 cm (36"") Brushed Nickel Hugger fan"	435	285	235	5,6	6,3	0,7	125,36
+72077	"152 cm (60"") Brushed Nickel Fan"	660	326	257	10	11,2	1,2	297,50
+72113	"105 cm(42"") Princess Euro white finish"	425	20	225	4,70	5,30	0,6	105,31
+72114	"105 cm (42"")†Kingston"	475	260	275	5,70	6,70	1	145,97
+72118	"105 cm (42"") Pearl SS W/LT KIT"	440	215	245	4,70	5,40	0,7	168,89
+72119	"122 cm (48"")†Audubon†Brshd Nic"	540	252	220	6,20	7,00	0,8	207,97
+72154	"132 cm (52"") Everett CF w/Kit"	597	323	230	7,20	8,20	1	164,53
+72181	"122 cm (48"") Halley brushed nickel "	515	290	320	6,80	7,60	0,8	253,31
+72268	"142 cm (56"")†Industrial†white"	650	231	217	5,70	6,60	0,9	116,25
+72272	"105 cm (42"") Vegas†brushed alu"	430	205	225	4,40	5,80	1,4	93,69
+72289	"105 cm (42"") JetI Pull Chain"	480	210	227	4,30	5,00	0,7	111,58
+72290	"105 cm (42"") Jet Plus"	480	210	227	5,20	5,90	0,7	185,86
+72368	"105 cm (42"") Jasmine†dark pewt"	575	250	250	6,10	7,20	1,1	241,86
+72415	"90 cm (36"") Princess Radian.II"	430	205	225	4,80	5,30	0,5	113,64
+72417	"90 cm (36"") Colosseum BR Nickel Finish  4 Blade"	410	230	250	5,20	5,90	0,7	211,28
+72420	"90 cm (36"") Colosseum White Finish  4 Blade"	410	230	250	5,20	5,90	0,7	203,86
+72422	"132 cm (52"")Mountain Gale Outdoor /Silber"	640	245	220	5,30	6,20	0,9	127,08
+72423	"132 cm (52"") Mountain Gale Weiﬂ / Outdoor"	640	245	220	5,30	6,20	0,9	127,08
+72424	"76 cm (30"") Flora Royale White Finish, 6 Blade"	395	205	235	5,60	6,20	0,6	117,78
+72471	"60 cm (24"") Quince White Finish 6 Blade"	370	275	285	5,30	6,10	0,8	146,19
+72485	"132 cm (52"") Comet Tiffny w/Lt"	630	212	330	7,40	8,40	1	221,28
+72501	"142 cm (56"") Industrial CF sil"	645	230	220	5,70	6,60	0,9	118,42
+72505	"122 cm (48"") Celestia II  Lt"	528	297	310	6,70	7,70	1	298,36
+72530	"112 cm (44"") Celestia chrome"	500	293	305	6,50	8,00	1,5	304,17
+72546	"132 cm (52"")†Havanna†"	610	289	295	7,80	8,80	1	250,06
+72559	"132 cm (52"")†Arius†excl. CFL"	675	425	228	9,40	10,80	1,4	306,17
+72564	"132 cm (52"") Bendan dark pewte"	595	325	223	7,60	8,70	1,1	212,58
+72598	"122 cm (48"") Cumulus White"	575	280	288	7,30	8,80	1,5	255,08
+78158	"76 cm (30"") Turbo Swirl"	365	205	235	5,30	5,80	0,5	110,58
+78171	"132 cm (52"")†Monarch†Trio"	530	275	250	6,50	7,50	1	154,33
+78174	"105 cm (42"")†Airplane†Silver"	514	284	314	5,10	6,20	1,1	122,03
+78182	"132 cm (52"") Comet†Titanium"	640	225	325	7,70	8,60	0,9	174,97
+78199	"105 cm (42"") Princess Trio"	436	220	234	4,70	5,30	0,6	109,83
+78261	"105 cm (42"") Jet II White 3 blades"	475	206	220	4,30	5,00	0,7	103,89
+78263	"122 cm (48"")†Industrial†"	545	230	215	5,50	6,50	1	115,00
+78264	"105 cm (42"") Nevada Eisen finish 5 blades"	470	260	275	5,10	6,00	0,9	112,86
+78265	"105 cm (42"") Princess Trio antik brass"	409	264	216	5,50	6,20	0,7	119,14
+78266	"105 cm (42"") Portland Amb.dark pewter"	439	186	211	4,00	4,50	0,5	98,36
+78269	"122 cm (48"") Monarch weiﬂ 5 blades"	535	256	261	6,40	7,40	1	130,08
+78270	"132 cm (52"") Techno Titan finish"	585	260	228	6,50	7,50	1	380,47
+78274	"105 cm (42"") Capitol  brushed steel"	425	200	225	4,50	5,20	0,7	102,86
+78321	"90 cm (36"")†Portland†Ambiance chrome"	425	200	225	3,90	4,30	0,4	91,14
+78324	"105 cm (42"") Princess Trio whi"	435	216	233	4,70	5,40	0,7	102,25
+78337	"122 cm (48"") Industrial white"	545	230	215	5,50	6,50	1	96,50
+78370	"132 cm (52"")†Cyclone†W/OUT LT"	515	255	260	6,30	7,10	0,8	132,33
+78545	"132 cm (52"") Hercules†w/LK"	589	306	338	7,90	9,60	1,7	225,33
+78623	"142 cm (56"") Industrial CF"	645	230	220	5,70	6,60	0,9	118,42
+78631	"60 cm (24"") Quince Chrome Finish 6 Blades"	370	275	285	5,20	6,00	0,8	153,89
+78673	"76 cm (30"")†Turbo†Swirl II"	365	205	265	6,30	6,80	0,5	127,75
+78703	"105 cm (42"") Jet Plus white "	475	253	210	5,20	5,90	0,7	184,83
+78704	"90 cm (36"") Princess Radianiance II white "	430	205	225	4,80	5,30	0,5	104,53
+78708	"105 cm (42"") Capitol white "	425	230	255	4,50	5,40	0,9	102,86
+78709	"105 cm (42"") Capitol Gun Metal "	425	230	255	4,50	5,50	1	105,22
+78710	"105 cm (42"") Portland Amb. White "	425	200	225	3,90	4,30	0,4	89,14
+78711	"76 cm (30"") TURBO SWIRL Gun Metal "	365	205	235	5,30	5,80	0,5	130,47
+78719	"132 cm (52"") Comet†Black "	640	225	325	7,70	8,60	0,9	165,25
+78753	"132 cm (52"")†Helix†Fusion†Chro"	539	254	326	8,20	9,20	1	286,83
+78763	"76 cm (30"") Wengue CF Chrome"	375	275	285	4,70	5,40	0,7	142,86
+78764	"105 cm (42"") Alloy CF GN MTL"	475	275	230	5,50	6,20	0,7	142,86
+78788	"76cm (30"") Flora Royal Satin Nickel "	395	205	235	5,50	6,10	0,6	128,28
+72050	"76 cm (30"") Super Turbo Tower Fan"	335	260	805	6,2	7,3	1,1	188,42
+72421	Silver Stram (Wall/Table/Stand) Chrome Finish	460	150	610	7,30	8,30	1	131,06
+72723	"117 cm (46"") Highland( Remote Slim Tower Fan)"	168	155	1224	3,30	3,80	0,5	109,47
+77841	Radio Frequenz Remote Control (4 Speed) non dim	213	240	50	0,30	0,44	0,14	83,83
+77843	Infrared Remote Control (4 Speed )non dim	213	240	50	0,35	0,49	0,14	55,42
+77874	Radio Freuqenz Remonte Control (3 Speed) non dim	213	240	50	0,30	0,44	0,14	70,11
+78792	Infrared Remote Control (4 Speed ) dimmable 	233	237	34	0,30	0,44	0,14	49,39
+78800	Fan Only Wall Control 	210	170	55	0,15	0,19	0,04	18,81
+78801	Fan&Lt Wall Control 	210	170	55	0,15	0,19	0,04	20,08
+								
+								
+								
+								
+								
+								
+								
+								

@@ -1,0 +1,23 @@
+https://docs.developer.amazonservices.com/en_UK/dev_guide/index.html
+
+-----------------------------------------------------------------------
+
+Amazon Marketplace Web Service (Amazon MWS) es una API de servicio web integrada que ayuda a los vendedores de Amazon a intercambiar datos de manera programática sobre listados, pedidos, pagos, informes y más. La integración de datos con Amazon permite altos niveles de automatización de ventas, lo que puede ayudar a los vendedores a hacer crecer su negocio. Al utilizar Amazon MWS, los vendedores pueden aumentar la eficiencia de las ventas, reducir los requisitos laborales y mejorar el tiempo de respuesta a los clientes.
+
+No hay tarifas asociadas con Amazon MWS, pero para usar la API de Amazon MWS debe tener una cuenta de vendedor elegible para Amazon MWS y debe registrarse para usar Amazon MWS.
+
+-----------------------------------------------
+
+Foros de consulta:
+	https://sellercentral.amazon.com/forums/c/9/41
+
+FAQs:
+	 https://docs.developer.amazonservices.com/en_UK/faq.html#faq__developForSeller
+
+Formulario de contacto: "Contact Amazon MWS".
+
+-------------------------------------------------
+
+Requisitos:
+	1.- Registrarse como desarrollador en "Permisos de usuario" en Seller Centra. (Ver: "Registro como desarrollador - Registering to use Amazon MWS.pdf").
+	

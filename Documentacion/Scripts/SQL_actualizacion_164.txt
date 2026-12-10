@@ -1,0 +1,37 @@
+-- [SQL-1]
+--update [00012020ARTICULOS] set UltimoCosto=0 where (select count(Referencia) from [0001ESCANDALLO_ARTICULOS] where Referencia=[00012020ARTICULOS].Referencia)>0
+
+-- [SQL-2]
+--update [0001ESCANDALLO_ARTICULOS] SET Costo=(isnull((select UltimoCosto from [00012020ARTICULOS] where referencia=[0001ESCANDALLO_ARTICULOS].refEscandallo),0))*cantidad
+
+-- [SQL-3]
+--update [0001ESCANDALLO_ARTICULOS] set costo =cantidad * (select isnull((select top 1 sum(costo) from [0001ESCANDALLO_ARTICULOS] group by Modelo,Fecha,Referencia having Referencia=a.Referencia order by Fecha desc),0) from [00012020ARTICULOS] a where a.Referencia =[0001ESCANDALLO_ARTICULOS].RefEscandallo) where Refescandallo in (select Referencia from [00012020ARTICULOS] where Tipo ='in')
+
+-- [SQL-4]
+--UPDATE [0001PRODUCTOS_ADICIONALES] SET COSTO=ISNULL((SELECT ULTIMOCOSTO FROM [00012020ARTICULOS] WHERE REFERENCIA=[0001PRODUCTOS_ADICIONALES].REFADICIONAL),0)
+
+-- [SQL-5]
+--UPDATE [00012020ESCANDALLO_OF] SET COSTO=CANTIDAD * ISNULL((SELECT ULTIMOCOSTO FROM [00012020ARTICULOS] WHERE REFERENCIA=[00012020ESCANDALLO_OF].REFERENCIA),0)
+
+-- [SQL-6]
+--update [00012020ESCANDALLO_OF] set costo =cantidad * (select isnull((select top 1 sum(costo) from [0001ESCANDALLO_ARTICULOS] group by Modelo,Fecha,Referencia having Referencia=a.Referencia order by Fecha desc),0)  from [00012020ARTICULOS] a where a.Referencia =[00012020ESCANDALLO_OF].Referencia) where (select count(id) from [0001escandallo_articulos] where Referencia=[00012020ESCANDALLO_OF].Referencia)>0
+
+-- [SQL-7]
+--UPDATE [00012020ESCANDALLO_OF] SET ModeloEsc=(SELECT Referencia FROM [00012020CABECERA_OF] WHERE NumeroOF=[00012020ESCANDALLO_OF].NumeroOF) WHERE (SELECT Referencia FROM [00012020CABECERA_OF] WHERE NumeroOF=[00012020ESCANDALLO_OF].NumeroOF) IN ( SELECT REFERENCIA FROM [0001ESCANDALLO_ARTICULOS] WHERE MODELO<>'MAGNO' AND MODELO<>'ONE')
+
+-- [SQL-8]
+--update [00012020ESCANDALLO_OF] set ModeloEsc='ONE' WHERE NumeroOF IN (SELECT NumeroOF FROM [00012020ESCANDALLO_OF] where referencia like 'atO%')
+--UPDATE [00012020ESCANDALLO_OF] set ModeloEsc='ONE' WHERE (SELECT REFERENCIA FROM [00012020CABECERA_OF] WHERE NUMEROOF=[00012020ESCANDALLO_OF].NUMEROOF)='CCECGO'
+
+-- [SQL-9]
+--update [00012020ESCANDALLO_OF] set ModeloEsc='MAGNO' WHERE NumeroOF IN (SELECT NumeroOF FROM [00012020ESCANDALLO_OF] where referencia like 'atM%')
+
+-- [SQL-10]
+--update [00012020ARTICULOS] set PMCosto=UltimoCosto where (select count(Referencia) from [0001ESCANDALLO_ARTICULOS] where Referencia=[00012020ARTICULOS].Referencia)=0
+--================================================================================================
+
+/*
+SELECT * FROM [0001ESCANDALLO_ARTICULOS] where Referencia='TMI'
+SELECT * FROM [0001ESCANDALLO_ARTICULOS] where Referencia='ATM11' AND Fecha=20200301
+SELECT * FROM [0001ESCANDALLO_ARTICULOS] where Referencia='ECG11' AND MODELO='MAGNO' ORDER BY Fecha  --AND Fecha=20200301
+*/

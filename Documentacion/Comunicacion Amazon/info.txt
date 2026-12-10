@@ -1,0 +1,7 @@
+DOCUMENTACION
+https://docs.aws.amazon.com/es_es/AmazonRDS/latest/UserGuide/SQLServer.Procedural.Importing.Snapshots.html
+https://docs.aws.amazon.com/es_es/AmazonRDS/latest/UserGuide/Welcome.html
+https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html
+------------------------------------------------------------------------------------------------------------
+(Importacion de datos a una instancia de base de datos MySQL)
+https://docs.aws.amazon.com/es_es/AmazonRDS/latest/UserGuide/MySQL.Procedural.Importing.NonRDSRepl.html

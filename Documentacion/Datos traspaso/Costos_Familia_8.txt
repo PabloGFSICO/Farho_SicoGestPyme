@@ -1,0 +1,394 @@
+03178	8ST64/FilamentLED/DIM/27/E27				4895105610263						4,45		
+03199	8T7/LED/F/30/E27				4895105609656						1,76		
+05161	8T7/LED/DIM/F/30/E27				4895105609663						2,48		
+30202	7,5A60/LED/DIM/27/E27				4895105609120						3,31		
+37125	5G45/LED/DIM/30/E27				4895105609052						2,08		
+37126	5G45/LED/DIM/30/E14				4895105609069						2,08		
+37127	5R50/LED/DIM/30/E14				4895105609076						2,08		
+37128	9A60/LED/DIM/30/E27				4895105609083						2,26		
+37129	5C35/LED/DIM/27/E14				4895105609090						2,41		
+37130	6B35/LED/DIM/30/E14				4895105609106						2,07		
+37131	7MR16/LED/DIM/30/GU10				4895105609113						2,24		
+37132	5ST58/LEDfilament/DIM/27/E27				4895105611802						0,00		
+61007	Pendant, Brushed Nickel Finish				4895105612991						12,84		
+61008	Pendant, Oil Rubbed Bronze Finish				4895105613004						12,53		
+61015	Pendant, Blue Finish				4895105609953						12,97		
+61020	3 Light Cluster Pendant, Copper Finish				4895105609687						37,38		
+61034	Pendant, Matte Black Finish				4895105609700						12,60		
+61035	Pendant, Copper Finish				4895105609717						14,43		
+61036	Pendant, Chrome Finish				4895105609724						17,14		
+61037	Pendant, Brushed Nickel Finish				4895105609731						24,88		
+61038	Pendant, Washed Copper Finish				4895105609748						16,83		
+61039	Pendant, Brushed Copper Finish				4895105609755						15,81		
+61042	Academy LED Pendant, White Finish				4895105609762						27,80		
+61050	Pendant, Matte Black Finish				4895105609786						15,23		
+61051	Pendant, White Finish				4895105609793						15,23		
+61052	Nathan Pendant, Brushed Copper Finish				4895105609809						15,86		
+61053	Nathan Pendant, Matte Black Finish				4895105609816						13,70		
+61066	28 cm 15W LED Flush, White Finish				4895105611543						14,33		
+61067	Dimmable LED Wall Fixture, Black Finish				4895105611598						11,83		
+61068	Dimmable LED Wall Fixture, White Finish				4895105611604						11,83		
+61075	Dimmable LED Wall Fixture, Black Finish				4895105611734						14,48		
+62047	Academy Dimmable LED Wall Fixture, Textured Black Finish				4895105611789						34,14		
+62051	Pendant, Matte Black Finish				4895105609847						25,14		
+62055	Pendant, Chrome Finish				4895105609939						14,74		
+62274	Sylvestre 5 Light Chandelier, Brushed Nickel Finish						4895105612557				44,34		
+62278	Sylvestre 1 Light Wall Fixture, Brushed Nickel Finish						4895105612564				9,39		
+62279	Sylvestre 3 Light Wall Fixture, Brushed Nickel Finish						4895105612571				24,34		
+63039	Alexander 2 Light Wall Fixture, Brushed Nickel Finish						4895105612878				27,58		
+63040	Alexander 3 Light Wall Fixture, Brushed Nickel Finish						4895105612885				38,10		
+63048	33 cm Harwell 2 Light Flush, Amber Bronze Finish						4895105611468				11,50		
+63056	33 cm Harwell 2 Light Flush, Brushed Nickel Finish						4895105611475				11,50		
+63076	9W Cava 1 Light LED Wall Fixture, Chrome Finish						4895105612687				26,83		
+63079	Cava LED Pendant, Chrome Finish						4895105609946				25,81		
+63084	Boswell Pendant, Washed Copper Finish						4895105612892				22,24		
+63088	28 cm 15W LED Flush, Brushed Nickel Finish						4895105611550				14,33		
+63089	28 cm 15W LED Flush, Oil Rubbed Bronze Finish						4895105611536				14,33		
+63091	Pendant, Brushed Nickel Finish						4895105609861				12,48		
+63096	Pendant, Brushed Nickel Finish						4895105609878				16,98		
+63119	22W Cava 3 Light LED Wall Fixture, Chrome Finish						4895105612694				61,09		
+63120	Willow Dimmable LED Wall Fixture, Victorian Bronze Finish						4895105611666				27,85		
+63155	Ikarus Dimmable LED Wall Fixture, Weathered Steel Finish						4895105611796				41,71		
+63156	Marius Dimmable LED Wall Fixture, Oil Rubbed Bronze Finish						4895105611659				16,63		
+63157	Marius Dimmable LED Up and Down Light Wall Fixture, Oil Rubbed						4895105611642				28,30		
+63183	Skyview Dimmable LED Wall Fixture, Brushed Nickel Finish						4895105611697				46,33		
+63251	33 cm Cedric 2 Light Flush, Distressed Aluminum Finish						4895105611437				19,68		
+63267	33 cm Basset 2 Light Flush, Dark Pewter Finish						4895105611482				20,71		
+63268	Pendant, Matte Brushed Gun Metal Finish						4895105610720				19,51		
+63269	Pendant, Brushed Nickel Finish						4895105610737				19,51		
+63276	Morrison 3 Light Wall Fixture, Brushed Nickel Finish						4895105612434				38,24		
+63277	Morrison 2 Light Wall Fixture, Brushed Nickel Finish						4895105612427				27,46		
+63278	Morrison 1 Light Wall Fixture, Brushed Nickel Finish						4895105612410				14,65		
+63279	33 cm Morrison 2 Light Flush, Brushed Nickel Finish						4895105611451				26,83		
+63282	Stella Mira 6 Light Chandelier, Oil Rubbed Bronze Finish with						4895105612458				63,78		
+63283	Stella Mira 6 Light Chandelier, Brushed Nickel Finish						4895105612465				70,42		
+63284	Valery 2 Light Pendant, Matte Black Finish						4895105610744				24,98		
+63286	Pendant, Oil Rubbed Bronze Finish						4895105610959				19,22		
+63290	Pendant, Brushed Nickel Finish						4895105613011				18,71		
+63291	Pendant, Brushed Nickel Finish						4895105610966				17,00		
+63292	Pendant, Chrome Finish							4895105610973			13,91		
+63293	Pendant, Matte Grey Finish							4895105610980			22,38		
+63294	Pendant, Matte Brushed Gun Metal Finish							4895105610997			22,58		
+63296	LED Pendant, Matte Brushed Gun Metal Finish							4895105610782			24,09		
+63297	LED Pendant, Brushed Nickel Finish							4895105610799			33,92		
+63299	21W Cava II 3 Light LED Wall Fixture, Brushed Nickel Finish							4895105612700			57,61		
+63301	Pendant, Antique Steel Finish							4895105610805			19,18		
+63312	33 cm Glenford 2 Light Flush, Brushed Nickel Finish							4895105611444			43,09		
+63316	Barnwell 1 Light Wall Fixture, Textured Iron and Barnwood Finish							4895105612915			15,90		
+63325	Iron Hill 3 Light Island Pendant, Oil Rubbed Bronze Finish							4895105610751			52,11		
+63327	Emelie 3 Light Pendant, Oil Rubbed Bronze Finish							4895105610768			44,41		
+63346	Boswell Pendant, Brushed Nickel Finish							4895105612908			22,24		
+63369	Pendant, Oil Rubbed Bronze Finish							4895105610812			19,62		
+63370	Pendant, Oil Rubbed Bronze Finish							4895105610829			16,83		
+63371	Sophie Pendant, Antique Brass Finish							4895105610836			29,00		
+63372	Nathan Pendant, Brushed Nickel Finish							4895105610843			15,68		
+63373	Pendant Matte Black Finish							4895105610850			18,87		
+63382	Bonnie Pendant, Oil Rubbed Bronze Finish							4895105610867			16,52		
+63383	Pendant, Oil Rubbed Bronze Finish							4895105610874			16,32		
+63384	Sophie Pendant, Oil Rubbed Bronze Finish							4895105610881			26,80		
+63385	Pendant, Oil Rubbed Bronze Finish							4895105610898			13,17		
+63386	Pendant, Antique Brass Finish							4895105610904			16,40		
+63387	Pendant, Brushed Nickel Finish							4895105610911			19,83		
+63388	Bonnie Pendant, Brushed Nickel Finish							4895105610928			16,75		
+63389	Sophie Pendant, Brushed Nickel Finish							4895105610935			27,46		
+63395	Rozzano Dimmable LED Wall Fixture, Textured Iron Finish							4895105611727			40,17		
+63396	Cecilia Dimmable LED Wall Fixture, Brushed Nickel Finish							4895105611710			35,19		
+63418	Stella Mira 3 Light Chandelier, Oil Rubbed Bronze Finish with							4895105612472			31,20		
+63419	Stella Mira 3 Light Chandelier, Brushed Nickel Finish							4895105612489			33,89		
+63433	Iron Hill 4 Light Chandelier/Semi-Flush, Oil Rubbed Bronze Finish with							4895105612533			48,92		
+63434	Iron Hill 3 Light Wall Fixture, Oil Rubbed Bronze Finish with Highlights							4895105612496			36,64		
+63435	Iron Hill 1 Light Wall Fixture, Oil Rubbed Bronze Finish with Highlights							4895105612519			12,49		
+63447	Iron Hill Pendant, Oil Rubbed Bronze Finish							4895105610775			13,30		
+63455	Pendant, Brushed Nickel Finish							4895105609915			16,83		
+63458	Pendant, Chrome Finish							4895105609885			16,71		
+63459	Pendant, Matte Black Finish							4895105609892			14,76		
+63472	Brook Dimmable LED Wall Fixture, Textured Black Finish							4895105611680			30,58		
+63478	Barkley Dimmable LED Wall Fixture, Galvanized Steel Finish							4895105611703			29,03		
+63487	Skyline Dimmable LED Up and Down Light Wall Fixture, White Finish							4895105611611			38,21		
+63488	Skyline Dimmable LED Up and Down Light Wall Fixture, Polished							4895105611628			38,21		
+63489	Carson Dimmable LED Up and Down Light Wall Fixture, Brushed							4895105611635			43,15		
+63490	Cava II Dimmable LED Wall Fixture, Brushed Nickel Finish							4895105611673			39,08		
+63494	Abigail Pendant, Oil Rubbed Bronze Finish							4895105610942			15,73		
+63543	Iron Hill 1 Light Wall Fixture, Brushed Nickel Finish							4895105612526			13,03		
+63544	Iron Hill 3 Light Wall Fixture, Brushed Nickel Finish							4895105612502			38,43		
+63545	Iron Hill 4 Light Chandelier/Semi-Flush, Brushed Nickel Finish							4895105612540			51,61		
+63564	Pendant, Washed Copper Finish							4895105612984			17,31		
+63616	Brynn Pendant, Washed Copper Finish							4895105611857			22,19		
+63617	Canyon Pendant, Oil Rubbed Bronze Finish with Barnwood Accents							4895105611871			21,36		
+63618	Beatrix Pendant, Brushed Nickel Finish							4895105611888			28,00		
+63619	Stella Mira Pendant, Oil Rubbed Bronze Finish with Highlights							4895105611895			20,23		
+63620	Stella Mira Pendant, Brushed Nickel Finish							4895105611901			20,23		
+63622	Isadora Pendant, Oil Rubbed Bronze Finish with Highlights							4895105611918			22,24		
+63623	Isadora Pendant, Brushed Nickel Finish							4895105611925			22,24		
+63624	LED Pendant, White Finish							4895105611932			24,62		
+63625	LED Pendant, Brushed Nickel Finish							4895105611949			25,33		
+63626	LED Pendant, Copper Finish							4895105611956			22,96		
+63627	Waltz Pendant, Matte Black Finish							4895105611970			28,25		
+63630	Pendant, Brushed Nickel Finish							4895105611833			29,67		
+63631	Pendant, Matte Black Finish							4895105611840			29,67		
+63632	Iron Hill Pulley Pendant, Oil Rubbed Bronze Finish with Highlights							4895105611987			25,13		
+63639	Brynn Pendant, Brushed Nickel Finish							4895105611864			22,19		
+63640	LED Pendant, Brushed Nickel Finish							4895105611963			22,96		
+63661	Pendant, Brushed Nickel Finish							4895105612090			20,33		
+63663	Pendant, Brushed Nickel Finish							4895105612106			20,10		
+63664	Pendant, Matte Black Finish							4895105612113			19,92		
+63665	Pendant, Matte Black Finish							4895105612120			24,33		
+63666	Pendant, Matte Black Finish							4895105612137			21,32		
+63667	Pendant, Matte Black Finish							4895105612144			21,32		
+63668	Pendant, Oil Rubbed Bronze Finish							4895105612151			16,67		
+63669	Pendant, Brushed Nickel Finish							4895105612168			19,24		
+63670	Nolan 4 Light Chandelier/Semi-Flush, Oil Rubbed Bronze Finish with							4895105612175			47,77		
+63674	Zoa Pendant, Matte Brushed Gun Metal Finish							4895105612182			32,87		
+63675	Zoa 1 Light Wall Fixture, Brushed Nickel Finish							4895105612199			40,72		
+63676	Zoa Pendant, Brushed Nickel Finish							4895105612205			40,60		
+63678	Sierra 4 Light Chandelier, White Finish							4895105612212			60,68		
+63682	Branston 4 Light Chandelier, Brushed Nickel Finish							4895105612229			101,06		
+63683	Branston 1 Light Wall Fixture, Brushed Nickel Finish							4895105612236			19,50		
+63687	Zaro 4 Light Chandelier, Dark Pewter Finish							4895105612243			57,83		
+63688	Zaro 6 Light Chandelier, Iron Finish							4895105612250			78,41		
+63690	Evita 3 Light Chandelier, Distressed Aluminum and Gun Metal Finish							4895105612267			74,51		
+63691	Evita 1 Light Wall Fixture, Distressed Aluminum and Gun Metal Finish							4895105612274			16,92		
+63692	Pendant, Barnwood Finish							4895105612281			32,43		
+63693	Pendant, Oil Rubbed Bronze Finish							4895105612298			22,08		
+63697	Pendant, Champagne Brass Finish							4895105612304			38,09		
+63698	Pendant, Brushed Nickel Finish							4895105612311			38,09		
+63699	Iron Hill 3 Light Island Pulley Pendant, Brushed Nickel Finish							4895105612328			67,58		
+63700	22 cm Iron Hill 1 Light Semi-Flush, Brushed Nickel Finish							4895105612335			10,76		
+63701	22 cm Iron Hill 1 Light Semi-Flush, Oil Rubbed Bronze Finish with							4895105612342			10,23		
+63702	30 cm Iron Hill 1 Light Semi-Flush, Brushed Nickel Finish							4895105612359			13,91		
+63703	30 cm Iron Hill 1 Light Semi-Flush, Oil Rubbed Bronze Finish with							4895105612366			13,38		
+63704	Iron Hill 1 Light Wall Fixture, Washed Copper Finish							4895105612373			12,37		
+63705	Iron Hill Pendant, Washed Copper Finish							4895105612380			15,38		
+63706	33 cm Sophia 2 Light Flush, Oil Rubbed Bronze Finish with Highlights							4895105612397			17,20		
+63707	33 cm Sophia 2 Light Flush, Brushed Nickel Finish							4895105612403			17,37		
+63712	Emelie 3 Light Pendant, Galvanized Steel Finish							4895105612441			52,74		
+63713	Pendant, Barnwood Finish							4895105612588			17,91		
+63717	Pendant, Textured Iron Finish							4895105612625			52,14		
+63718	21W Aurelio 1 Light LED Wall Fixture, Brushed Nickel Finish							4895105612632			61,68		
+63719	Cava 5 Light LED Chandelier, Brushed Nickel Finish							4895105612649			129,59		
+63720	9W Cava 1 Light LED Wall Fixture, Brushed Nickel Finish							4895105612656			34,20		
+63721	22W Cava 3 Light LED Wall Fixture, Brushed Nickel Finish							4895105612663			86,87		
+63722	Andro LED Pendant, Brushed Nickel Finish					4895105612670					97,38		
+63727	Pendant, Barnwood Finish					4895105612595					53,63		
+63728	Pendant, Brushed Nickel Finish					4895105612601					51,31		
+63729	Pendant, Matte Brushed Gun Metal Finish					4895105612618					89,00		
+63735	Corina Dimmable LED Wall Fixture, Washed Copper Finish					4895105612724					32,39		
+63736	Corina Dimmable LED Wall Fixture, Matte Black Finish					4895105612731					31,05		
+63737	Corina Dimmable LED Pendant, Washed Copper Finish					4895105612748					34,98		
+63740	Maddox Dimmable LED Wall Fixture, Matte White Finish					4895105612755					28,44		
+63741	Maddox Dimmable LED Wall Fixture, Matte Black Finish					4895105612762					29,33		
+63746	Zion Dimmable LED Wall Fixture, Antique Brass Finish					4895105612779					48,65		
+63747	Zion Dimmable LED Wall Fixture, Textured Iron Finish					4895105612786					47,58		
+64000	Dimmable LED Wall Fixture, Weathered Patina Finish					4895105611741					21,34		
+64001	Dimmable LED Wall Fixture, Black Finish					4895105611758					18,67		
+64002	Dimmable LED Wall Fixture, Oil Rubbed Bronze Finish					4895105611765					29,79		
+64003	Dimmable LED Wall Fixture, Oil Rubbed Bronze Finish					4895105611772					22,81		
+64005	28 cm 15W LED Flush, Brushed Nickel Finish					4895105611512					14,48		
+64006	28 cm 15W LED Flush, Oil Rubbed Bronze Finish					4895105611529					14,48		
+64009	30 cm Lauderdale 15W LED Semi-Flush, Brushed Nickel Finish					4895105611581					28,82		
+64010	Academy LED Pendant, Black Finish					4895105609908					27,93		
+64011	28 cm 15W LED Flush, White Finish					4895105611567					18,84		
+64012	40 cm Lauderdale 25W LED Flush, Brushed Nickel Finish					4895105611574					35,91		
+65600	30,5 cm Extension Down Rod, Brushed Chrome Finish					4895105609199					4,61		
+65601	46 cm Extension Down Rod, Brushed Chrome Finish					4895105609205					5,03		
+65602	30,5 cm Extension Down Rod, Gun Metal Finish					4895105609212					4,61		
+65603	46 cm Extension Down Rod, Gun Metal Finish					4895105609229					5,03		
+65604	30,5 cm Extension Down Rod, Brushed Steel Finish					4895105609236					4,61		
+65605	46 cm Extension Down Rod, Brushed Steel Finish					4895105609243					5,03		
+65607	30,5 cm Extension Down Rod, Stainless Steel Finish					4895105609250					4,61		
+65609	46 cm Extension Down Rod, Stainless Steel Finish					4895105609267					5,03		
+65611	30,5 cm Extension Down Rod, Antique Nickel Finish					4895105609274					4,61		
+65612	46 cm Extension Down Rod, Antique Nickel Finish					4895105609281					5,03		
+65613	30,5 cm Extension Down Rod, Espresso Finish					4895105609298					4,27		
+65625	46 cm Extension Down Rod, Espresso Finish					4895105609304					4,69		
+65626	30,5 cm Extension Down Rod, Iron Finish					4895105609311					4,95		
+65627	46 cm Extension Down Rod, Iron Finish			4895105609328							5,36		
+65643	30,5 cm Extension Down Rod, Silver Finish			4895105605436							5,48		
+65644	46 cm Extension Down Rod, Silver Finish			4895105605443							6,06		
+65646	30,5 cm Extension Down Rod, Satin Chrome Finish			4895105605467							5,48		
+65647	46 cm Extension Down Rod, Satin Chrome Finish			4895105605474							6,06		
+65649	30,5 cm Extension Down Rod, Brushed Nickel Finish			4895105605498							5,48		
+65650	46 cm Extension Down Rod, Brushed Nickel Finish			4895105605504							6,06		
+65751	Atler LED Pendant, Matte White Finish			4895105612939							49,77		
+65754	40 cm Lucy 25W LED Semi-Flush, Brushed Nickel Finish			4895105612960							73,00		
+65755	Lucy LED Pendant, Brushed Nickel Finish			4895105612977							62,54		
+65759	Sirino 1 Light Wall Fixture, Matte Black			4895105612861							15,97		
+65763	30,5 cm Extension Down Rod, Dark Pewter Finish			4895105604484							5,91		
+65764	46 cm Extension Down Rod, Dark Pewter Finish			4895105604491							6,49		
+65767	20W Cava II 1 Light LED Wall Fixture, Brushed Nickel Finish			4895105612946							65,83		
+65768	25W Cava II 1 Light LED Wall Fixture, Brushed Nickel Finish			4895105612953							79,25		
+65775	Atler LED Pendant, Matte White Finish			4895105612922							68,71		
+72020	132 cm Urban Gale, Brushed Nickel, Indoor			4895105608901							52,00		
+72021	132 cm Urban Gale, White, Indoor			4895105608918							49,86		
+72024	Cascata, White, Misting Floor Fan			4895105609465							79,17		
+72039	182 cm Techno II, Titanium, Indoor			4895105609533							200,60		
+72052	132 cm Alloy, Brushed Nickel, Indoor			4895105609540							62,91		
+72054	122 cm Alta Vista, Stainless Steel, Indoor			4895105609557							84,64		
+72068	132 cm Bendan LED, Satin Chrome, Indoor			4895105609595							101,08		
+72069	132 cm Bendan LED, Satin Chrome, Indoor			4895105609601							101,08		
+72070	132 cm Bendan LED, White, Indoor			4895105604842							96,94		
+72071	132 cm Bendan LED, Dark Pewter, Indoor			4895105609618							101,08		
+72073	90 cm Contempra Trio, Brushed Nickel, Indoor			4895105609625							45,13		
+72076	137 cm Welford, Weathered Bronze, Indoor			4895105612045							62,15		
+72077	152 cm Cayuga, Brushed Nickel, Indoor			4895105609632							107,10		
+72112	105 cm Princess Euro, Dark Pewter/Chrome, Indoor			4895105610461							40,39		
+72113	105 cm Princess Euro, White, Indoor			4895105610423							37,91		
+72114	105 cm Kingston, Brushed Aluminum, Indoor			4895105610430							52,55		
+72118	105 cm Pearl, Stainless Steel, Indoor			4895105610447							60,80		
+72119	122 cm Audubon, Brushed Nickel, Indoor			4895105610454							74,87		
+72140	132 cm Bendan, White, Indoor		4895105608833								75,35		
+72154	132 cm Everett, Espresso, Indoor		4895105608000								59,23		
+72173	172 cm Stoneford, Nickel Luster, Indoor		4895105611819								211,40		
+72180	112 cm Halley, White, Indoor		4895105605610								71,77		
+72181	112 cm Halley, Brushed Nickel, Indoor		4895105605658								77,51		
+72185	105 cm Vegas, White, Indoor		4895105605719								30,80		
+72205	122 cm Barnett, Barnwood, Indoor		4895105612076								99,28		
+72207	132 cm Graham, White, Indoor		4895105612052								111,80		
+72208	132 cm Graham, Nickel Luster, Indoor		4895105612069								112,69		
+72209	122 cm Barnett, White, Indoor		4895105612083								98,39		
+72210	132 cm Great Falls, White, Indoor/Outdoor		4895105611826								98,35		
+72211	122 cm Oscar, Brushed Nickel, Indoor		4895105612816								119,60		
+72220	132 cm Bendan, Satin Chrome, Indoor		4895105607959								76,53		
+72235	137 cm Welford LED, Weathered Bronze, Indoor		4895105612823								94,91		
+72248	254 cm Widespan, Matte Black, Indoor		4895105612793								304,47		
+72249	254 cm Widespan, Brushed Nickel, Indoor		4895105612809								327,51		
+72250	153 cm Willa, Brushed Nickel, Indoor		4895105612830								132,47		
+72251	117 cm Carla, White, Indoor		4895105612847								101,85		
+72253	132 cm Pierre, White, Indoor		4895105612854								131,41		
+72268	142 cm Industrial, White, Indoor		4895105605702								41,85		
+72272	105 cm Vegas, Brushed Aluminum, Indoor		4895105602824								33,73		
+72289	105 cm Jet I, Brushed Nickel, Indoor		4895105608024								40,17		
+72290	105 cm Jet Plus, Brushed Nickel, Indoor		4895105608031								66,91		
+72368	105 cm Jasmine, Dark Pewter/Chrome, Indoor		4895105604606								87,07		
+72415	90 cm Princess, Radiance II Dark Pewter/Chrome, Indoor		4895105608307								40,91		
+72417	90 cm Colosseum, Brushed Nickel, Indoor		4895105603784								76,06		
+72419	122 cm Industrial, Satin Nickel, Indoor		4895105603760								36,13		
+72420	90 cm Colosseum, White, Indoor		4895105608895								73,39		
+72421	Silver Stream, Chrome, 3-in-1 Portable Fan		4895105609038								47,18		
+72422	132 cm Mountain Gale, Silver, Indoor/Outdoor		4895105608932								45,75		
+72423	132 cm Mountain Gale, White, Indoor/Outdoor		4895105608925								45,75		
+72424	76 cm Flora Royale, White, Indoor		4895105608949								42,40		
+72471	60 cm Quince, White, Indoor		4895105608888								52,63		
+72485	132 cm Comet Tiffany, Espresso, Indoor		4895105608093								79,66		
+72501	142 cm Industrial, Silver, Indoor								4895105607966		42,63		
+72505	122 cm Celestia II, Brushed Aluminum, Indoor								4895105607973		107,41		
+72530	112 cm Celestia, Chrome, 3 Wengue Blades, Remote Control Included								4895105604811		109,50		
+72546	132 cm Havanna, Brushed Aluminum, Indoor								4895105604859		90,02		
+72557	132 cm Bendan, Satin Chrome, Indoor								4895105604880		76,53		
+72559	132 cm Arius, Chrome, Indoor								4895105604897		110,22		
+72564	132 cm Bendan, Dark Pewter, Indoor								4895105608291		76,53		
+72598	122 cm Cumulus, White, Indoor								4895105608321		91,83		
+72715	Yucon I, Black and Silver, Pedestal Fan								4895105608468		57,63		
+72716	Yucon II, Black and Silver, Floor Fan								4895105608451		38,24		
+72723	Highland I, Black, Tower Fan								4895105608482		40,59		
+77005	Teardrop Pull Chain, Polished Brass Finish								4895105611130		0,82		
+77029	Light Bulb Coin Pull Chain, Brushed Nickel Finish								4895105611055		0,75		
+77030	Light Bulb Coin Pull Chain, Oil Rubbed Bronze Finish								4895105611093		0,75		
+77036	Fan Coin Pull Chain, Brushed Nickel Finish								4895105611062		0,75		
+77083	Fan Coin Pull Chain, Oil Rubbed Bronze Finish								4895105611109		0,75		
+77096	Beaded Ball Pull Chain, Oil Rubbed Bronze Finish								4895105611086		1,60		
+77108	Trophy Pull Chain, Antique Brass Finish								4895105611123		1,13		
+77173	Clear Glass Fan and Bulb Pull Chains, Brushed Nickel Finish, 2-Pack								4895105611000		3,77		
+77185	Beaded Ball Pull Chain, Matte Black Finish								4895105611178		1,31		
+77188	Trophy Pull Chain, Matte Black Finish								4895105611161		1,15		
+77189	Light Bulb Coin Pull Chain, Matte Black Finish								4895105611147		0,75		
+77194	Fan Coin Pull Chain, Matte Black Finish								4895105611154		0,75		
+77214	Trophy Pull Chain, Oil Rubbed Bronze Finish								4895105611079		1,16		
+77215	Trophy Pull Chain, Brushed Nickel Finish								4895105611024		1,19		
+77217	Ball Pull Chain, Brushed Nickel Finish								4895105611031		1,22		
+77222	Soccer Ball Pull Chain, Brushed Nickel Finish								4895105611185		1,09		
+77289	Acrylic Diamond Pull Chain, Chrome Finish								4895105611048		0,83		
+77290	Walnut Wooden Ball Pull Chain, Antique Brass Finish								4895105611116		0,70		
+77292	White Wooden Cone Pull Chain, Chrome Finish								4895105611017		0,50		
+77713	40,6 cm Polyurethane Medallion, White Finish								4895105611215		12,48		
+77732	40,6 cm Smooth Plastic Medallion, White Finish								4895105611222		4,81		
+77733	40,6 cm Round Beaded Plastic Medallion, White Finish								4895105611239		4,81		
+77750	35,6 cm Polyurethane Medallion, White Finish								4895105611246		8,96		
+77752	50,8 cm Polyurethane Medallion, White Finish					4895105611253					17,41		
+77754	71,1 cm Polyurethane Medallion, White Finish					4895105611260					33,32		
+77757	53,3 cm Polyurethane Medallion, White Finish					4895105611277					22,70		
+77841	4 Speed Radio Frequency Ceiling Fan and Light Remote Control					4895105608789					27,45		
+77843	4 Speed Infrared Ceiling Fan and Light Remote Control					4895105608802					19,01		
+77874	3 Speed Radio Frequency Ceiling Fan and Light Remote Control					4895105608796					24,10		
+78007	122 cm Lavada, Satin Chrome, Indoor					4895105608635					108,04		
+78008	132 cm FANtastic, Brushed Chrome, Indoor					4895105608642					166,30		
+78010	105 cm Athena, Antique Nickel, Indoor					4895105608659					94,69		
+78017	132 cm Comet, White, Indoor					4895105600769					60,08		
+78155	132 cm Wave Form, Titanium, Indoor					4895105604354					0,00		
+78158	76 cm Turbo Swirl, Titanium, Indoor					4895105600608					39,81		
+78171	132 cm Monarch Trio, Polished Brass, Indoor					4895105600547					55,56		
+78174	105 cm Airplane, Silver, Indoor					4895105600486					45,22		
+78182	132 cm Comet, Titanium, Indoor					4895105600509					62,99		
+78199	105 cm Princess Trio, Polished Brass, Indoor					4895105600394					39,54		
+78261	105 cm Jet II, White, Indoor					4895105608727					37,40		
+78263	122 cm Industrial, Chrome, Indoor					4895105600080					41,40		
+78264	105 cm Nevada, Iron, Indoor					4895105608734					40,63		
+78265	105 cm Princess Trio, Antique Brass, Indoor					4895105608741					42,89		
+78269	122 cm Monarch, White, Indoor					4895105601698					46,83		
+78270	132 cm Techno, Titanium, Indoor					4895105608765					136,97		
+78274	105 cm Capitol, Brushed Steel, Indoor					4895105608772					37,03		
+78321	90 cm Portland, Ambiance Chrome, Indoor					4895105600240					32,81		
+78324	105 cm Princess Trio, White and Polished Brass, Indoor					4895105600400					36,81		
+78337	122 cm Industrial, White, Indoor					4895105600226					34,74		
+78370	132 cm Cyclone, Brushed Steel, Indoor					4895105600677					47,64		
+78545	132 cm Hercules, Brushed Nickel, Indoor					4895105605313					81,12		
+78623	142 cm Industrial, Espresso, Indoor					4895105607980					42,63		
+78631	60 cm Quince, Chrome, Indoor					4895105608871					55,40		
+78673	76 cm Turbo II, White, Indoor					4895105601766					45,99		
+78703	105 cm Jet Plus, White, Indoor					4895105610645					63,26		
+78704	90 cm Princess Radiance II, White, Indoor					4895105610652					37,63		
+78708	105 cm Capitol, White, Indoor					4895105610669					37,03		
+78709	105 cm Capitol, Gun Metal, Indoor		4895105610676								37,88		
+78710	90 cm Portland Ambiance, White, Indoor		4895105610683								32,09		
+78711	76 cm Turbo Swirl, Gun Metal, Indoor		4895105610690								46,97		
+78719	132 cm Comet, Matte Black, Indoor		4895105610706								59,49		
+78753	132 cm Helix Fusion, Chrome, Indoor		4895105601742								103,26		
+78763	76 cm Wengue, Chrome, Indoor		4895105608048								51,43		
+78764	105 cm Alloy, Gun Metal, Indoor		4895105608055								51,43		
+78788	76 cm Flora Royale, Satin Chrome, Indoor		4895105605740								46,18		
+78792	3 Speed Infrared Ceiling Fan and Light Remote Control		4895105601797								17,00		
+78800	4 Speed Wall Control		4895105602121								6,77		
+78801	4 Speed Wall Control with Light Switch		4895105602114								7,23		
+78864	30,5 cm Extension Down Rod, Antique Brass Finish		4895105602152								5,48		
+78865	46 cm Extension Down Rod, Antique Brass Finish		4895105602169								6,24		
+78867	30,5 cm Extension Down Rod, Brushed Aluminum Finish		4895105602183								5,91		
+78868	46 cm Extension Down Rod, Brushed Aluminum Finish		4895105602190								6,49		
+78870	30,5 cm Extension Down Rod, Titanium Finish		4895105602213								5,48		
+78871	46 cm Extension Down Rod, Titanium Finish		4895105602220								6,06		
+78876	30,5 cm Extension Down Rod, White Finish		4895105602275								5,06		
+78877	46 cm Extension Down Rod, White Finish		4895105602282								5,61		
+78882	30,5 cm Extension Down Rod, Polished Brass Finish		4895105602336								5,48		
+78883	46 cm Extension Down Rod, Polished Brass Finish		4895105602343								6,06		
+78885	30,5 cm Extension Down Rod, Chrome Finish		4895105602367								5,91		
+78886	46 cm Extension Down Rod, Chrome Finish		4895105602374								6,49		
+78888	30,5 cm Extension Down Rod, Satin Brass Finish		4895105602398								5,48		
+78889	46 cm Extension Down Rod, Satin Brass Finish		4895105602404								6,06		
+81066	4,1 cm Frosted Ribbed Bell Shade		4895105611291								2,45		
+81094	4,1 cm Frosted Pleated Shade		4895105611307								2,06		
+81095	4,1 cm Clear Seeded Bell Shade		4895105611284								3,01		
+81098	4,1 cm Milky Scavo Bell Shade		4895105611314								2,64		
+81277	4,1 cm Beveled Clear Glass Bell Shade		4895105611321								2,47		
+81314	4,1 cm Clear with White Rope Shade		4895105611352								7,16		
+81405	4,1 cm Van Gogh Shade		4895105611369								7,16		
+81409	4,1 cm Charcoal Swirl Shade		4895105611376								5,86		
+81422	4,1 cm Brown Marbleized Bell Shade		4895105611338								3,22		
+81479	4,1 cm Crystal Clear Pleated Shade	4895105611345									2,06		
+85008	4,1 cm Ice Dome Shade	4895105611383									4,04		
+87035	28,8 cm Tiffany Diffuser	4895105610072									19,54		
+87037	4,2 cm Clear Ribbed Bell Shade	4895105610096									2,81		
+87038	4,4 cm Frosted Ribbed Bell Shade	4895105610102									2,24		
+87039	6,6 cm Opal Frosted Shade	4895105610119									4,45		
+87040	19,7 cm Opal Frosted Drum Shade	4895105610126									6,97		
+87041	24 cm Opal Frosted Drum Shade with Chrome Band	4895105610133									15,77		
+87042	13 cm Opal Frosted Drum Shade	4895105610140									4,36		
+87043	17,8 cm Opal Frosted Drum Shade	4895105610157									10,29		
+87044	21,7 cm Frosted Mushroom Shade	4895105610164									4,54		
+87045	13,1 cm Opal Frosted Mushroom Shade	4895105610171									3,03		
+87046	19,1 cm Opal Frosted Mushroom Shade	4895105610188									6,49		
+87047	19,1 cm Amber Scavo Mushroom Shade	4895105610195									8,71		
+87048	13,1 cm Opal Frosted Mushroom Shade	4895105610201									5,36		
+87049	6,6 cm Opal Mushroom Shade	4895105610218									4,66		
+87050	7,5 cm Opal Frosted Mushroom Shade	4895105610225									4,15		
+87051	6,8 cm Opal Frosted Mushroom Shade	4895105610232									4,37		
+87052	13,9 cm Opal Frosted Mushroom Shade	4895105610249									4,76		
+87053	6,4 cm Opal Dome Shade with Chrome Band	4895105610256									6,03		

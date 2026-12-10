@@ -1,0 +1,15 @@
+Hola Pablo 
+
+Disculpa el retraso con todo que esto del coronavirus nos ha puesto a todos patas arriba. Te adjunto  Excel con cosas que necesito importar al programa
+
+Patri Datos, contiene todos los datos de clientes, empresas y puntos, en la tabla de empresas, hay unas columnas en amarillo que pertenece a información del programa viejo, no me he atrevido a eliminarlas porque Hugo  hizo algo para que me cambiara automáticamente la forma de pago del viejo con el código del nuevo, y tenia miedo que cogiera información de esas columnas y estropearlo
+Hay algunos que tienen el descuento en blanco, es porque no tienen nada grabado en el programa, que se queden así
+
+Te adjunto el Excel de los riesgos, para importarlos con el CIF, si hay alguno que no exista en el programa no pasa nada, puede que lo hayan pedido para consultar una posible operación y no haya salido  
+
+Lo que habíamos hablado de los descuentos, necesitamos que para todos los ventiladores, salga un descuento del 55% independientemente del descuento que tenga el punto o la empresa. 
+El lunes trabajare en  la tarifa de emisores para enviarte, y empezar a hacer factura y todo
+
+Si necesitas llamarme este es mi móvil de Farho 658107714
+
+Gracias

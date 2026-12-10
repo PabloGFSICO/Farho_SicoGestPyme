@@ -1,0 +1,60 @@
+La Comisión Europea no puede divulgar esos algoritmos. No obstante, la estructura de los números de identificación a efectos del IVA figura en el cuadro siguiente.
+
+
+Estructura del número de identificación a efectos del IVA
+Estado miembro	Estructura	Formato*
+AT-Austria	ATU99999999	Un bloque de 9 caracteres
+BE-Bélgica	BE0999999999
+BE1999999999	Un bloque de 10 cifras
+BG-Bulgaria	BG999999999 o
+BG9999999999	Un bloque de 9 cifras o un bloque de 10 cifras
+CY-Chipre	CY99999999L	Un bloque de 9 caracteres
+CZ-Chequia	CZ99999999 o
+CZ999999999 o
+CZ9999999999
+Un bloque de 8, 9 o 10 cifras
+DE-Alemania	DE999999999	Un bloque de 9 cifras
+DK-Dinamarca	DK99 99 99 99	Cuatro bloques de 2 cifras
+EE-Estonia	EE999999999	Un bloque de 9 cifras
+EL-Grecia	EL999999999	Un bloque de 9 cifras
+ES-España	ESX9999999X4	Un bloque de 9 caracteres
+FI-Finlandia	FI99999999	Un bloque de 8 cifras
+FR-Francia	FRXX 999999999	Un bloque de 2 caracteres y un bloque de 9 cifras
+GB-Reino Unido	GB999 9999 99 o
+GB999 9999 99 9995 o
+GBGD9996 o
+GBHA9997	Un bloque de 3 cifras, un bloque de 4 cifras y un bloque de 2 cifras; o lo mismo seguido de un bloque de 3 cifras; o un bloque de 5 caracteres
+HR-Croacia	HR99999999999	Un bloque de 11 cifras
+HU-Hungría	HU99999999	Un bloque de 8 cifras
+IE-Irlanda	IE9S99999L
+IE9999999WI	Un bloque de 8 caracteres o un bloque de 9 caracteres
+IT-Italia	IT99999999999	Un bloque de 11 cifras
+LT-Lituania	LT999999999 o
+LT999999999999	Un bloque de 9 cifras o un bloque de 12 cifras
+LU-Luxemburgo	LU99999999	Un bloque de 8 cifras
+LV-Letonia	LV99999999999	Un bloque de 11 cifras
+MT-Malta	MT99999999	Un bloque de 8 cifras
+NL-Países Bajos	NLSSSSSSSSSSSS	Un bloque de 12 caracteres
+PL-Polonia	PL9999999999	Un bloque de 10 cifras
+PT-Portugal	PT999999999	Un bloque de 9 cifras
+RO-Rumania	RO999999999	Un bloque de mínimo 2 cifras y máximo 10 cifras
+SE-Suecia	SE999999999999	Un bloque de 12 cifras
+SI-Eslovenia	SI99999999	Un bloque de 8 cifras
+SK-Eslovaquia	SK9999999999	Un bloque de 10 cifras
+
+Observaciones:
+*: El formato excluye el prefijo de 2 caracteres alfabéticos (letras)
+9: Una cifra
+X: Una letra o una cifra
+S: Una letra; una cifra; "+" o "*"
+L: Una letra
+
+Notas:
+1: El primer carácter después del prefijo es siempre "U".
+2: La primera cifra después del prefijo es siempre cero ("0").
+3: El (nuevo) formato de 10 cifras resulta de añadir un cero al principio del (antiguo) formato de 9 cifras.
+4: El primer carácter y el último deben ser alfabéticos o numéricos; pero no pueden ser los dos numéricos.
+5: Identifica a los operadores del sector.
+6: Identifica a los ministerios.
+7: Identifica a las autoridades sanitarias.
+8: Se diferencian las mayúsculas y minúsculas. Respete la sintaxis precisa indicada del número de IVA.

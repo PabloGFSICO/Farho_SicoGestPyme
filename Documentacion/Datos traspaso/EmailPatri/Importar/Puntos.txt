@@ -1,0 +1,1011 @@
+Código	Nombre	Empresa	Dirección Física -> Dirección completa	Dirección Física -> Código Postal	Dirección Física -> Nombre Provincia	Dirección Física -> Nombre Población	Dirección Física -> País -> Nombre	Agente Comercial -> Nombre	Descuento			
+1937	Gorilla Cases GmbH	1937	Aufgang B 2 OG  Oranienstr 183-184    -	10999	ALEMANIA	Berlin	ALEMANIA	20				
+1443	Comercial Cairó	1443	Avda. de Salou, 55    -			Andorra la Vella	ANDORRA	23	DESCUENTO 54%			
+1726	Magatzem Jocor	1726	Crta. Comella, 4-6    -	AD 500		Andorra la Vella	ANDORRA	20				
+1476	Stiebel Eltron (Aus) Pty Ltd	1476	4/8 Rocklea Drive, Port Melbourne, 3207    -	VIC 3207	AUSTRALIA	VICTORIA	AUSTRALIA	20				
+1753	Servi- Vite Cord. Serrurerie	1753	Rue Prosper Matthijs, 12    -		BELGICA	1190 Bruselas	BELGICA	20	DESCUENTO 54%			
+1663	Beel Techologies Inc.	1663	3705 Place de la Java, Suite 170    -			J4Y0E4- Brossard	CANADA	20	DESCUENTO 54%			
+1660	Shafter Bros. Inc.	1660	259 Van Horne Ave.    -	H2V 1H9		Montreal.	CANADA	20				
+1661	Nexus Energy Products Inc.	1661	7- 186 Cochlan    -	R6M 1G5		Morden- Mb	CANADA	20				
+1597	Climaseguro y Cia. Limitada	1597	Avda. 10 de julio, 237    -		Santiago de Chile	Santiago Región Metropolitana	CHILE	20	DESCUENTO 54%			
+1593	Astersa	1593	Avda. Valle Norte, 890 Of.101. Cdad. Huechuraba    -			Santiago de Chile	CHILE	20	DESCUENTO 54%			
+1494	Greentek, Ltda.	1494	San Ignacio de Loyola, 738    -			Santiago de Chile	CHILE	20				
+1843	Henan Suntex Trading Co.,Ltd	1843	Rm.300 Yuzi Building 22   -	450002	Henan Province	Zhengzhou City	CHINA	20	DESCUENTO 54%			
+1538	Christodoulos Tsialikkis, ltd	1538	121, Ayas Fylaxeos str    -			3084- Limassol	CHIPRE	20	DESCUENTO 60%			
+1295	M. Hadjioannou, Ltd.	1295	Aegeos 8C&D, Pallouriotissa 1621   -			Nicosia	CHIPRE	20	DESCUENTO 45%			
+1888	FARHO COLOMBIA SAS	1888	km 19 via Calera Sopo    -			Bogotá	COLOMBIA	20	DESCUENTO TARIFA 55%			
+1619	Intérmica - Colombia	1619	C/ 127 B Bis, nº 49-27    -			Bogotá- COLOMBIA	COLOMBIA	20				
+1708	Green Soul Engineering, S.A.	1708	600 norte, 50 oeste de la Estación Bomberos    -		COSTA RICA	Santo Domingo. Heredia	COSTA RICA	20	DESCUENTO 54%			
+1054	ABM La Coruña	35	C/ Gutemberg, 34 Nave B (Pol la Grela-Bens)    -	15008	A CORUÑA	LA CORUÑA	ESPAÑA	29	DESCUENTO 56%			
+1056	ABM Santiago de Compostela	35	C/ Pasteur, 7 A (Pol. del Tambre)    -	15890	A CORUÑA	SANTIAGO DE COMPOSTELA	ESPAÑA	29	DESCUENTO 56%			
+2127	BALADRON NOROESTE SL	2127	PI DEL TAMBRE VIA MARCONI 5  BJ -	15890	A CORUÑA	Santiago de Compostela	ESPAÑA	29	DESCUENTO 52%			
+90	Dielectro Galicia, S.A.	90	Avda. de la Prensa-Pol. Sabón 55   -	15142	A CORUÑA	Arteixo	ESPAÑA	29	DESCUENTO 54%			
+2138	DIELECTRO INDUSTRIAL CENTRO CEE	90	AV DE FINISTERRE 20   -	15270	A CORUÑA	Cee (La Coruña)	ESPAÑA	29	DESCUENTO 54%			
+1817	Digamel Coruña	1816	C/ Galileo Galilei, Pol. A Grela    -	15008	A CORUÑA	La Coruña	ESPAÑA	29	DESCUENTO 54%			
+1818	Digamel Santiago	1816	Via Arquimedes, Pol.Ind.Del Tambre 5   -	15890	A CORUÑA	Santiago de Compostela	ESPAÑA	29	DESCUENTO 54%			
+1293	Distelga Bergondo- Coruña	1293	C/ Gral Salcedo Molinonuevo, 3-5 Ed. Batan    -	15009	A CORUÑA	La Coruña	ESPAÑA	29	DESCUENTO 45%			
+13	Eleko Galicia,S.L.	13	Av Pol. La Grela-Bens  C/Pasteur   nave - 5y13	15008	A CORUÑA	LA CORUÑA	ESPAÑA	29	DESCUENTO 54%			
+1841	Galektra Coruña	1608	Pol. Ind. La Grela - C/ Hermita 1   -	15008	A CORUÑA	La Coruña	ESPAÑA	29	DESCUENTO 56%			
+1585	Juán Loureda, S.L.	1588	C/ José Mª Hernansaez, 29    -	15009	A CORUÑA	La Coruña	ESPAÑA	29	DESCUENTO 45%			
+1651	Kilovatio Coruña	1651	PI La Grela Severo Ochoa 73   -	15008	A CORUÑA	La Coruña	ESPAÑA	29	Descuento 58%			
+1146	Kilovatio La Coruña S.L.	1458	Carretera Baños de Arteixo, 18    -	15008	A CORUÑA	La Coruña	ESPAÑA	29	DESCUENTO 56%			
+1573	Kilovatio Santiago de Compostela	1651	Pol. del Tambre, Vía Faraday, 41- A    -	15890	A CORUÑA	Santiago de Compostela	ESPAÑA	29	DESCUENTO 56%			
+1654	Kilovatio Santiago	1651	Pol. del Tambre. Vía Faraday, 41A    -	15890	A CORUÑA	Santiago de Compostela	ESPAÑA	29	Descuento 58%			
+97	Metalux Coruña	34	P.I. RIO DO POZO Rua dos Ceramistas 110-111    -	15578	A CORUÑA	Narón	ESPAÑA	29	Descuento 58%			
+272	Metalux Ferrol, S.A.	34	Uruguay 10-12   -	15404	A CORUÑA	El FERROL	ESPAÑA	29	Descuento 58%			
+1928	DIEXFE	1928	P.I. LA GRELA C/ ARQUIMEDES NAVE 5    -	15008	A CORUÑA	La Coruña	ESPAÑA	29	DESCUENTO 50%	5%		
+1882	Novelec Atlántico	1882	C/ Severo Ochoa, 7    -	15008	A CORUÑA	La Coruña	ESPAÑA	29	DESCUENTO 56%			
+1968	SOGARPA SUMINISTROS ELECTRICOS SL	1968	C/ GUTEMBERG 40A   -	15008	A CORUÑA	La Coruña	ESPAÑA	29	DESCUENTO 54%			
+2258	VOLTA MATERIAL ELECTRICO SL	2258	JUAN DE LA CIERVA 22  BJ -	15008	A CORUÑA	La Coruña	ESPAÑA	29	DESCUENTO 54%			
+1731	Berdín Alava, S.L.	1731	Canal de Santo Tomás, 1    -	1103	ALAVA	Vitoria- Gasteiz	ESPAÑA	28	DESCUENTO 55%			
+1240	Elektra S.A Álava- Vitoria	1225	C/ Capelamendi, 10 (P.I BETOÑO)    -	1013	ALAVA	VITORIA	ESPAÑA	28	DESCUENTO 56%			
+1775	Guerin Vitoria	292	Avenida de Cantabrico Pabellon 20-21-22-23 16   -	1313	ALAVA	vitoria	ESPAÑA	28	DESCUENTO 54%			
+2179	LUIS PINTO	2179	3 CALLE 36-20 ZONA 11 COLONIA UTATLÁN 2    -	1011	ALAVA	CIUDAD DE GUATEMALA	ESPAÑA	28	DESCUENTO 60%			
+1782	Saltoki Araba S.A.	1782	Pol. Ind. Betoño C/Portal de Zurbano, 3    -	1013	ALAVA	VITORIA	ESPAÑA	28	DESCUENTO TARIFA 55%			
+1015	ABM Albacete	35	Avda. Cronista Mateo y Sotos, 32    -	2006	ALBACETE	ALBACETE	ESPAÑA	31	DESCUENTO 56%			
+1383	AME Albacete, S.L.	1383	P.I. Campollano. C/ B nº 30,    -	2007	ALBACETE	ALBACETE	ESPAÑA	31	DESCUENTO TARIFA 55%			
+1483	CEALSA Albacete	1482	Pol. Ind. Romica. C/ Cuatro, parcela 46    -	2006	ALBACETE	Albacete	ESPAÑA	31	DESCUENTO 43%			
+1336	Electrofil Albacete	1258	Pol. Ind. Campollano, C/ B 12   -	2005	ALBACETE	Albacete	ESPAÑA	31	DESCUENTO 54%			
+1508	Hispanofil Albacete	24	Avda. Cero, 24 Pol. Ind. Campollano    -	2007	ALBACETE	Albacete	ESPAÑA	31	DESCUENTO TARIFA 55%			
+1849	Novelec Los Llanos	1849	Calle B, 12 (P.I. De Campollano)    -	2007	ALBACETE	ALBACETE	ESPAÑA	31	DESCUENTO 56%			
+1398	Sueto Albacete	242	Pl.Campollano Avda. 1ª 20   -	2007	ALBACETE	ALBACETE	ESPAÑA	31	DESCUENTO 54%			
+1042	ABM Alicante	35	C/ Estrella Polar, 4A Pol. Ind. Llano del Espartal    -	3007	ALICANTE	Espartal	ESPAÑA	31	DESCUENTO 56%			
+1378	AME Alcoi	1317	Pol. Ind. Cotes Baixes, 2    -	3804	ALICANTE	ALCOY	ESPAÑA	31	DESCUENTO TARIFA 55%			
+1380	AME Finestrat	1317	Pol. Ind. La Cala    -	3509	ALICANTE	FINESTRAT	ESPAÑA	31	DESCUENTO TARIFA 55%			
+1382	AME Vinalopo	1317	Pol. Ind. Salinetas. C/ L´Arenal, 13    -	3610	ALICANTE	Petrel	ESPAÑA	31	DESCUENTO TARIFA 55%			
+1474	CEF Alicante Grupo Levante	299	Estrella Polar, 39  Nave 5Pol.Ind.Babel    -	3007	ALICANTE	Espartal	ESPAÑA	31	DESCUENTO 52%			
+2907	CEF BENIDORM	299	PI LA CALA C/ ALFAZ DEL PI 2 PTA 1 ESQ C/ GANDIA    -	3509	ALICANTE	Finestrat	ESPAÑA	31	DESCUENTO 52%			
+2909	CEF BENISSA	299	PI LA PEDRERA C/ DENIS PAPIN 9  BJ -	3720	ALICANTE	Benissa	ESPAÑA	31	DESCUENTO 52%			
+2908	CEF TORREVIEJA	299	PI CASA GARNDE C/ANTONIO RUIZ COVES 8   -	3180	ALICANTE	Torrevieja	ESPAÑA	31	DESCUENTO 52%			
+1565	Elcom Air, S.L.	1565	Cr. Orihuela- Abanilla, Km 1. Apdo 195    -	3300	ALICANTE	Orihuela	ESPAÑA	31	DESCUENTO 55%			
+1366	Electro Novelda Sum. Electricos, S.L.	1366	C/ Sargento Navarro 51   -	3660	ALICANTE	Novelda	ESPAÑA	31	DESCUENTO 54%			
+1266	Electro-Stocks Alicante	1458	P.L.Rabasa c/Benidoleig-Naves 2-1 y 4(detras Decat    -	3009	ALICANTE	Alicante	ESPAÑA	31	DESCUENTO 56%			
+1764	Electro-Stocks Torrevieja	1458	Acacio Rebagliato, 27. Pol. Casagrande    -	3183	ALICANTE	Torrevieja	ESPAÑA	31	DESCUENTO 56%			
+1337	Electrofil Elche	1258	Ctra. Murcia Km 2    -	3205	ALICANTE	Elche	ESPAÑA	31	DESCUENTO 54%			
+1574	Jaen Mat. Eléctrico Alicante	214	C/ Rosa de los Vientos, 34    -	3007	ALICANTE	Alicante	ESPAÑA	31	DESCUENTO TARIFA 55%			
+214	Jaen Material Electrico, S.L.	214	C/ Mariano Benillure 83   -	3201	ALICANTE	ELCHE	ESPAÑA	31	DESCUENTO TARIFA 55%			
+1504	Lucero de Levante,S.L.	1504	Camino Viejo de Elche 3   -	3007	ALICANTE	Espartal	ESPAÑA	31	DESCUENTO 55%			
+1830	Novelec Marina S.L.	1830	Madrigueras Sud A 40   -	3700	ALICANTE	Denia	ESPAÑA	31	DESCUENTO 56%			
+2117	ELECTRICIDAD VIDAL SL	2117	RAMON Y CAJAL 10   -	3700	ALICANTE	Denia	ESPAÑA	31				
+113	SALA MARTIN RUEDA, S.L	113	Clara Campoamor 17   -	3206	ALICANTE	ELCHE	ESPAÑA	31	DESCUENTO 45%			
+2410	Soluziones Electricas Cables, S.L.	2410	C/ Diego Pascual Oliver, 3 Bajo    -	3206	ALICANTE	Elche	ESPAÑA	31	DESCUENTO 45%			
+1795	Sum.de Electrodomesticos,.S.A. - SUESA	1795	Pol.In.Las Atalayas-Avdade la Antigua Peseta 71-74   -	3114	ALICANTE	Alicante	ESPAÑA	31	DESCUENTO 48%			
+1285	Carlos Alcaraz Almería	1284	Pol. Ind. Cortijo Grande. C/ Benitagla 4   -	4007	ALMERIA	ALMERÍA	ESPAÑA	21	DESCUENTO 54%			
+1912	Cematel Almería	1908	Av. Mare Nostrum, 37 P.I. Sector 20    -	4009	ALMERIA	Almería	ESPAÑA	21	DESCUENTO 55%			
+1913	Cematel El Ejido	1908	Aneto esquina Infanta Elena, 12    -	4700	ALMERIA	El Ejido	ESPAÑA	21	DESCUENTO 55%			
+2624	Electro Stocks Almeria	1458	C/ Mare Nostrum 31-32 Pol. In. Sector 20    -	4009	ALMERIA	Almería	ESPAÑA	21	Descuento 58%			
+1350	Electrofil Almería	128	Mare Nostrum Nave 31-32 Pol.Sector 20    -	4009	ALMERIA	ALMERIA	ESPAÑA	21	DESCUENTO 54%			
+1482	Grupo Empresarial CEALSA, S.A.	1482	Pol. Ind. San Rafael. C/ Rosita, nave 18-20    -	4230	ALMERIA	Huercal de Almería	ESPAÑA	21	DESCUENTO 43%			
+167	Indasa Almería	167	Ctra. Nacional 340, Km 535    -	4628	ALMERIA	ANTAS	ESPAÑA	21	DESCUENTO 40%			
+1250	Indasa Almería	1250	Almacén Antas. Nacional 340, Km 535    -	4628	ALMERIA	ANTAS	ESPAÑA	21	DESCUENTO 45%			
+2846	VEMATEL ALMERIA	2846	PI La Juaida C/ Sierra de Castillejo 5   -	4240	ALMERIA	Viator	ESPAÑA	21	DESCUENTO 55%			
+1405	Cial. Eléctrica Les Valls- Santa Coloma	1264	Ctra. Margineda. Urb. Cal Aern, mag.2    -		ANDORRA	AD500- Santa Coloma	ESPAÑA	23	DESCUENTO 54%			
+1739	ABM Gijón	35	Pol. Roces. C/ Benjamin Franklin esq Gaudí 113   -	33211	ASTURIAS	GIJON	ESPAÑA	29	DESCUENTO 56%			
+221	Transportes Azkar, S.A.	221	c/ Peña Santa, Parc. 75    -	33192	ASTURIAS	POL. SILVOTA	ESPAÑA	29				
+1626	Ayuntamiento Candas	1626	Santa Eulalia, 1 y 3    -	33430	ASTURIAS	Candás	ESPAÑA	29	DESCUENTO 54%			
+255	Transcano Asturias, S.L.	255	Pol. Silvota, C/ Peña Salón, Parc. 36-A    -	33192	ASTURIAS	POL. SILVOTA	ESPAÑA	29				
+280	Lozano Transportes, S.A.	280	Ctro. Trtes. Gijón La Juveria    -	33211	ASTURIAS	GIJON	ESPAÑA	29				
+1611	Caldueño Gest. Inmobiliarias,SL	1611	Parque Tecnológico Asturias, parc- 32    -	33428	ASTURIAS	Llanera	ESPAÑA	29	DESCUENTO 54%			
+269	Cial. Astur, C.B.	269	Pol. Ind. Silvota. C/ Peña Beza, nave 17    -	33690	ASTURIAS	Llanera	ESPAÑA	29	DESCUENTO 54%			
+1301	Enfer- Bys, S.L.	27	ANTONIO MACHADO 5   -	33600	ASTURIAS	MIERES	ESPAÑA	29	DESCUENTO 40%			
+1895	Daniel Eduardo Pérez Vera	1895	C/Smara 9   -	32204	Asturias	Gijón	ESPAÑA	29	DESCUENTO 60%			
+12	Dimelsa Avilés, S.L.	12	AVDA.ALUMINIO PARCELA  2-POL LA PEPA    -	33400	ASTURIAS	Avilés	ESPAÑA	29	DESCUENTO 56%			
+1931	Dimelsa Central	12	Gloria Fuertes 28   -	33013	ASTURIAS	Oviedo	ESPAÑA	29	DESCUENTO 56%			
+1572	Distribuciones Rodríguez Siglo XXI, S.L.	1572	Pol. Proni, C/A, nave 43    -	33199	ASTURIAS	Meres- Siero	ESPAÑA	29	DESCUENTO 54%			
+1404	Elect.Principado,S.A.(ELPRISA)	1404	Pol. de Monsagre naves 11-12    -	33429	ASTURIAS	Viella	ESPAÑA	29	DESCUENTO 55%			
+2270	Elect.Principado, S.L.(ELPRISA)Gijon	1404	Pol. Mora Garay C/ Narciso Monturiol 32-34    -	33211	ASTURIAS	Tremañes	ESPAÑA	29	DESCUENTO 55%			
+23	Electro Avilés, S.A.	23	P.E.P.A. Avda del Zinc, nave 3 Parcela P- 8.13    -	33417	ASTURIAS	Avilés	ESPAÑA	29	DESCUENTO 52%			
+1570	Detecal 21 Industrial	1570	Pol. Tabaza II, parc. 9    -	33439	ASTURIAS	Tabaza, Carreño	ESPAÑA	29				
+1578	Seur	1578	Crt Nacional 632 N.   00087    -	33192	ASTURIAS	Polígono Silvota. Prubia	ESPAÑA	29				
+1720	Farho Domótica, S.L.	1720	Pol. Tabaza Ii, parc. 9    -	33439	ASTURIAS	Tabaza, Carreño	ESPAÑA	29	DESCUENTO 54%			
+1751	Hispanofil Coaña	24	Pol.Rio Pinto parcela 62    -	33795	ASTURIAS	COAÑA	ESPAÑA	29	DESCUENTO TARIFA 55%			
+3173	Hispanofil Gijon Tienda	24	Eleuterio Quintanilla 29   -	33208	ASTURIAS	Gijón	ESPAÑA	29	DESCUENTO TARIFA 55%			
+1750	Hispanofil Gijon	24	Pol.Ind. Tremañes,c/Paulina Canga 8   -	33211	ASTURIAS	Tremañes	ESPAÑA	29	DESCUENTO TARIFA 55%			
+1647	IES NOREÑA	1647	Los Riegos s/n   -	33180	ASTURIAS	NOREÑA	ESPAÑA	29	DESCUENTO 45%			
+1847	Jose G Navarro S.A.	1847	C/ Padre Aller 16  Bajo -	33012	ASTURIAS	Oviedo	ESPAÑA	29	DESCUENTO 54%			
+2878	Kilovatio Oviedo	1651	PI Espiritusanto C/ Dinamarca P14 Nave E    -	33010	ASTURIAS	Oviedo	ESPAÑA	29	Descuento 58%			
+29	La Eléctrica - Los Campones	29	Ataulfo Friera, 3. Pol. Los Campones    -	33211	ASTURIAS	GIJON- Tremañes	ESPAÑA	29	DESCUENTO 56%			
+1339	La Eléctrica - Rio de Oro	29	C/ Río de Oro 1   -	33208	ASTURIAS	GIJON	ESPAÑA	29	DESCUENTO 56%			
+1873	La Eléctrica Avilés- La Pepa	29	Avda. de Aluminio 13 (Pol. La Pepa)    -	33490	ASTURIAS	Avilés	ESPAÑA	29	DESCUENTO 56%			
+1222	La Electrica Llanera	29	"Pol.Ind.Silvota c/ Peña Mayor 101-   -"""	33192	ASTURIAS	Llanera	ESPAÑA	29	DESCUENTO 56%			
+1871	La Electrica Palacio Valdés (TITO Avilés)	29	C/Palacio Valdés 20    -	33400	ASTURIAS	Avilés	ESPAÑA	29	DESCUENTO 56%			
+1505	La Eléctrica Silvota	29	Pol. Ind. Silvota. C/ Peña Mayor, 101-102    -	33192	ASTURIAS	Llanera	ESPAÑA	29	DESCUENTO 56%			
+1781	Regeneración de Recursos, S.L.	1781	Avda. Oviedo, 39    -	33180	ASTURIAS	NOREÑA	ESPAÑA	29				
+30	Lux Gijón, S.A.L.	30	Eleuterio Quintanilla 15  Bajo -	33208	ASTURIAS	GIJON	ESPAÑA	29	DESCUENTO 56%			
+1805	Farho Empleados	1805	Pol Ind Tabaza II 9-13   -	33439	ASTURIAS	Tabaza, Carreño	ESPAÑA	29				
+3102	Maprise Langreo	1944	Alonso del Riesgo 11   -	33900	ASTURIAS	SAMA DE LANGREO	ESPAÑA	29	DESCUENTO TARIFA 55%			
+3101	Maprise Mieres	1944	Martinez de Vega 40   -	33600	ASTURIAS	Mieres	ESPAÑA	29	DESCUENTO TARIFA 55%			
+1944	Maprise S.L. Almacén Central	1944	Pol. Vega de Arriba 1ºA    -	33600	ASTURIAS	Mieres	ESPAÑA	29	DESCUENTO TARIFA 55%			
+1875	Reparaciones Almacén	1875	Pol. Ind. Tabaza II parcelas 9-13 Portón 6    -	33439	ASTURIAS	Tabaza, Carreño	ESPAÑA	29				
+1131	Metalux Avilés	34	Avda. del Aluminio 65 (Nido)    -	33490	ASTURIAS	Avilés	ESPAÑA	29	Descuento 58%			
+1130	Metalux Gijón	34	Pol. Mora Garay.    -	33211	ASTURIAS	GIJON	ESPAÑA	29	Descuento 58%			
+34	Metalux Oviedo	34	Cerdeño 33   -	33010	ASTURIAS	OVIEDO	ESPAÑA	29	Descuento 58%			
+1891	ISC Electricidad	1891	C/ Severo Ochoa 32, Bajo 2    -	33210	ASTURIAS	Gijón	ESPAÑA	29				
+54	Muniello Electricidad,-S.A.	54	Pol. Ind. Roces,3. C/ Max Planck 569   -	33392	ASTURIAS	GIJON	ESPAÑA	29	DESCUENTO 56%			
+1998	NOVELEC ASTURIAS SL	1998	ANTONIO TAJANI 11   -	33211	ASTURIAS	Tremañes	ESPAÑA	29	DESCUENTO 56%			
+1978	CRYOSPHERA SL	1978	POLIGONO SIA COPPER EDIFICIO CENTROASTUR OFIC  1 - C	33420	ASTURIAS	LUGONES	ESPAÑA	29				
+326	Prymastur,S.L. (NO)	326	Veneranda Manzano 4   -	33210	ASTURIAS	GIJON	ESPAÑA	29	DESCUENTO 40%			
+2244	ELECTRODOMESTICOS FERPA SIGLO XXI SL	2244	ARMANDO PALACIO VALDES 9   -	33404	ASTURIAS	LSA VEGAS	ESPAÑA	29	DESCUENTO 50%			
+2295	INSTAL. EN VIVIENDA REHABILITACION Y OBRAS SL	2295	C/ Ezcurdia 168 bajo    -	33203	ASTURIAS	Gijón	ESPAÑA	29	DESCUENTO 50%			
+1853	SALTOKI ASTURIAS SL	1853	PG. Espiritu Santo Cl Dinamarca 26   -	33010	ASTURIAS	Oviedo	ESPAÑA	29	DESCUENTO TARIFA 55%			
+3112	Saltoki Gijon	1853	Av Los Campones 7   -	33211	ASTURIAS	Tremañes	ESPAÑA	29	DESCUENTO TARIFA 55%			
+2724	IMOLSA SA	2724	PI BANKUNION II AGRICULTURA 6   -		ASTURIAS	GIJON	ESPAÑA	29	DESCUENTO 50%			
+1373	Suministros Electromecánicos, S.A.	1373	C/ Estación, 19    -	33400	ASTURIAS	AVILES	ESPAÑA	29	DESCUENTO 54%			
+2518	UNIDO, S.A.	2518	Pol. Asipo C/A Parcela 1    -	33428	ASTURIAS	Llanera	ESPAÑA	29	DESCUENTO 48%			
+190	Centrelec, S.L.	190	Pol. Ind. Las Hervencias   P-21 -	5004	ÁVILA	AVILA	ESPAÑA	27	DESCUENTO 55%			
+1714	Construccion Gredos, S.L.	1714	c/San Pedro Bautista 14   -	5410	ÁVILA	Mombeltran	ESPAÑA	27	DESCUENTO 54%			
+125	Hermanos del Nogal	125	Rioja 7   -	5003	ÁVILA	Avila	ESPAÑA	27	DESCUENTO 54%			
+65	Hnos. Segovia Bachiller, C.B	65	Aniceto Marines 1   -	5230	ÁVILA	NAVAS DEL MARQUES	ESPAÑA	27	DESCUENTO 45%			
+1500	Sum. El. Morales. Avila- Sotillo	189	Pol. Ind. Las Ventillas, 15    -	5420	ÁVILA	Sotillo de la Adrada	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1478	Suministros El. Electrofar, S.L.	1478	Pol. Ind. Las Hervencias. C/ Río Pisuerga, 44    -	5004	ÁVILA	AVILA	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1770	ABM Almendralejo	35	Cra. de Badajoz, Km 57,300 - Entrad. c/Torres Isuz 2   -	6200	BADAJOZ	Almendralejo	ESPAÑA	24	DESCUENTO 54%			
+1026	ABM Badajoz	35	P.I. El Nevero Complejo Lamar nave 15    -	6006	BADAJOZ	Badajoz	ESPAÑA	24	DESCUENTO 56%			
+2068	ABM Don Benito	35	Leonardo Da Vinci 6   -	6400	BADAJOZ	Don Benito	ESPAÑA	24	DESCUENTO 56%			
+1915	CEYSA S.L.	1915	Avda Antonio Hernández Gil 58   -	6009	BADAJOZ	Badajoz	ESPAÑA	24	DESCUENTO 54%			
+1717	Electricidad Salmo	1716	C/Carretera, nº 58    -	6172	BADAJOZ	Torre de Miguel Sesmero	ESPAÑA	24	DESCUENTO 54%			
+2002	Electro Mercantil Extremadura DAM SL	1982	PI EL NEVERO C/NEVERO  DIECIOCHO 15   -	6006	BADAJOZ	Badajoz	ESPAÑA	24	DESCUENTO 52%			
+3190	Electrodomesticos Monterrubio SL	3190	Ripiones 7   -	6427	BADAJOZ	Monterrubio de la Serena	ESPAÑA	24	DESCUENTO 55%			
+1622	Mexsa Badajoz	1622	C/ Eugenio García Stop, 1-2    -	6008	BADAJOZ	Badajoz	ESPAÑA	24				
+1828	Guerin Don Benito	292	Pol.Ind.Las Cumbres, CL.Leonardo Da Vinci 26   -	6400	BADAJOZ	Don Benito	ESPAÑA	24	DESCUENTO 54%			
+1869	MANINS - Filomena Rivera Merchan	1869	C/ Macarena 1-A  1º - Dcha	6200	BADAJOZ	Almendralejo	ESPAÑA	24				
+1085	Ramos Sierra Almendralejo	42	CL Molineta 24    -	6200	BADAJOZ	ALMENDRALEJO	ESPAÑA	24	DESCUENTO 53%			
+1078	Ramos Sierra Badajoz	42	Ctra. Nacional V Km. 400    -	6009	BADAJOZ	BADAJOZ	ESPAÑA	24	DESCUENTO 53%			
+1086	Ramos Sierra Don Benito	42	Avda. Vegas Altas 5   -	6400	BADAJOZ	DON BENITO	ESPAÑA	24	DESCUENTO 53%			
+3165	Santos Refrigeración Industrial SL	3165	Av Diario Hoy 20   -	6008	BADAJOZ	Badajoz	ESPAÑA	24	DESCUENTO 55%			
+1368	Splitmania Mérida	1342	C/ Los Talleres, 2    -	6800	BADAJOZ	MERIDA	ESPAÑA	24	DESCUENTO TARIFA 55%			
+1640	ABC Palau, S.L.	1640	Pol. Ind. Can Cortés Sud    -	8184	BARCELONA	Palau-Solita i Plegamans	ESPAÑA	23	DESCUENTO 54%			
+1053	ABM Granollers	35	C/ Llinarst, 12. Pol. Ind. Palou Sector F    -	8400	BARCELONA	GRANOLLERS	ESPAÑA	23	DESCUENTO 56%			
+1596	ABM Hospitalet de Llobregat	35	C/ Montserrat Roig 46-48    -	8908	BARCELONA	Hospitalet de Llobregat	ESPAÑA	23	DESCUENTO 56%			
+1962	ABM IGUALADA	35	Francia 3   -	8700	BARCELONA	IGUALADA	ESPAÑA	23	DESCUENTO 56%			
+1963	ABM MARTORELL	35	P.I. LA TORRE C/ VAPOR 3   -	8760	BARCELONA	Martorell	ESPAÑA	23	DESCUENTO 56%			
+1537	AME Sant Boi	1317	c/ Riera del Fonollar, 34    -	8830	BARCELONA	SANT BOI	ESPAÑA	23	DESCUENTO TARIFA 55%			
+1623	Carol Automatismos Igualada, S.L	1623	C/ Italia, 11    -	8700	BARCELONA	IGUALADA	ESPAÑA	23	DESCUENTO 54%			
+1394	Carol Automatismos Martorell, S.A.	1394	C/ Can Albareda, 78    -	8760	BARCELONA	Martorell	ESPAÑA	23	DESCUENTO 54%			
+108	Carol Industrial, S.A.	108	Borras 31-35   -	8208	BARCELONA	SABADELL	ESPAÑA	23	DESCUENTO 54%			
+1249	CIAL ELECTRICA LES	1264	Francesc Macia 263   -	8400	BARCELONA	GRANOLLERS	ESPAÑA	23	DESCUENTO 54%			
+288	Cial Lider Santa Perpetua	288	Pare Rodes, 40 Bis    -	8130	BARCELONA	STA. PERPETUA	ESPAÑA	23	DESCUENTO 54%			
+1212	Cial. Elect. Sant Celoni	228	Ctra. Comarcal 251, Km 21,65    -	8470	BARCELONA	SANT CELONI	ESPAÑA	23	DESCUENTO 54%			
+1355	Cial. Eléctrica Barcelona	228	Pol. Ind. Les Guixeres. Bronze, 45-47    -	8915	BARCELONA	BADALONA	ESPAÑA	23	DESCUENTO 54%			
+1448	Cial. Eléctrica del Vallés	228	Pol.Ind.Vallderiolf,c/Thomas Edison 9 nave 6 -	8430	BARCELONA	ROCA DEL VALLES	ESPAÑA	23	DESCUENTO 54%			
+1128	Cial. Líder Polinyá	288	Guifré El Pilós, n1. Nau C 1BI    -	8113	BARCELONA	POLINYA	ESPAÑA	23	DESCUENTO 54%			
+1598	Claveraq Española,S.L.	1598	C/ Balmes, 70 Local    -	8007	BARCELONA	BARCELONA	ESPAÑA	23	DESCUENTO 54%			
+1864	CODIME Bolea SLU	1864	P. I. Domenys I Crta. de Sant Jaume dels Domenys KM 05   -	8720	BARCELONA	Vilafranca Penedés	ESPAÑA	23	DESCUENTO 54%			
+1866	CODIME Manresana S.L	1866	Pol. Ind. Els Dolors C/Sallent 97-103    -	8240	BARCELONA	MANRESA	ESPAÑA	23	DESCUENTO 54%			
+1865	CODIME Sant Boi SL	1865	C/ Mossen Jacint Verdaguer, 55    -	8330	BARCELONA	Sant Boi de Llobregat	ESPAÑA	23	DESCUENTO 54%			
+1265	Comelgrup Osona	149	Pol. Sot dels Padals. C/ Sabadell 13   -	8500	BARCELONA	VIC	ESPAÑA	23	DESCUENTO 54%			
+1401	Comercial Elect.del Llobregat	1401	C/ Gall 3 y 11    -	8950	BARCELONA	Esplugues del Llobregat(BCN)	ESPAÑA	23	DESCUENTO 54%			
+1475	Valdetrigal,S.L.	1475	Salvador Espriu, 85   - 1	8005	BARCELONA	BARCELONA	ESPAÑA	23	DESCUENTO 50%			
+1407	Electro Suministros- Barcelona	42	C/ Perú, 240- 246    -	8020	BARCELONA	Barcelona	ESPAÑA	23	DESCUENTO 54%			
+1409	Electro Suministros Abrera	42	Pol. Sant Erm.Camí dels Sagraments 2-4. nau 5   -	8630	BARCELONA	Abrera	ESPAÑA	23	DESCUENTO 53%			
+1411	Electro Suministros L Hospital LL.	42	Crom 35-37    -	8907	BARCELONA	Hospitalet	ESPAÑA	23	DESCUENTO 53%			
+1451	Electro- Stocks Sabadell (NO)	1458	Passatge de Can Torres del Plam 1 I 5    -	8205	BARCELONA	SABADELL	ESPAÑA	23	Descuento 58%			
+1452	Electro- Stocks Catalunya, S.L (DUPLICADO)	1458	C/ Josep Bonastre, P-26. Pol. La Borda    -	8140	BARCELONA	Caldes de Monbui	ESPAÑA	23	Descuento 58%			
+1195	Electro- Stocks Vilanova i La Geltru S.L.	1458	Pol. Santa Magdalena. C/ Masía Nova, 3    -	8800	BARCELONA	VILANOVA I LA GELTRU	ESPAÑA	23	Descuento 58%			
+1605	Electro-Stocks Badalona	1458	Carrer Bronze 45-47    -	8915	BARCELONA	BADALONA	ESPAÑA	23	DESCUENTO 56%			
+1139	Electro-Stocks Barcelona S.L	1458	C/ Concepcion Arenal, 17    -	8027	BARCELONA	BARCELONA	ESPAÑA	23	DESCUENTO 56%			
+1181	Electro-Stocks Besós, S.L.	1458	P. I. Les Guixeres. Carrer Bronze, 45-47    -	8915	BARCELONA	BADALONA	ESPAÑA	23	DESCUENTO 56%			
+1194	Electro-Stocks Barcelona, S.L (DUPLICADO)	1458	C/ Concepción Arenal, 17    -	8027	BARCELONA	BARCELONA	ESPAÑA	23	DESCUENTO 56%			
+1143	Electro-Stocks Catalunya, S.A. (Almacen)	1458	P.I. La Borda. C/ Josep Bonastre, parc 26   -	8140	BARCELONA	Caldes de Montbui	ESPAÑA	23	Descuento 58%			
+1155	Electro-Stocks Caldes de Montbui S.L. (Tienda)	1458	P.I. La Borda C/ Josep Bonastre Parc. 26    -	8140	BARCELONA	Caldes de Monbui	ESPAÑA	23	DESCUENTO 56%			
+1167	Electro-Stocks Condal	1458	Avda. Progrés Pol. Ind. Can Calderón 8   -	8840	BARCELONA	VILADECANS	ESPAÑA	23	Descuento 58%			
+1274	Electro-Stocks Eixample,S.L (NO)	1458	Entenca 41 baix  -	8015	BARCELONA	BARCELONA	ESPAÑA	23	Descuento 58%			
+1168	Electro-Stocks Gracia, S.A.	1458	C/ Girona 168    -	8037	BARCELONA	BARCELONA	ESPAÑA	23	DESCUENTO 56%			
+1183	Electro-Stocks Grup, S.L. (NO)	1458	C/ Juan XXIII 25   -	8190	BARCELONA	SANT CUGAT DEL VALLES	ESPAÑA	23	Descuento 58%			
+1196	Electro-Stocks Gracia, S.L (DUPLICADO)	1458	C/ Girona 168 Baixos    -	8037	BARCELONA		ESPAÑA	23	DESCUENTO 56%			
+1149	Electro-Stocks Indel, S.A. (NO)	1458	C/ Monclar 21   -	8290	BARCELONA	Cerdanyola del Vallés	ESPAÑA	23	Descuento 58%			
+1154	Electro-Stocks Igualada S.A.	1458	Avda Europa Nau 1 6   -	8700	BARCELONA	IGUALADA	ESPAÑA	23	DESCUENTO 56%			
+1449	Electro-Stocks Llobregat, S.L (NO)	1458	Pol. Ind. Famades. C/ Roselló, nau 5    -	8940	BARCELONA	CORNELLA DE LLOBREGAT	ESPAÑA	23	Descuento 58%			
+1163	Electro-Stocks Manresa, S.A.	1458	P.I. Bufalvent Ctra. Pont de Vilomara 206   -	8243	BARCELONA	Manresa	ESPAÑA	23	DESCUENTO 56%			
+1170	Electro-Stocks Martorell, S.A. (NO)	1458	Francesc Nairet, 12-14, nav 10-11    -	8630	BARCELONA	Abrera	ESPAÑA	23	Descuento 58%			
+1177	Electro-Stocks Mataró	1458	Pol.Ind.Plá d´en Boet II. C/Batista y Roca 40-52   -	8302	BARCELONA	MATARO	ESPAÑA	23	DESCUENTO 56%			
+1178	Electro-Stocks Penedés, S.L.	1458	P.I. Clot de Moja C/ Merlot 34-36   -	8734	BARCELONA	Vilafranca del Penedés	ESPAÑA	23	DESCUENTO 56%			
+1179	Electro-Stocks Terrassa	1458	C/ Prat de la Riva 172   -	8226	BARCELONA	TERRASSA	ESPAÑA	23	DESCUENTO 56%			
+1153	Electro-Stocks Vic, S.L.	1458	P.I. Sot de Pradals c/Figueres 7-9   -	8500	BARCELONA	VIC	ESPAÑA	23	DESCUENTO 56%			
+1193	Electro-Stocks Vallés, S.L.	1458	Avenida Sant Juliá 206-220 naves 33-34    -	8400	BARCELONA	GRANOLLERS	ESPAÑA	23	DESCUENTO 56%			
+3263	ELECTROSTOCKS ANOIA	1458	Av Europa 6   -	8700	BARCELONA	IGUALADA	ESPAÑA	23	Descuento 58%			
+1901	Electrostocks Martorell	1458	C/ Sagraments 2, Nau 5    -	8630	BARCELONA	ABRERA	ESPAÑA	23	Descuento 58%			
+1548	Expoespan, S.L.	1548	C/ Sant Jordi, 15-19, local 4    -	8690	BARCELONA	Sta. Coloma Cervelló	ESPAÑA	23	DESCUENTO 50%			
+286	Ferreterias Rodenas, S.L.	286	Dante Alighieri 56   -	8032	BARCELONA	BARCELONA	ESPAÑA	23	DESCUENTO 55%			
+1197	Fluid-Stocks Penedés, S.L (NO)	1458	P.I. Can Ferrer II C/ Holanda 14   -	8770	BARCELONA	SANT SADURNI D'ANOIA	ESPAÑA	23	Descuento 58%			
+1198	Fluid-Stocks Sant Andreu, S.A. (NO)	1458	C/ Arquimides 41-43   -	8030	BARCELONA	BARCELONA	ESPAÑA	23	Descuento 58%			
+1498	Galmar Bages, S.L.	1498	C/ Cintaires, nº 12-14    -	8242	BARCELONA	Manresa	ESPAÑA	23	DESCUENTO 54%			
+1613	Grup Carol LogIistica i Gestió	108	Congost 14 PI Can Magarola    -	8100	BARCELONA	Mollet del Valles	ESPAÑA	23	DESCUENTO 52%			
+1458	Grupo Electro Stocks, S.L.U.	1458	C/ Metalurgia 32-34. Planta 3ª    -	8038	BARCELONA	Barcelona (Zona Franca)	ESPAÑA	23	Descuento 58%			
+293	Grupo Instalaciones, S.C.C.	293	Menendez Pelayo 48   -	8800	BARCELONA	VILANOVA I LA GELTRU	ESPAÑA	23	DESCUENTO 40%			
+327	Grupo Orpissa, S.L.	327	Muntaner 200  4º - 1	8032	BARCELONA	BARCELONA	ESPAÑA	23	DESCUENTO 54%			
+1824	Guerin Badalona	292	P.I. CAN RIBÓ, CL TORRENT VALLMAJOR, 47 NAVE 58    -	8911	BARCELONA	BADALONA	ESPAÑA	23	DESCUENTO 54%			
+292	Guerin Barcelona, S.A.	292	Ronda San Pedro, 52 7ª Planta    -	8010	BARCELONA	BARCELONA	ESPAÑA	23	DESCUENTO 54%			
+1759	Guerin Barnasur	292	C/ Riera Del Fonollar 34   -	8830	BARCELONA	SANT BOI	ESPAÑA	23	DESCUENTO 54%			
+1632	Guerin Llobregat	292	Carretera de L´Hospitalet 15A- 15B    -	8940	BARCELONA	CORNELLA DE LLOBREGAT	ESPAÑA	23	DESCUENTO 54%			
+1846	Guerin Martorell	292	CL. Monserrat 158   -	8760	BARCELONA	Martorell	ESPAÑA	23	DESCUENTO 54%			
+1897	Guerin S.A.U Igualada	292	Avda. Barcelona 107   -	8700	BARCELONA	IGUALADA	ESPAÑA	23	DESCUENTO 54%			
+1780	Guerin Vic	292	c/Sabadell 13   -	8500	BARCELONA	VIC	ESPAÑA	23	DESCUENTO 54%			
+1752	LICUID Importaciones Farga, S.L.	1752	Juan de Austria 126 4o 2ª D6    -	8012	BARCELONA	BARCELONA	ESPAÑA	23	DESCUENTO 50%	5%		
+1767	Licuid Group	1767	C/ Arquitectura, 16 3º- 1ª    -	8035	BARCELONA	Barcelona	ESPAÑA	23	DESCUENTO 50%			
+1180	Luminotecnia Catalana (NO)	1458	C/ Gran de Sant Andreu 72   -	8030	BARCELONA	BARCELONA	ESPAÑA	23	Descuento 58%			
+1559	Maelva de Material Electric, S.L.	1559	Dels Cardona, 14    -	8203	BARCELONA	SABADELL	ESPAÑA	23	DESCUENTO 54%			
+1689	Materials Fontanería y Sanitaris, S.L.	1689	Ctra. Estació , 58-60    -	17300	BARCELONA	BLANES	ESPAÑA	23	DESCUENTO 54%			
+1625	Mercagas, S.A.	1625	C/ Independencia, 295 bajos    -	8026	BARCELONA	Barcelona	ESPAÑA	23	DESCUENTO 54%			
+1728	Muntaner Electro, S.L.	1728	C/ Muntaner, 31    -	8011	BARCELONA	Barcelona	ESPAÑA	23	DESCUENTO 54%			
+1796	Muntaner Electro Litoral	1796	C/Arquimedes 41-43   -	8030	BARCELONA	BARCELONA	ESPAÑA	23	DESCUENTO 54%			
+1677	Muntaner Paral.Lel, S.L.	1677	C/ Comte Borrell, 148-150    -	8015	BARCELONA	BARCELONA	ESPAÑA	23	DESCUENTO 54%			
+1920	Francisco Borras Minguillon	1581	C/ del Pins 9 Colonia Andersen (El Consul)    -	8350	BARCELONA	Arenys de Mar	ESPAÑA	23				
+1715	Noria Logistica, S.L.	1715	Avenida Puig dels Tudons 4    -	8210	BARCELONA	BARBERA DEL VALLES	ESPAÑA	23	DESCUENTO 56%			
+1682	Novelec Bages, S.L.	1682	Ctra. Pont de Vilomara, nº210-Pol.Ind.Bufalvent    -	8240	BARCELONA	MANRESA	ESPAÑA	23	DESCUENTO 56%			
+1686	Novelec Diagonal S.L.	1686	C/ María Barrientos, nº 10    -	8028	BARCELONA	Barcelona	ESPAÑA	23	DESCUENTO 56%			
+1879	Novelec Egara S.L.	1879	Avenida Portugal 134   -	8226	BARCELONA	Terrassa	ESPAÑA	23	DESCUENTO 56%			
+1684	Novelec Garpe, S.L.	1684	Ronda Ibérica, nº5. Pol. Santa Magdalena    -	8800	BARCELONA	VILANOVA I LA GELTRU	ESPAÑA	23	DESCUENTO 56%			
+1687	Novelec Maresme, S.L.	1687	C/ Batista i Roca, 50- 52    -	8302	BARCELONA	MATARO	ESPAÑA	23	DESCUENTO 56%			
+1680	Novelec Meridiana, S.L.	1680	Cardenal Tedeschini, 14    -	8027	BARCELONA	BARCELONA	ESPAÑA	23	DESCUENTO 56%			
+1854	Novelec Osona SL	1854	C/ Bellmunt 16   -	8500	BARCELONA	VIC	ESPAÑA	23	DESCUENTO 56%			
+1807	Novelec Rondes	1807	C/ Rosello Nº 17, nave 6    -	8940	BARCELONA	CORNELLA DE LLOBREGAT	ESPAÑA	23	DESCUENTO 56%			
+1945	Exis Mas Arquitectura S.L.	1945	Aribau 254, 6-1ª    -	8006	BARCELONA	Barcelona	ESPAÑA	23	DESCUENTO 51%	5%		
+307	Ramirez Castilla, Francisco	307	c/ Lope de Vega 19   -	8191	BARCELONA	RUBI	ESPAÑA	23	DESCUENTO 40%			
+1074	Ramos Sierra Barcelona	42	Av.Ferrocarriles Catalanes 131-1   -	8940	BARCELONA	CORNELLA DE LLOBREGAT	ESPAÑA	23	DESCUENTO 53%			
+1487	Ramos Sierra Sabadell	42	C/ Girona, 147-149    -	8203	BARCELONA	SABADELL	ESPAÑA	23	DESCUENTO 53%			
+1636	Sanitaris Maresme Mataró	1636	Pol. Plà dén Boet. C/ Pablo Iglesias, 39-41    -	8302	BARCELONA	MATARO	ESPAÑA	23	DESCUENTO 54%			
+1637	Sanitaris Maresme Premia	1636	C/ Verge de la Mercè, 45    -	8330	BARCELONA	Premia de Mar	ESPAÑA	23	DESCUENTO 54%			
+1638	Sanitaris Maresme Pineda	1636	C/ Joan Margall, 55    -	8397	BARCELONA	Pineda de Mar	ESPAÑA	23	DESCUENTO 54%			
+1639	Sanitaris Maresme Malgrat	1636	Pol. Can Cantina. C/ Fransech Sanlleí s/n    -	8380	BARCELONA	Malgrat de Mar	ESPAÑA	23	DESCUENTO 54%			
+85	SEMSA Mataró, S.A.	85	Abat Escarré 19   -	8302	BARCELONA	MATARO	ESPAÑA	23	DESCUENTO 54%			
+1205	SEMSA Pineda	85	C/ Mexico 4-6    -	8397	BARCELONA	Pineda de Mar	ESPAÑA	23	DESCUENTO 54%			
+1811	SES Electro Industrial (Mollet del Vallés)	1811	Facundo Bacardi i Massó 8-12 nave 5 -	8100	BARCELONA	Mollet del Valles	ESPAÑA	23	DESCUENTO 54%			
+1812	SES Electro Industrial (Sant Celoni)	1811	Vial Paral.Lel Pol. Ind. Can Pámies C35 Nau 76 -	8470	BARCELONA	SANT CELONI	ESPAÑA	23	DESCUENTO 54%			
+2020	SINERVAT SL	2020	Av Unitat 22   -	8110	BARCELONA	Montcada i Reixac	ESPAÑA	23	DESCUENTO 52%			
+1778	Suelba Badalona	1778	Pol. Les Guixeres, C/ Bronze, 17- 19    -	8915	BARCELONA	BADALONA	ESPAÑA	23	DESCUENTO 54%			
+285	Suelba Sabadell, S.L.	285	CL. Regas, 122-124    -	8203	BARCELONA	SABADELL	ESPAÑA	23	DESCUENTO 45%			
+1214	SUMELGA	1214	Ctra.Nova,125 Local 2    -	8530	BARCELONA	La Garriga	ESPAÑA	23	DESCUENTO 54%			
+1308	Tanles del Bages S.L.	1308	Av/ Montserrat 71 bajo  -	8250	BARCELONA	Sant Joan de Vilatorrada	ESPAÑA	23	DESCUENTO 45%			
+1835	Tecniso Española SL	1835	Rafael Batlle 14   -	8017	BARCELONA	Barcelona	ESPAÑA	23	DESCUENTO 54%			
+2919	TUYSON EUROPA SL	2919	PASEO DELS CEDRES, 102    -	8392	BARCELONA	SANT ANDREU DE LLAVANERES	ESPAÑA	23	DESCUENTO 55%			
+1794	Vilalta Valvuleria S.L	1794	C/Flor de Neu, 9-11    -	8016	BARCELONA	Barcelona	ESPAÑA	23	DESCUENTO 54%			
+1022	ABM Burgos	35	Ctra.Madrid-Irún KM 243 C/López Rodó, nave 17    -	9007	BURGOS	BURGOS	ESPAÑA	28	DESCUENTO 56%			
+1489	Codisa Burgos	295	Pol. Sanzúcar, nave D-1    -	9007	BURGOS	BURGOS	ESPAÑA	28	DESCUENTO 54%			
+295	Codisa de Electricidad, S.L.	295	Avda.Luis Mateos, par 36, nave 3     -	9400	BURGOS	ARANDA DE DUERO	ESPAÑA	28	DESCUENTO 54%			
+24	Com. Hispanofil - Central Burgos	24	P.I.Gamonal-VillÍmar. C/ Fuero del Trabajo S/N   -	9007	BURGOS	BURGOS	ESPAÑA	28	DESCUENTO TARIFA 55%			
+1729	CONEM	1729	Pol. Ind. de Bayas. C/ Guadiana, 15 -P1    -	9200	BURGOS	Miranda de Ebro	ESPAÑA	28	DESCUENTO 54%			
+1147	Electro-Stocks Burgos, S.L.	1458	C/ La Demanda Naves B5 Y B6    -	9007	BURGOS	BURGOS	ESPAÑA	28	DESCUENTO 56%			
+1618	Gregorio Alvarez Perez	1618	Residencial Aralar 50   -	9294	BURGOS	La Puebla de Arganzón	ESPAÑA	28				
+1671	Hispanofil Aranda	24	Pol. Allendeduero, Avda. Portugal, R-130    -	9400	BURGOS	ARANDA DE DUERO	ESPAÑA	28	DESCUENTO TARIFA 55%			
+1441	Hispanofil Miranda	24	Pol. I. de Bayas. C/ Montañana, 53    -	9200	BURGOS	Miranda de Ebro	ESPAÑA	28	DESCUENTO TARIFA 55%			
+1929	Manufacturas Metálicas Hermanos Ausin S.A.	1929	C/ Alcalde Fernando Dancauda 6   -	9007	BURGOS	BURGOS	ESPAÑA	28	DESCUENTO 45%			
+1825	Novelec Technics S.L. (Burgos)	1825	P.I.Gamonal - Villayuda Ctra.Logroño Km 110 B-6   -	9007	BURGOS	BURGOS	ESPAÑA	28	DESCUENTO 56%			
+1024	ABM Cáceres	35	Pol. Las Capellanías, P 309-310 Nave 2 C/B    -	10005	CÁCERES	CÁCERES	ESPAÑA	24	DESCUENTO 56%			
+1025	ABM Navalmoral de la Mata	35	Ctra. Nacional V, Km. 179,4    -	10300	CÁCERES	NAVALMORAL DE LA MATA	ESPAÑA	24	DESCUENTO 56%			
+1023	ABM Plasencia	35	Avda. España 32   -	10600	CÁCERES	PLASENCIA	ESPAÑA	24	DESCUENTO 56%			
+3079	Dimel Castilla Caceres	24	PI Capellanias C/ Toneleros Parcela 309-310    -	10005	CÁCERES	CÁCERES	ESPAÑA	24	DESCUENTO TARIFA 55%			
+3239	DIMEL CASTILLA PLASENCIA	24	AV MARTIN PALOMINO 76   -	10600	CÁCERES	PLASENCIA	ESPAÑA	24	DESCUENTO TARIFA 55%			
+1982	Electro Mercantil Extremadura DAM SL	1982	Av Martin Palomino 33   -	10600	CÁCERES	PLASENCIA	ESPAÑA	24	DESCUENTO 52%			
+2246	ELECTRO MERCANTIL EXTREMADURA  CACERES	1982	PI CACERES C/TEJEDORES 43   -	10005	CÁCERES	CÁCERES	ESPAÑA	24	DESCUENTO 52%			
+1906	FERRETERÍA MORALA S.L.	1906	MATEO SAMANIEGO 4   -	10300	CÁCERES	NAVALMORAL DE LA MATA	ESPAÑA	24	DESCUENTO 40%			
+1077	Ramos Sierra Cáceres	42	Pol. Ind. Las Capellanías LG Travesía B 5    -	10005	CÁCERES	CÁCERES	ESPAÑA	24	DESCUENTO 53%			
+1087	Ramos Sierra Plasencia	42	Av. Martín Palominos 64    -	10600	CÁCERES	PLASENCIA	ESPAÑA	24	DESCUENTO 53%			
+1523	Simelsa	1523	Cra.del Cementerio 5   -	10300	CÁCERES	NAVALMORAL DE LA MATA	ESPAÑA	24	DESCUENTO 54%			
+1035	ABM Jerez de la Frontera	35	C/ Oro nº2, Ofic nº5, planta 2ª (P.I Autopista)    -	11405	CÁDIZ	JEREZ DE LA FRONTERA	ESPAÑA	21	DESCUENTO 56%			
+121	Aplications Andalusian of Energy	121	Ctra. Arcos - El Bosque Km. 3    -	11630	CÁDIZ	ARCOS DE LA FRONTERA	ESPAÑA	21	DESCUENTO 54%			
+2349	CEF Jerez	299	Pol. Ind. el Portal C/ Marruecos, 8    -	11408	CÁDIZ	JEREZ DE LA FRONTERA	ESPAÑA	21	DESCUENTO 52%			
+2559	CEF LOS BARRIOS	299	BALANDROS,22 PI PALMONES II    -	11379	CÁDIZ	Los Barrios	ESPAÑA	21	DESCUENTO 52%			
+1251	Elecam  Algeciras	270	Av.del Estrecho-Pol.La Menacha s/n   -	11206	CÁDIZ	ALGECIRAS	ESPAÑA	21	DESCUENTO 45%			
+1252	Elecam Jérez de la Frontera	270	Av.de Europa-Pol.Autopista nave 30    -	11405	CÁDIZ	JEREZ DE LA FRONTERA	ESPAÑA	21	DESCUENTO 45%			
+270	Elecam, S.A.	270	Algodonales s/n   -	11011	CÁDIZ	CADIZ	ESPAÑA	21	DESCUENTO 45%			
+1791	Electro Meridional,S.A.	1791	Cr E-15,N-340, Km.112 - Urb.Los Alamos II    -	11379	CÁDIZ	Los Barrios	ESPAÑA	21	DESCUENTO 54%			
+1809	Esteban Muñoz Lobatón	1809	Pol. Ind. La Zorrera Avda. Albañiles 30   -	11140	CÁDIZ	CONIL DE LA FONTERA	ESPAÑA	21	DESCUENTO 54%			
+1705	Fontaneria Marcelino,S.L.	1705	c/Malvasia 43   -	11190	CÁDIZ	Benalup-Casas Viejas	ESPAÑA	21	DESCUENTO 54%			
+1567	Gómez Moreno- Chiclana	1470	C/ Ronda de Poniente, 18- 19    -	11130	CÁDIZ	CHICLANA	ESPAÑA	21	DESCUENTO TARIFA 55%			
+2835	GUERIN ALJECIRAS	292	Pol. Ind. Palmones, Calle Faro S/N,    -	11370	CÁDIZ	ALGECIRAS	ESPAÑA	21	DESCUENTO 54%			
+1698	Instalcabo, S.L.	1698	Avda. Centenario, Edif. Aldebara, local 3    -	11540	CÁDIZ	San Lucas de Barrameda	ESPAÑA	21	DESCUENTO 54%			
+1282	López Baena Chiclana	277	Pol. El Torno II. C/Artesanos esq. Av. Trabajo    -	11130	CÁDIZ	CHICLANA	ESPAÑA	21	DESCUENTO 54%			
+1621	Lopez Baena San Lucar de Barrameda	277	Polg. Ind. de la Gallarda nave 6-Cra,Trebujena Km    -	11540	CÁDIZ	San Lucas de Barrameda	ESPAÑA	21	DESCUENTO 54%			
+1080	Ramos Sierra Jerez	42	P. I. La Autpista Av Fernando Portillo s/n    -	11405	CÁDIZ	JEREZ DE LA FRONTERA	ESPAÑA	21	DESCUENTO 53%			
+1088	Ramos Sierra Los Barrios	42	P. I. Palmones CL Corbeta 14    -	11370	CÁDIZ	ALGECIRAS	ESPAÑA	21	DESCUENTO 53%			
+1995	SANTIAGO ORDOÑEZ GARCIA	1995	AV DUQUE DE ARCOS 7   -	11630	CÁDIZ	ARCOS DE LA FRONTERA	ESPAÑA	21	DESCUENTO 52%			
+1594	Tensol Instalaciones, S.L.	1594	Ctra. Arcos- El Bosque, km 3    -	11630	CÁDIZ	ARCOS DE LA FRONTERA	ESPAÑA	21	DESCUENTO 55%			
+1965	ABM CAMARGO	35	Polígono Raos, Nave 12 B2    -	39600	CANTABRIA	Revilla de Camargo	ESPAÑA	28	DESCUENTO 56%			
+1604	Nuetec, SL	1604	C/ Juán Espina, s/n    -	39840	CANTABRIA	AMPUERO	ESPAÑA	28				
+1950	JOSE CARLOS ANDRES MAGNI	1950	VISTA ALEGRE 23  BJ -	39500	CANTABRIA	Cabezón de la Sal	ESPAÑA	28	DESCUENTO 53%			
+1642	Selcansa Santander	1643	Avda.Parayas,24.C/Marie Curie Parc.25-26    -	39011	CANTABRIA	SANTANDER	ESPAÑA	28	DESCUENTO 56%			
+3302	HIDROCANTABRIA SL	3302	PI CANDINA C/ RIO PAS 8   -	39011	CANTABRIA	SANTANDER	ESPAÑA	28	DESCUENTO 50%			
+2053	AME Castellon	1317	Pol. Ind. Fadrell, Cami del Pi Gros nave 8-9-13    -	12005	Castellon	Castellon	ESPAÑA	33	DESCUENTO TARIFA 55%			
+1040	ABM Castellón	35	C/ Ceramista Godofredo Buenos Aires, 28    -	12005	CASTELLÓN DE LA PLANA	CASTELLÓN	ESPAÑA	33	DESCUENTO 56%			
+197	AME Alcora (Viel)	1317	Camí la Torreta, nave 5    -	12110	CASTELLÓN DE LA PLANA	ALCORA	ESPAÑA	33	DESCUENTO TARIFA 55%			
+1133	AME Segorbe (Viel)	1317	P.I. Esperanza C/Cantabria, parc .125-127    -	12400	CASTELLÓN DE LA PLANA	SEGORBE	ESPAÑA	33	DESCUENTO TARIFA 55%			
+1921	AME VINAROS	1317	Arzobispo Meseguer y Costa 10   -	12500	CASTELLÓN DE LA PLANA	VINAROS	ESPAÑA	33	DESCUENTO TARIFA 55%			
+1369	Cofein Castellón, S.L.	1369	Camino Viejo Castellón- Onda N-9   -	12540	CASTELLÓN DE LA PLANA	Villareal	ESPAÑA	33	DESCUENTO 54%			
+1226	Comercial Juan Murillo,S.L.	1226	Cid Campeador 28   -	12500	CASTELLÓN DE LA PLANA	VINAROZ	ESPAÑA	33	DESCUENTO 54%			
+1918	Electrica Pedro Moreno	1918	Ctra Castellón Km 23    -	12110	CASTELLÓN DE LA PLANA	ALCORA	ESPAÑA	33	DESCUENTO 45%			
+1595	Job 2007, S.C.	1595	C/ San Blas, 50    -	12500	CASTELLÓN DE LA PLANA	VINAROZ	ESPAÑA	33				
+1624	Proelva 2008, S.L.	1624	C/ San Agustín, 9 bajo    -	12110	CASTELLÓN DE LA PLANA	ALCORA	ESPAÑA	33	DESCUENTO 50%	5%		
+3244	SALTOKI CASTELLÓ SL	3244	PG FRADELL SN AV CASALDUCH    -	12005	CASTELLÓN DE LA PLANA	CASTELLÓN	ESPAÑA	33	DESCUENTO 55%			
+1712	Saneamientos Aldasa, S.L.	1712	C/ Valencia, 39 bajos    -	12580	CASTELLÓN DE LA PLANA	BENICARLÓ	ESPAÑA	33	DESCUENTO 54%			
+1351	Sulgasan	1351	Av. de la Corona Catalano-Aragonesa 14-16 Pan1 Bu9  -	12550	CASTELLÓN DE LA PLANA	Almazora	ESPAÑA	33	DESCUENTO 54%			
+1438	Tainco Vinaros	1437	Pol. I. Vinarós. Carr. N-340 Km 1049 par-5   -	12500	CASTELLÓN DE LA PLANA	VINAROZ	ESPAÑA	33	DESCUENTO 54%			
+1447	Sofocles Kyprianou, Ltd.	1447	106 Athalassa Ave.    -		CHIPRE	2024. Dassoupolis	ESPAÑA	20	DESCUENTO 54%			
+1011	ABM Ciudad Real	35	Carretera de Carrión, nave 5    -	13005	CIUDAD REAL	CIUDAD REAL	ESPAÑA	22	DESCUENTO 56%			
+1012	ABM Puertollano	35	Ctra, Puertollano Calzada. Km 3 N-206 (P.I Sepes)    -	13500	CIUDAD REAL	PUERTOLLANO	ESPAÑA	22	DESCUENTO 56%			
+1459	AME Ciudad Real- Valdepeñas	1317	C/ Tonel, nº 50    -	13300	CIUDAD REAL	Valdepeñas	ESPAÑA	22	DESCUENTO TARIFA 55%			
+3256	ANTONIO MAROTO SANZ	3256	TOLEDO 4   -	13001	CIUDAD REAL	CIUDAD REAL	ESPAÑA	22	DESCUENTO 55%			
+230	Euroel Suministros El., S.L.L.	230	Cisneros 22  Bajo -	13500	CIUDAD REAL	PUERTOLLANO	ESPAÑA	22	DESCUENTO 45%			
+318	Marfiluz, S.L.	318	Gran Capitán 6   -	13500	CIUDAD REAL	PUERTOLLANO	ESPAÑA	22	DESCUENTO 54%			
+242	Sueto Tomelloso	242	Ctra. Argamasilla Km. 1400 Nave 6    -	13700	CIUDAD REAL	TOMELLOSO	ESPAÑA	22	DESCUENTO 54%			
+1352	Sum. El. Morales. Ciudad Real	189	Pol. Carretera Carrión Km 310    -	13005	CIUDAD REAL	CIUDAD REAL	ESPAÑA	22	DESCUENTO TARIFA 55%			
+3147	MOBEL FEELINGS SLU	3147	CARRETERA SANTA CRUZ 29   -	13740	CIUDAD REAL	Torrenueva	ESPAÑA	22	DESCUENTO 50%			
+3309	MANUEL PLIEGO SANCHEZ-CRUZADO	3309	VELAZQUEZ 11   -	13620	CIUDAD REAL		ESPAÑA	22	DESCUENTO 50%			
+1031	ABM Córdoba	35	C/José de Gálvez y Aranda, 37 B P.I. Las Quemadas    -	14014	CÓRDOBA	CÓRDOBA	ESPAÑA	21	DESCUENTO 56%			
+1546	Dimatel- Cord, S.L.	1546	C/ Gabr. Ramos Bejarano, N-278 I    -	14014	CÓRDOBA	CÓRDOBA	ESPAÑA	21	DESCUENTO 54%			
+1125	Electrofil Córdoba	128	Pol. Torrecilla C/Torroja y Miret s/n   -	14013	CÓRDOBA	Córdoba	ESPAÑA	21	DESCUENTO 54%			
+2262	HOGATICA SL	2262	AV PRINCIPAL POL CHINALES 33   -	14007	CÓRDOBA		ESPAÑA	21	DESCUENTO TARIFA 55%			
+2015	JOSE SALVADOR ANEYA JIMÉNEZ	2015	EBANISTA SOTO MORENO, Blo 1-3º 1    -	14010	CÓRDOBA	CORDOBA	ESPAÑA	21	DESCUENTO 45%			
+248	Sudielec, S.L.	248	Joaquin Lopez Buici 6   -	14005	CÓRDOBA	CORDOBA	ESPAÑA	21	DESCUENTO 45%			
+3228	Francisca Mengual Troyano	3228	Segovia y Mercedita 12   -	14120	CÓRDOBA	Fuente Palmera	ESPAÑA	21	DESCUENTO 50%			
+1016	ABM Cuenca	35	Pol. Ind. Los Palancares, Parc. 9A    -	16003	CUENCA	CUENCA	ESPAÑA	27	DESCUENTO 56%			
+1259	Electrofil Cuenca	1258	Pol.El Cantorral Parcela 1/2   -	16004	CUENCA	CUENCA	ESPAÑA	27	DESCUENTO 54%			
+1561	Hispanofil Tarancón	24	C/ Las Acacias s/n    -	16400	CUENCA	Tarancón	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1727	Montajes Elect. Angel Valladolid	1727	C/ Sampedro, nº3    -	16710	CUENCA	Tébar	ESPAÑA	27	DESCUENTO 50%			
+1330	Sum. El. Alcalá. Tarancón	1328	Ctra. Madrid a Valencia, Km 81´200    -	16400	CUENCA	Tarancón	ESPAÑA	27	DESCUENTO 45%			
+1522	Suministros Eléctricos Basilio Robles SL	1383	Pol. Ind. Sepes, Fase II, parc. 10    -	16004	CUENCA	CUENCA	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1797	ABM Girona	35	Crta.de Sta. Coloma, nave 1A 81   -	17005	GERONA	Girona	ESPAÑA	23	DESCUENTO 56%			
+1707	Cal y Gas, S.L	1707	Pol.Emporda Internacional    -	17469	GERONA	Vilamalla	ESPAÑA	23	DESCUENTO 54%			
+228	Cial. Electrica Blanes, S.A.	228	Pol. Ind. L´Estacio. Ses Falques 17-19   -	17300	GERONA	BLANES	ESPAÑA	23	DESCUENTO 54%			
+88	Comelgrup Baix Empordá	149	Pol. Ind. Brugeres C/ Industria, 30-32    -	17200	GERONA	PALAFRUGELL	ESPAÑA	23	DESCUENTO 54%			
+135	Comelgrup Banyoles	149	P. I. La Farga Pg Mas Riera, 47    -	17820	GERONA	BANYOLES	ESPAÑA	23	DESCUENTO 54%			
+1217	Comelgrup Cerdanya	149	Cami del Pont do Sant s/n    -	17520	GERONA	Puigcerda	ESPAÑA	23	DESCUENTO 54%			
+223	Comelgrup Figueres	149	Garrigas 8-10   -	17600	GERONA	FIGUERES	ESPAÑA	23	DESCUENTO 54%			
+200	Comelgrup Girona	149	Mas Plá, 1 bajos    -	17458	GERONA	Fornells de la Selva	ESPAÑA	23	DESCUENTO 54%			
+149	Comelgrup Olot	149	Pol.Ind.Les Mates-Compositor Pedrell 12   -	17800	GERONA	OLOT	ESPAÑA	23	DESCUENTO 54%			
+1278	Comelgrup Roses	149	Joseph Romanyac, 10-12    -	17480	GERONA	Roses	ESPAÑA	23	DESCUENTO 54%			
+1454	Comercial Tecca Banyoles	149	Teixidors, 1    -	17820	GERONA	BANYOLES	ESPAÑA	23	DESCUENTO 54%			
+1408	Electro Suministros Bescano- Girona	42	C/ Merce Rodoreda, 1. Pol. Montfulla    -	17162	GERONA	Bescano- Girona	ESPAÑA	23	DESCUENTO 53%			
+1187	Electro-Stocks Blanes, S.L	1458	C/ Ses Falques 25   -	17300	GERONA	BLANES	ESPAÑA	23	DESCUENTO 56%			
+1156	Electro-Stocks Empordá, S.L.	1458	Plaza Europa 6 6   -	17600	GERONA	FIGUERES	ESPAÑA	23	DESCUENTO 56%			
+1162	Electro-Stocks Girona	1458	P.I. Max Sirgu II C/ Can Pau Birol 41-43   -	17005	GERONA	Gerona	ESPAÑA	23	DESCUENTO 56%			
+1159	Electro-Stocks Olot, S.A. (NO)	1458	P. Pla de Baix II Avgda Europa 30   -	17800	GERONA	OLOT	ESPAÑA	23	Descuento 58%			
+3247	ELEKTRA CATALUNYA XXI SL SALT	1808	PI TORRE MIRONA T CALCUTA 13-15 2 I 3 -	17190	GERONA	Salt	ESPAÑA	23	DESCUENTO 56%			
+1839	Elektra Catalunya Figueras	1808	Plaza Europa  del recinto ferial 5   -	17600	GERONA	FIGUERES	ESPAÑA	23	DESCUENTO 55%			
+1924	Guerin Girona	292	P. I. Mas Xirgu C/ Industria 2   -	17003	GERONA	Gerona	ESPAÑA	23	DESCUENTO 54%			
+1860	Guerin Olot	292	P. I. Pla de Baix, Av. Europa, 25    -	17800	GERONA	OLOT	ESPAÑA	23	DESCUENTO 54%			
+1688	Novelec Costa Brava, S.L.	1688	C/ Matagalls, 9    -	17300	GERONA	BLANES	ESPAÑA	23	DESCUENTO 56%			
+1685	Novelec Garrotxa, S.L.	1685	Avda. Europa, nº 30    -	17800	GERONA	OLOT	ESPAÑA	23	DESCUENTO 56%			
+1840	Novelec Pla de L Estany	1840	Bassa del Cánem 72 (P.I La Farga)    -	17820	GERONA	BANYOLES	ESPAÑA	23	DESCUENTO 56%			
+1784	Pirinenca servei ELECTRIC S.L.	1784	AV/ PIRINEUS 21  BAIX -	17520	GERONA	Puigcerda	ESPAÑA	23	DESCUENTO 54%			
+2450	2901 ECOMMERCE	2450	C/ Joaquin Blume, 21    -	18200	GRANADA	MARACENA	ESPAÑA	21	DESCUENTO 55%			
+2210	2901 ECOMMERCE	2450	C/ Lepanto, 33    -	18200	GRANADA	MARACENA	ESPAÑA	21	DESCUENTO 55%			
+1126	ABM Granada - Peligros	35	Ctra. Bailén a Motril N-323 Km 124 (Pol. Navegran)    -	18210	GRANADA	PELIGROS	ESPAÑA	21	DESCUENTO 56%			
+2289	AXOL SUMINISTROS LOJA SL	2289	PI  MANZANIL II C/ SALAR 4-6    -	18300	GRANADA	LOJA	ESPAÑA	21	DESCUENTO 55%			
+1575	Carlos Alcaraz Granada	1284	C/ Castilla La Mancha, 16. Pol Zárate    -	18210	GRANADA	PELIGROS	ESPAÑA	21	DESCUENTO 54%			
+1909	Cematel Baza	1908	Ctra. Benamaurel, par 33 P.I. El Baico    -	18800	GRANADA	Baza	ESPAÑA	21	DESCUENTO 55%			
+1908	Cematel Granada	1908	CI. Industria, s/n P.I. El Florio P30    -	18015	GRANADA	GRANADA	ESPAÑA	21	DESCUENTO 55%			
+1910	Cematel Motril	1908	C/ Tegucigalpa esquina Lima P.I. El Vadillo    -	18600	GRANADA	MOTRIL	ESPAÑA	21	DESCUENTO 55%			
+1396	Degrá Distrib. Técn. Granada	1396	Ctro. Comercial Olinda. Carr. Jaén, Km 427    -	18197	GRANADA	Pulianas	ESPAÑA	21	DESCUENTO 54%			
+2239	Distribuciones Electricas Lozano Villanueva S.L.	2239	Avda. Pedro de Mendoza y Lujan, 3 Bajo    -	18500	GRANADA	Guadix	ESPAÑA	21	DESCUENTO 55%			
+1175	Electro-Stocks Granada	1458	Pol. Ind. Zárate, parc. 20     -	18210	GRANADA	PELIGROS	ESPAÑA	21	DESCUENTO 56%			
+1511	Faustino Crucelaegui	1511	Estrella de las Nieves n-5- 2ºA    -	18008	GRANADA	GRANADA	ESPAÑA	21				
+1271	Electrofil Granada	128	P. Ind. El Florío, p73-78. Avd. Andalucía s/n   -	18015	GRANADA	GRANADA	ESPAÑA	21	DESCUENTO 54%			
+1553	Electrokamy, S.L.	1553	C/ Nelson Mandela s/n    -	18100	GRANADA	Armilla	ESPAÑA	21	DESCUENTO 54%			
+1512	Romero y Diaz CB	1512	Urb Cortijo del Aire. C/ Río Bermejo s/n    -	18220	GRANADA	ALBOLOTE	ESPAÑA	21				
+1617	Comesur Granada	1616	Pol. Asegra. C/Córdoba, 4    -	18210	GRANADA	PELIGROS	ESPAÑA	21	DESCUENTO 50 %			
+2394	Granada Climatizacion Mantenimiento, S.L.	2394	Pol. Ind. Asegra Avda. Malaga, 17    -	18210	GRANADA	PELIGROS	ESPAÑA	21	DESCUENTO 55%			
+3388	Instalaciones Electricas Toral SL	3388	Puerta Lorca sn   -	18800	GRANADA	Baza	ESPAÑA	21	DESCUENTO 52%			
+71	JPalmer Ice, S.L	71	Pol. Cañadas, nave 9    -	18150	GRANADA	Gójar	ESPAÑA	21	DESCUENTO 45%			
+277	Lopez Baena Granada	277	Avda. Andalucia Pol. El Florio Parc. 30    -	18015	GRANADA	GRANADA	ESPAÑA	21	DESCUENTO 54%			
+2188	NOVELEC GRANATUM	2188	Centro Empresarial Olinda, nave 1    -	18197	GRANADA	Pulianas	ESPAÑA	21	DESCUENTO 56%			
+2275	SOLUCIONES LUMINICAS APLICADAS SL	2275	TORRE DE COMARES 1   -	18007	GRANADA	GRANADA	ESPAÑA	21	DESCUENTO 55%			
+231	Tech-Luz Iluminación, S.A.	231	Pol.Tecnológico Juncarilc/lanjaron 9   -	18220	GRANADA	ALBOLOTE	ESPAÑA	21	DESCUENTO 45%			
+1009	ABM Guadalajara	35	C/ Mejico, 6-7 y 13 (P. I El  Balconcillo)    -	19004	GUADALAJARA	GUADALAJARA	ESPAÑA	27	DESCUENTO 56%			
+1668	ARNAMAR TRES,S.L.	1667	Ferial 19 B  -	19002	GUADALAJARA	Guadalajara	ESPAÑA	27	DESCUENTO 54%			
+1584	Electricidad Guerra Cabanillas del Campo	17	Francisco Medina Mendoza  parc.4EQ1 Nave 33    -	19711	GUADALAJARA	Cabanillas del Campo	ESPAÑA	27	DESCUENTO 56%			
+1439	Hispanofil Guadalajara	24	P.I. Cabanillas. Fco. Cabanillas, 1EQ01 nav33   -	19171	GUADALAJARA	CABANILLAS DEL CAMPO	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1084	Ramos Sierra Guadalajara	42	P. I. Número 1 Parcela 17, Nº 26    -	19171	GUADALAJARA	CABANILLAS DEL CAMPO	ESPAÑA	27	DESCUENTO 53%			
+1532	Splitmanía Guadalajara	1342	Pol. Ind. El Henares. C/Juán de Austria, 138 n-12   -	19004	GUADALAJARA	GUADALAJARA	ESPAÑA	27	DESCUENTO TARIFA 55%			
+273	Tecnalum Electricidad, S.L.	273	C/ Juán de Austria, 125    -	19004	GUADALAJARA	GUADALAJARA	ESPAÑA	27	DESCUENTO 55%			
+1958	ABM BERGARA	35	C/ LEIZEAGA 3   -	20570	GUIPÚZCOA	Bergara	ESPAÑA	28	DESCUENTO 56%			
+1957	ABM GROS-SAN SEBASTIAN	35	SAN FRANCISCO 15   -	20002	GUIPÚZCOA	GROS.	ESPAÑA	28	DESCUENTO 56%			
+1956	ABM RENTERÍA	35	TXIRRITA MALEO NAVE 4    -	20100	GUIPÚZCOA	Rentería	ESPAÑA	28	DESCUENTO 56%			
+297	Alarpe, S.L.	297	Camino Mundaiz 16   -	20012	GUIPÚZCOA	SAN SEBASTIAN	ESPAÑA	28	DESCUENTO 54%			
+1730	Berdin, S.L.	1730	Mateo Errota, 3    -	20014	GUIPÚZCOA	Martutene- San Sebastián	ESPAÑA	28	DESCUENTO 55%			
+1629	Electro-Stocks Hernani (NO)	1458	Pol. Ind. Akarregi parc. 9, pabellón 9.9C    -	20120	GUIPÚZCOA	Hernani	ESPAÑA	28	Descuento 58%			
+1697	Elektra S.A Irún	1225	c/ Gabiria nº 46 - Poligono de Ventas    -	20305	GUIPÚZCOA	Irún	ESPAÑA	28	DESCUENTO 56%			
+1890	Elektra S.A Mondragon	1225	Uribarri (Pol. Markulete) 39-A   -	20500	GUIPÚZCOA	Mondragon	ESPAÑA	28	DESCUENTO 56%			
+1225	Elektra S.A San Sebastián	1225	C/ Apostolado 34   -	20014	GUIPÚZCOA	Martutene- San Sebastián	ESPAÑA	28	DESCUENTO 56%			
+1678	Esther Nebreda Ochoa	1678	C/ Salud, nº 12 5ºB    -	20006	GUIPÚZCOA	San Sebastián	ESPAÑA	28				
+1248	Oletaberri S.L.	1248	Pol.Mugitegi, Vial C, Nº 12 y 13    -	20700	GUIPÚZCOA	Urretxu	ESPAÑA	28	DESCUENTO 56%			
+1288	Suministros Elect. Erka, S.L.	1288	Txirrita Maleo 4   -	20100	GUIPÚZCOA	Rentería	ESPAÑA	28	DESCUENTO 54%			
+1916	CEYSA HUELVA	1915	POLIGONO SAN DIEGO NAVE 3 CTRA N-431 Km 636,5    -	21007	HUELVA	HUELVA	ESPAÑA	21	DESCUENTO 54%			
+1397	Degrá Distrib. Técn. Huelva	1396	Pol. Ind. Tartesos C/ A, nave 302    -	21007	HUELVA	HUELVA	ESPAÑA	21	DESCUENTO 54%			
+1744	Electro-Stocks Huelva	1458	Avda. Francisco Montenegro S/N nave 4, 5 y 6    -	21001	HUELVA	HUELVA	ESPAÑA	21	DESCUENTO 56%			
+1969	COMESUR HUELVA	1616	C/ Salinas 15   -	21007	HUELVA	Marismas del Polvorín	ESPAÑA	21	DESCUENTO 50%			
+1089	Ramos Sierra Bollullos	42	P. I. El Lirio c/ Bodegueros s/n    -	21710	HUELVA	Bollullos Par del Condado	ESPAÑA	21	DESCUENTO 53%			
+1079	Ramos Sierra Huelva	42	Avda. Fco. Montenegro 1, 1º Transversal    -	21001	HUELVA	HUELVA	ESPAÑA	21	DESCUENTO 53%			
+1426	Ramos Sierra La Palma del Condado	42	Pol. Boyal. C/ Bodega Espinosa s/n    -	21700	HUELVA	La Palma del Condado	ESPAÑA	21	DESCUENTO 53%			
+1889	Sum. Cruz Gomez S.L.	1889	C/ Nogal, 3 Pol. Ind. Los Arroyos    -	21800	HUELVA	MOGUER	ESPAÑA	21	DESCUENTO 52%			
+238	Navasola Huesca, S.L.	238	Pol.Monzú -Ronda de la Industria 80   -	22006	HUESCA	HUESCA	ESPAÑA	20	DESCUENTO 50%			
+305	Sum. Elect. de Huesca, S.L.	305	Ronda Industria, 74 N-2. Pol. Ind Monzu    -	22006	HUESCA	HUESCA	ESPAÑA	20	DESCUENTO 50 %	5%		
+2366	Guerin Huesca	292	Pol. Ind. Sepes C/ Ganaderia, 40 Nave 5    -	22006	HUESCA	HUESCA	ESPAÑA	20	DESCUENTO 54%			
+1769	Hispanofil Huesca	24	Pol. La Magantilla, Ronda La Industria s/n    -	22006	HUESCA	HUESCA	ESPAÑA	20	DESCUENTO TARIFA 55%			
+1472	Navasola Binefar	238	C/ Litio, 8. Pol. Industrial    -	22500	HUESCA	BINEFAR	ESPAÑA	20	DESCUENTO 55%			
+1919	NOVELEC PIRINEOS S.L.U.	1919	CL MINERIA ESQUINA C/COMERCIO  LA MAGANTINA    -	22006	HUESCA	HUESCA	ESPAÑA	20	DESCUENTO 56%			
+1046	ABM Ibiza	35	Camino Viejo de San Mateo 3   -	7800	ISLAS BALEARES	IBIZA	ESPAÑA	34	DESCUENTO 56%			
+1047	ABM Menorca	35	C/ Curniola 5A y B (P.I Poima) P.I. de Mahon    -	7714	ISLAS BALEARES	MAHON	ESPAÑA	34	DESCUENTO 56%			
+1045	ABM Palma de Mallorca	35	Pol.Ind. San Castello- Gremio Herreros,21    -	7009	ISLAS BALEARES	PALMA DE MALLORCA	ESPAÑA	34	DESCUENTO 56%			
+155	Menorca Socías i Rosselló,  (NO)	155	Cap Negre 34   -	7714	ISLAS BALEARES	MAHON	ESPAÑA	34	DESCUENTO 50%			
+2906	CEF Palma	299	PI Son Castelló Gremi de Boters 38   -	7009	ISLAS BALEARES	PALMA DE MALLORCA	ESPAÑA	34	DESCUENTO 52%			
+1755	Dosvint Electricitat, S.L.	1755	C/ Guillem Coll, 32 baixos    -	7750	ISLAS BALEARES	Menorca-Ferrerias	ESPAÑA	34	DESCUENTO 53%			
+2153	Eduardo Expósito Gomila	2153	Dalt San Joan 1ºB  Bajo 1    -	7701	ISLAS BALEARES	Mahon-Menorca	ESPAÑA	34	DESCUENTO 52%			
+61	Eivissa Socias i Roselló	20	Carrer Dés Raspallar, 14-Sa Blancado    -	7800	ISLAS BALEARES	IBIZA	ESPAÑA	34	DESCUENTO TARIFA 55%			
+1529	Electro- Stocks Ibiza (NO)	1458	Pol. Ind. Montecristo. C/ Manyans, 44    -	7816	ISLAS BALEARES	Sant Antoni de Portmany	ESPAÑA	34	Descuento 58%			
+1189	Electro-Stocks Illes, S.L (NO)	1458	C/ Gremi Velluters PI. Son Rossinyol 6-8   -	7009	ISLAS BALEARES	PALMA DE MALLORCA	ESPAÑA	34	Descuento 58%			
+1144	Electro-Stocks Menorca (NO)	1458	C/ Camino  de la Viñas, 47    -	7703	ISLAS BALEARES	MAHON	ESPAÑA	34	Descuento 58%			
+1641	Electro-Stocks Palma de Mallorca	1458	Gremi Velluters, 3-5. Pol. Son Rossinyol    -	7009	ISLAS BALEARES	PALMA DE MALLORCA	ESPAÑA	34	DESCUENTO 56%			
+1566	Energema, S.A.	1566	Pol. I. Son Castelló. C/ Gremi Fomers 31    -	7009	ISLAS BALEARES	PALMA DE MALLORCA	ESPAÑA	34				
+1627	Guerin Palma Mallorca	292	Pol.Son Castello-Gremio Toneleros 38  1 - B	7009	ISLAS BALEARES	PALMA DE MALLORCA	ESPAÑA	34	DESCUENTO 45%			
+1670	Liam Corr	1670	C/ Pare Vives, 79    -	7460	ISLAS BALEARES	Pollença	ESPAÑA	34	DESCUENTO 40%			
+1926	RICARDO LLUCH PRATS	1926	C/ GLOSADOR VIVÓ 94   -	7760	ISLAS BALEARES	CIUDADELA	ESPAÑA	34	DESCUENTO 50%			
+1749	Novelec Palma S.L	1749	Gremi Ferrers P,I,Son Castelló 41   -	7009	ISLAS BALEARES	PALMA DE MALLORCA	ESPAÑA	34	DESCUENTO 56%			
+1833	Novelec Pitiuses	1833	Josep Manxarrel 7-9  Nave - 3.4	7800	ISLAS BALEARES	IBIZA	ESPAÑA	34	DESCUENTO 56%			
+2000	Electrica Luengo S.L.	1581	C/ ESPERANZA, 29 Local A    -	7550	ISLAS BALEARES	Son Servera	ESPAÑA	34				
+2178	SAMUEL BUENDIA PONTES	2178	MAZAGAN 61  2-2 -	7014	ISLAS BALEARES	PALMA DE MALLORCA	ESPAÑA	34	DESCUENTO 60%			
+20	Socias y Roselló Baleares S.L. PALMA	20	Poligono Son Castello Gremio Herreros 38   -	7009	ISLAS BALEARES	PALMA DE MALLORCA	ESPAÑA	34	DESCUENTO TARIFA 55%			
+3397	Socías y Roselló Manacor	20	Via Palma 5   -	7500	ISLAS BALEARES	Manacor	ESPAÑA	34	DESCUENTO TARIFA 55%			
+3153	Construcciones Pons Martin	3153	C/ Francesc D´Albranca, 13    -	7749	ISLAS BALEARES	Migjorn Gran	ESPAÑA	34	DESCUENTO 50%			
+1033	ABM Jaén	35	C/Castellar-Parcelas 47-48 (P.I Los Olivares)    -	23009	JAÉN	JAEN	ESPAÑA	21	DESCUENTO 56%			
+3066	ANDILUZ ILUMINACION SL	3066	PI Los Rubiales C/ Mina la amistad Nave 2 22-23   -	23700	JAÉN	LINARES	ESPAÑA	21	DESCUENTO 55%			
+1867	AYMAR ILUMINACIÓN S.L	1867	Avda. de Madrid 15  Bajo -	23003	JAÉN	Jaen	ESPAÑA	21	DESCUENTO 54%			
+1367	Belcrilux Jaén- Mengíbar	1353	Ctra. Villagordo, Km 0,3    -	23620	JAÉN	Mengíbar	ESPAÑA	21	DESCUENTO 54%			
+226	Tecnilum Jaén	226	Pol. Llanos del Valle C/ E Nave 13-15    -	23009	JAÉN	JAEN	ESPAÑA	21	DESCUENTO 52,5 %			
+1287	Carlos Alcaraz Jaen	1284	Pol. Los Olivares. C/ Calzadilla, parc 253    -	23009	JAÉN	JAEN	ESPAÑA	21	DESCUENTO 54%			
+1911	Cematel Jaén	1908	C/ Campaneros, 4 D P.I. Los LLanos del Valle    -	23009	JAÉN	JAEN	ESPAÑA	21	DESCUENTO 55%			
+2286	CERAMICAS DAOSAN SLU	2286	POL LLANOS DEL VALLE C/ PLATEROS    -	23009	JAÉN	JAEN	ESPAÑA	21	DESCUENTO 55%			
+1327	Tecnilum Úbeda	226	Pol. Ind. Los Cerros. C/ Agricultura, 23    -	23400	JAÉN	ÚBEDA	ESPAÑA	21	DESCUENTO 52,5%			
+3126	DISTRIBUCIONES DECA	3126	AV DON CRISTOBAL CANTERO 17   -	23400	JAÉN	ÚBEDA	ESPAÑA	21	DESCUENTO 52%			
+2357	Distribuciones Enelca Jaén S.L.	2357	C/ Garcia Lorca, 51    -	23410	JAÉN	Sabiote	ESPAÑA	21	DESCUENTO 55%			
+213	Electro-Stocks Jaen	1458	Pol. Los Olivares. c/ Mancha Real 17   -	23009	JAÉN	JAEN	ESPAÑA	21	DESCUENTO 56%			
+2352	Fase Iluminacion y Material Electrico, S.L.	2352	Avda. Circunvalación, 21    -	23400	JAÉN	ÚBEDA	ESPAÑA	21	DESCUENTO 55%			
+2280	HERNANDEZ GAMEZ SL	2280	CTR TORREBLASCOPEDRO SN   -	23700	JAÉN	LINARES	ESPAÑA	21	DESCUENTO 55%			
+2890	INCOELEC JAEL SL	2890	POL LLANOS DEL VALLE C/ TEJEROS NAVE 21    -	23009	JAÉN	JAEN	ESPAÑA	21	DESCUENTO 55%			
+2329	Jaén Clima S.L.	2329	C/ Villatorres, 17    -	23009	JAÉN	JAEN	ESPAÑA	21	DESCUENTO 55%			
+2834	JOSE PEÑAS MOYA	2834	Cronista Juan de la Torre 26   -	23400	JAÉN	ÚBEDA	ESPAÑA	21	DESCUENTO 55%			
+2253	RAMON CABRERA MONTORO	2253	PI LLANOS DEL VALLE C/ LOS PLATEROS 25   -	23009	JAÉN	JAEN	ESPAÑA	21				
+68	Servimat Sur, S.L.	68	Ctra.Cazorla kkm.1,7-apartado 158    -	23100	JAÉN	MANCHA REAL	ESPAÑA	21	DESCUENTO 43%			
+3189	Julia Jimenez Cubero	3189	Av de Andalucia 6   -	23250	JAÉN	Santiesteban del Puerto	ESPAÑA	21	DESCUENTO 50%			
+3210	David Parra Energia SL	3210	Úbeda 16   -	23700	JAÉN	LINARES	ESPAÑA	21				
+1066	ABM Logroño	35	Pol. Cantabria. C/ Barrigüelo, 2 naves 3-4    -	26006	LA RIOJA	Logroño	ESPAÑA	20	DESCUENTO 56%			
+1718	Arme, S.L. (La Rioja)	1718	Pol. Cantab. C/ Pescadores, 1, nave 29    -	26009	LA RIOJA	Logroño	ESPAÑA	20	DESCUENTO 54%			
+1291	Incaltec Industrial, S.A.	1291	Pol. Fuenteciega. C/ Alamos 39   -	26200	LA RIOJA	HARO	ESPAÑA	20				
+1320	Electro Stocks Logroño,S.L (NO)	1458	Planillo,8Pol.Ind.La Portalada 2    -	26006	LA RIOJA	Logroño	ESPAÑA	20	Descuento 58%			
+1169	Electro-Stocks La Rioja, S.A.	1458	P.I. Tejerias, de los Huertos, 6    -	26500	LA RIOJA	CALAHORRA	ESPAÑA	20	DESCUENTO 56%			
+1724	Novelec Rionavar	1724	C/ Rifondo, 37 Pol Ind Tejerías Norte    -	26500	LA RIOJA	CALAHORRA	ESPAÑA	20	DESCUENTO 56%			
+1801	Samatel Rioja S.A.	1801	Av/Mendavia,16 parc 54 naves 11y12 p.i.Cantabria 1    -	26006	LA RIOJA	Logroño	ESPAÑA	20	DESCUENTO 54%			
+1070	ABM Las Palmas	35	C/ Cochabamba s/n Nave 9 (Pol. el Sebadal)    -	35008	LAS PALMAS	LAS PALMAS	ESPAÑA	20	DESCUENTO 56%			
+1914	Cematel Islas Canarias	1908	Dr. Juan Dominguez Pérez, 20 P.I. El Cebadal    -	35008	LAS PALMAS	LAS PALMAS	ESPAÑA	20	DESCUENTO 55%			
+1145	Electro- Stocks Arinaga (NO)	1458	C/ Juan Dominguez Perez, 43 (P.I El Sebadal)    -	35008	LAS PALMAS	LAS PALMAS	ESPAÑA	20	DESCUENTO 56%			
+1157	Electro-Stocks Las Palmas S.L.	1458	Pol. El Sebadal. C/ Dr. Juán Domínguez Pérez 43   -	35008	LAS PALMAS	LAS PALMAS	ESPAÑA	20	DESCUENTO 56%			
+91	Hidroser, S.L.	91	Alonso Alvarado, 12 Local    -	35002	LAS PALMAS	LAS PALMAS DE G. CANARIA	ESPAÑA	20	DESCUENTO 40%			
+1666	David Sergio González Jiménez	1666	C/ Pintor Jesús Arencibia, nº5    -	35310	LAS PALMAS	Monte Lentiscal (Sta. Brígida)	ESPAÑA	20	DESCUENTO 40%			
+263	Electricas Centro, S.L.	263	Los Dragos, Parc. 204, Pol de Arinaga    -	35118	LAS PALMAS DE GRAN CANARIA	AGÜIMES	ESPAÑA	20	DESCUENTO 54%			
+1018	ABM Leon	35	Alcalde Miguel Castaño 115   -	24005	LEÓN	LEÓN	ESPAÑA	28	DESCUENTO 56%			
+1766	Arme Bierzo	1766	PI.B. Fase II C/Manchester, parc. 16-5    -	24404	LEÓN	Ponferrada	ESPAÑA	28	DESCUENTO 54%			
+1861	Cial. Hispanofil León	24	Avda. Alcalde Miguel Castaño, 115    -	24005	LEÓN	LEÓN	ESPAÑA	28	DESCUENTO 54%			
+1176	Electro-Stock León, S.L.	1458	Ctra Vilecha 20   -	24192	LEÓN	Onzonilla	ESPAÑA	28	DESCUENTO 56%			
+1148	Electro-Stocks El Bierzo, S.A.	1458	Pol. Ind. PIB 2.C/ Hamburgo, 24 bajo 1    -	24404	LEÓN	Ponferrada	ESPAÑA	28	DESCUENTO 56%			
+1609	Fernándo González	1609	Carretera 79    -	24916	LEÓN	Oseja de Sajambre	ESPAÑA	28				
+1868	General de Multisevicios Integrados S.L.	1868	Emiliano Sánchez Lombas 49   -	24855	LEÓN	PUEBLA DE LILLO	ESPAÑA	28	DESCUENTO 45%			
+1709	Montajes Elect. Ponferrada,S.A.	1709	Avda.America 78   -	24400	LEÓN	PONFERRADA	ESPAÑA	28	DESCUENTO 54%			
+1683	Novelec Bernesga, S.L.	1683	Ctra. Vilecha, nº34    -	24192	LEÓN	León	ESPAÑA	28	DESCUENTO 56%			
+1569	Novelec Bierzo, S.L.	1569	Pol. El Bierzo II C, Manchester 3B P16    -	24400	LEÓN	PONFERRADA	ESPAÑA	28	DESCUENTO 56%			
+1831	Rock León C.B.	1831	C/ Jesus Alfredo Negro Lopez 1  Bajo -	24010	LEÓN	Leòn	ESPAÑA	28	DESCUENTO 54%			
+2506	Saltoki Ponferrada S.L.	2506	Parque Industrial del Bierzo - Avda. Oporto, 8    -	24404	LEÓN	Ponferrada	ESPAÑA	28	DESCUENTO 55%			
+1699	ABM Lleida	35	c/Josep Baró-Trave, Parc.105 P.I. EL Segre 53-55   -	25191	LLEIDA	LLEIDA	ESPAÑA	23	DESCUENTO 56%			
+1213	Comelgrup La Seu	149	Roures 2-4   -	25700	LLEIDA	La Seu d Urgell	ESPAÑA	23	DESCUENTO 54%			
+1184	Electro-Stocks Lleida, S.L.	1458	P.I. Cami dels Frares C/ J Parc. 16    -	25191	LLEIDA	LLEIDA	ESPAÑA	23	DESCUENTO 56%			
+1172	Electro-Stocks Tárrega, S.A.	1458	Pol. Llevant. C/ Conca de Barberá, naves 5-6    -	25300	LLEIDA	TARREGA	ESPAÑA	23	DESCUENTO 56%			
+1808	Elektra Catalunya Lérida	1808	C/ Termes 9 (P. I. Lleida Park)    -	25191	LLEIDA	LLEIDA	ESPAÑA	23	DESCUENTO 56%			
+1885	Julio Carreres	1885	Plaza del Carmen, 17 8º 2ª    -	25300	LLEIDA	TARREGA	ESPAÑA	23				
+1832	Novelec Segre S.L.	1832	Pol. Ind. La Canaleta C/ Mas d´en Colom 18   -	25300	LLEIDA	TARREGA	ESPAÑA	23	DESCUENTO 56%			
+1634	Sueprat & Alarte, S.L.	1634	Pol. Camí dels Frares, parc. 68, naves 11-12    -	25190	LLEIDA	Lleida	ESPAÑA	23	DESCUENTO 54%			
+1000	Orvilux Lugo	40	Rey Don Garcia 35   -	27002	LUGO	Lugo	ESPAÑA	29	DESCUENTO 50 %	5%		
+2147	Dielectro Industrial Burela	90	Avda. Do Perdouro, 34    -	27880	LUGO	Burela	ESPAÑA	29	DESCUENTO 54%			
+1823	Digamel Lugo	1816	Pol.Ind. De o Ceao C/Benigno Rivera 47   -	27003	LUGO	Lugo	ESPAÑA	29	DESCUENTO 54%			
+28	Distribuciones Loal	28	Milagrosa (Esq. Curro Enríquez) 53  Bajo -	27003	LUGO	Lugo	ESPAÑA	29	DESCUENTO 54%			
+57	Electricidad Enríquez, S.L.	57	PARDO BAZAN 31   -	27880	LUGO	Burela	ESPAÑA	29	DESCUENTO 45%			
+21	Electronima, S.L.	21	virgen del Camino 8   -	27700	LUGO	RIBADEO	ESPAÑA	29	DESCUENTO 54%			
+1541	Eleko Lugo	13	Rua das Costureiras, 16    -	27003	LUGO	Lugo	ESPAÑA	29	DESCUENTO 54%			
+1655	Kilovatio Lugo	1651	Pol. do Ceao- Rua dos Carpinteiros. P13    -	27003	LUGO	Lugo	ESPAÑA	29	Descuento 58%			
+1571	La Eléctrica Lugo	1608	Pol. del Ceao- Rua das Costureiras, p4, 19    -	27003	LUGO	LUGO	ESPAÑA	29	DESCUENTO 56%			
+2983	Metalux Foz	34	Pol. Industrial Foz Parc. 38-39    -	27789	Lugo	Fazouro-Foz	ESPAÑA	29	Descuento 58%			
+1579	Muniello Lugo	54	Rua Das Leiteiras-Pol.Ind.Ceao 3   -	27003	LUGO	Lugo	ESPAÑA	29	DESCUENTO 56%			
+2564	DEIROS VENTA ONLINE	2564	Casares2, Villaiz Becerrea    -	27648	LUGO	Becerrea	ESPAÑA	29	DESCUENTO 50%			
+1007	ABM Alcalá de Henares	35	Cr N. II Sal.28. Pol. El Pilar C/ Rot. Pitágoras 1 nave 101 -	28806	MADRID	ALCALA DE HENARES	ESPAÑA	27	DESCUENTO 56%			
+1006	ABM Collado Villalba	35	c/ Husillo 12-14-16 Pol. Ind. 29    -	28400	MADRID	COLLADO VILLALBA	ESPAÑA	27	DESCUENTO 56%			
+1303	ABM Leganés-Julio Palacios	35	C/ Julio Palacios (P.l. NªSra. de Butarque) 20   -	28914	MADRID	LEGANES	ESPAÑA	27	DESCUENTO 56%			
+1960	ABM VALENTIN BEATO	35	VALENTIN BEATO 9   -	28037	MADRID	Madrid	ESPAÑA	27	DESCUENTO 56%			
+1307	Almacenes El. Madrileños, Embajadores	1307	C/ Embajadores 168   -	28045	MADRID	MADRID	ESPAÑA	27	DESCUENTO 54%			
+1509	Almacenes El. Madrileños. Coslada	1307	C/ Senda Galiana, 2    -	28820	MADRID	COSLADA	ESPAÑA	27	DESCUENTO 54%			
+1673	Baimelek S.L	1673	Las Navas de Buitrago N52 E Nave 1    -	28021	MADRID	Madrid	ESPAÑA	27	DESCUENTO 56%			
+1904	bavaria	1904	C/ COMANDANTE FORTEA 1   -	28008	MADRID	MADRID	ESPAÑA	27	DESCUENTO 52%			
+1353	Belcrilux, S.L.	1353	Avd. del Jarama 7   -	28823	MADRID	Dorvil- Coslada	ESPAÑA	27	DESCUENTO 54%			
+1206	Botrán, S.L.	1206	Doctor Cornago 26   -	28223	MADRID	Pozuelo de Alarcón	ESPAÑA	27	DESCUENTO 45%			
+260	BPV Suminis. Elect. S.A.	260	Pol. Codein, C/Nicolas Copernico 4   -	28946	MADRID	FUENLABRADA	ESPAÑA	27	DESCUENTO 54%			
+2226	CADIELSA GUADARRAMA	1743	HIERBABUENA, 88 7-8 PI LA MATA    -	28440	MADRID	GUADARRAMA	ESPAÑA	27	DESCUENTO 54%			
+1711	Candia Electrica Alcala	1563	c/Aranjuez Nave 508 P.I. Alcala    -	28805	MADRID	ALCALA DE HENARES	ESPAÑA	27	DESCUENTO 54%			
+1563	Candía Eléctrica, S.A.	1563	C/ Pelaya, 35. Pol. Ind. Río de Janeiro    -	28110	MADRID	Algete	ESPAÑA	27	DESCUENTO 54%			
+1612	Candía Getafe	1563	Avda. Lovelace, 18 P.E. La Carpentanía    -	28906	MADRID	GETAFE	ESPAÑA	27	DESCUENTO 54%			
+2832	CATORCE, Construcción y Gestión de Obras, S.L.	2832	Pso. de la Castellana, 123    -	28046	MADRID	Madrid	ESPAÑA	27	DESCUENTO 45%			
+1589	Cial. Hispanofil Alcala Henares	24	P. I. Pesados SGSE-A. C/ Isaac Newton, p-3    -	28806	MADRID	ALCALA DE HENARES	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1669	Cicsa Industriales del Calor, S.L.	1669	Pº de las Flores, nº 27, naves 7 y 8    -	28820	MADRID	COSLADA	ESPAÑA	27	DESCUENTO 54%			
+1242	Comercial Electro Excel,S.L.	1242	Nicolás Morales 35   -	28019	MADRID	MADRID	ESPAÑA	27	DESCUENTO 54%			
+1771	Comercial Polo Doñoro, S.L.	1771	C/ Hungría, 5 -3ºC    -	28939	MADRID	Arroyomolinos	ESPAÑA	27	DESCUENTO 54%			
+1800	Coppersan Suministros S.L.	1800	Carretera de Avila 11 - a    -	28680	MADRID	San Martin de Valdeiglesias	ESPAÑA	27	DESCUENTO 55%			
+1399	Covama Eléctrica, S.L.	1399	Pol. La Estación. C/ Alcotanes, 20    -	28320	MADRID	PINTO	ESPAÑA	27	DESCUENTO 55%			
+1740	Covama Eléctrica ARGANDA, S.L.	1399	C/ Zaragoza 7   -	28500	MADRID	ARGANDA DEL REY	ESPAÑA	27	DESCUENTO 55%			
+1741	Covama Eléctrica Collado Villalba, S.L.	1399	C/Azuela 8   -	28400	MADRID	COLLADO VILLALBA	ESPAÑA	27	DESCUENTO 50 %			
+1296	S.A.G. Cuseva, S.A.	1296	Pol. Ind. La Estación. C/ San José, 16 nave 18   -	28320	MADRID	PINTO	ESPAÑA	27	DESCUENTO 40 %			
+1467	Shell España, S.A.	1467	C/ Río Bullaque, 2    -	28034	MADRID	MADRID	ESPAÑA	27				
+1834	Dimel Alcala	24	C/ Isaac Newton Pol. Ind. Pesados SGSE-A 3   -	28806	MADRID	ALCALA DE HENARES	ESPAÑA	27	DESCUENTO 55%			
+1430	Dimel Castilla	24	Julian Camarillo 28   -	28037	MADRID	Madrid	ESPAÑA	27	DESCUENTO TARIFA 55%			
+2558	DIMEL CASTILLA LEGANES	24	EDUARDO TORROJA 37   -	28914	MADRID	LEGANES	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1444	Diseño e Iluminación Eze, S.L.	1444	C/ Los Urquiza, 29    -	28017	MADRID	MADRID	ESPAÑA	27	DESCUENTO 54%			
+271	Displex Suministros Eléctricos, S.L.	271	Emilio Ferrari 31   -	28017	MADRID	MADRID	ESPAÑA	27	DESCUENTO 54%			
+1331	E.S.S.E.	1331	Pol. Ind. Codein. C/ Eduardo Torroja, 53    -	28946	MADRID	FUENLABRADA	ESPAÑA	27	DESCUENTO 54%			
+191	Elect. Electro. Escorial, S.L.	191	Isidro Rodriguez 7   -	28280	MADRID	EL ESCORIAL	ESPAÑA	27	DESCUENTO 45%			
+1531	Electricidad A B	1531	Eduardo Requemas 2   -	28053	MADRID	Madrid	ESPAÑA	27	DESCUENTO 54%			
+1323	Electricidad Arba S.A.	1323	Prim 4   -	28004	MADRID	MADRID	ESPAÑA	27	DESCUENTO 45%			
+1519	Electricidad Corrochano, S.L.	1519	C/ Canteras, 23    -	28694	MADRID	Chapineria	ESPAÑA	27	DESCUENTO 54%			
+2215	Electro Elite Madrid, S.L.	2215	C/ Laguna de Cameros nº 7    -	28021	MADRID	Madrid	ESPAÑA	27	DESCUENTO 54%			
+1932	Electro Mercantil Leganes Distrib. Activa Multisectorial	1932	Ramón y Cajal 15   -	28914	MADRID	LEGANES	ESPAÑA	27	DESCUENTO 52%			
+171	Electro-Sanse, S.L.	171	Canarias 6   -	28700	MADRID	S.S. DE LOS REYES	ESPAÑA	27	DESCUENTO 52%			
+1986	Electro-Stocks Alcala de Henares	1458	Pol. Ind. Alcalanº 1 C/ Aranjuez nave 508    -	28807	MADRID	ALCALÁ DE HENARES	ESPAÑA	27	Descuento 58%			
+1763	Electro-Stocks Leganes	1458	C/ Eduardo Torroja,33 P.L.Butarque    -	28914	MADRID	LEGANES	ESPAÑA	27	Descuento 58%			
+1984	Electro-Stocks Villalba	1458	Buril 10, Nave 19    -	28400	MADRID	COLLADO VILLALBA	ESPAÑA	27	Descuento 58%			
+1981	ELECTROSTOCKS SAN FERNANDO	1458	SIERRA GUADARRAMA 9   -	28830	MADRID	S. FERNANDO DE HENARES	ESPAÑA	27	Descuento 58%			
+180	esDIELECTRO, S.A.	180	Pol. Ntra. Sra. de Butarque. C/Puig Adam   N-8 -	28914	MADRID	LEGANES	ESPAÑA	27	DESCUENTO 40%			
+1905	FERRETERIA LOS MELLIZOS	1905	C/ DE LORENZO NIÑO 12   -	28280	MADRID	EL ESCORIAL	ESPAÑA	27	DESCUENTO 55%			
+1967	GABINETE ECONOMICO CONSULTOR DE ENERGIA SL	1967	AV BRASIL 23   -	28020	MADRID	MADRID	ESPAÑA	27	DESCUENTO 45%			
+1230	Gar-Blaz,S.L.	1230	Parqu Bujaruelo, 18-28.Entr. Tablas Daimiel    -	28925	MADRID	ALCORCON	ESPAÑA	27	DESCUENTO 45%			
+1547	Gesel Suminstros Electricos, S.A.	1547	Av. Democracia, 7 nave 7    -	28031	MADRID	MADRID	ESPAÑA	27	DESCUENTO 45%			
+1644	Nort Pipe Corporate, S.L.	1644	C/ Doctor Fleming, 3- 10º    -	28036	MADRID	Madrid	ESPAÑA	27				
+1798	Grupo Rias Sur, S.L.	1798	CL Nubes 1   -	28918	MADRID	LEGANES	ESPAÑA	27	DESCUENTO 52%			
+1370	Grupo Rioja Asdrubal, S.L.	1370	C/ Germán Pérez Carrasco, 68    -	28027	MADRID	MADRID	ESPAÑA	27	DESCUENTO 54%			
+2069	GRUPO TEOFI SL	2069	ARTES GRAFICAS 1 NAVE A10    -	28320	MADRID	PINTO	ESPAÑA	27	DESCUENTO 54%			
+187	Guarconsa, S.A.	187	Rafael Calvo 3   -	28010	MADRID	MADRID	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1312	Hispanofil Villaverde	24	San Norberto, 42  Nave B    -	28021	MADRID	Madrid	ESPAÑA	27	DESCUENTO TARIFA 55%			
+278	Humelec, S.L ( EXTINGUIDA - RG 23/11/2016)	278	Islas Cies 4   -	28970	MADRID	HUMANES	ESPAÑA	27	DESCUENTO 54%			
+1135	Iberica Suministros Eléctricos,S.A.	1135	Pol.Ind.San Jose de Valderas-c/Trueno 92   -	28918	MADRID	LEGANES	ESPAÑA	27	DESCUENTO 54%			
+2440	INT. GROUP SUALPE, S.L.	2440	C/ Laurel, 25    -	28005	MADRID	MADRID	ESPAÑA	27	DESCUENTO 52%			
+1842	Jarama Sierra Norte	1318	C/ Gabarro P.I. 29   -	28400	MADRID	COLLADO VILLALBA	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1955	LED STOCK IMPORT EXPORT SL	1955	C/ VILLAFRANCA DEL BIERZO 58   -	28947	MADRID	FUENLABRADA	ESPAÑA	27	DESCUENTO 54%			
+1925	LUJISA S.A.	1925	C/ SAN EZEQUIEL 5   -	28011	MADRID	MADRID	ESPAÑA	27	DESCUENTO 52%			
+3402	Macobel SA	3402	Fundicion 11   -	28522	MADRID	Rivas-Vaciamadrid	ESPAÑA	27	DESCUENTO 55%			
+1209	Madrid Ramos Sierra, S.A.	1209	Ferraz 17   -	28008	MADRID	MADRID	ESPAÑA	27	DESCUENTO 53%			
+1203	Mael,S.A.	1203	c/Alcalá 626   -	28022	MADRID	MADRID	ESPAÑA	27	DESCUENTO 45%			
+1793	Bricolaje Bricoman,S.L.U.	1792	Parque Comercial Pl.Nueva-Av.Puerta del Sol 2   -	28918	MADRID	LEGANES	ESPAÑA	27				
+237	Matel Electro Burgos, S.A.	237	La Demanda Naves Ural 6-7    -	28320	MADRID	PINTO	ESPAÑA	27	DESCUENTO 45%			
+36	Matelesco S.L.	36	Pol. Ind. Matacuervos-Carpinteros 5   -	28200	MADRID	SAN LORENZO DEL ESCORIAL	ESPAÑA	27	DESCUENTO 55%			
+1283	Material El. Asensio y Vargas, S.L.	1283	C/ Delicias 20   -	28045	MADRID	MADRID	ESPAÑA	27	DESCUENTO 45%			
+2261	MDR 5 IBERICA SL	2261	HERNANDEZ TEJADA 12  1 - D	28027	MADRID	MADRID	ESPAÑA	27	DESCUENTO 56%			
+1387	Mealsa. Materiales El. Alcorcón, S.A.	1387	Pol. San José ValderasII. C/ Aurora Boreal 1   -	28918	MADRID	LEGANES	ESPAÑA	27	DESCUENTO 45%			
+1224	Moreno Alcalá Dist. Electricas, S.L.L	1224	CL Habana,3 Pol.ind.Camporrosso    -	28806	MADRID	ALCALA DE HENARES	ESPAÑA	27	DESCUENTO 54%			
+224	Moreno Bravo Sum. Elect.,S.L.	224	Mecanicos, 3Bis. Pol. Ind.    -	28680	MADRID	San Martin de Valdeiglesias	ESPAÑA	27	DESCUENTO 54%			
+1902	Rubén Gutiérrez Moreno	1902	C/ Pinto 81  1 - B	28982	MADRID	Parla	ESPAÑA	27				
+1930	BRICO PRIVE ESPAÑA S.L.	1930	C/ TORNEROS 1 BIS P.I. DE LOS ANGELES    -	28906	MADRID	GETAFE	ESPAÑA	27				
+1732	Novelec Distribución Getafe, S.L.	1732	Casto Loarce,1. Pol. Ind. Las Mezquitas    -	28906	MADRID	GETAFE	ESPAÑA	27	DESCUENTO 56%			
+1848	ONELEC	1848	C/ Daza Valdés 13   -	28914	MADRID	LEGANES	ESPAÑA	27	DESCUENTO 55%			
+1349	Pemael Material Eléctrico, S.L.	1349	C/ Alondra, 19 Local    -	28025	MADRID	Madrid	ESPAÑA	27	DESCUENTO 45%			
+2065	Q C R , SL	2065	JOSEFA VALLCARCEL 8  2ª -	28024	MADRID	MADRID	ESPAÑA	27	DESCUENTO 56%			
+1420	Ramos Sierra Alcala	42	P.I.La Garena-Alonso Barba s/n    -	28806	MADRID	ALCALA DE HENARES	ESPAÑA	27	DESCUENTO 53%			
+1081	Ramos Sierra Arganda	42	CL Cabo Ortegal 14    -	28500	MADRID	ARGANDA DEL REY	ESPAÑA	27	DESCUENTO 53%			
+1073	Ramos Sierra Ferraz	1209	Ferraz 17   -	28008	MADRID	MADRID	ESPAÑA	27	DESCUENTO 53%			
+1072	Ramos Sierra General Aranaz	42	General Aranaz 3   -	28027	MADRID	MADRID	ESPAÑA	27	DESCUENTO 53%			
+42	Ramos Sierra Leganés	42	Pol. Ind. Leganés-Eduardo Torroja, 15    -	28914	MADRID	LEGANES	ESPAÑA	27	DESCUENTO 53%			
+1083	Ramos Sierra San Martín	42	P. I. La Colmena CL Colmena 14    -	28680	MADRID	San Martin de Valdeiglesias	ESPAÑA	27	DESCUENTO 53%			
+1082	Ramos Sierra Villalba	42	P. I. P29 CL Azuela 62    -	28400	MADRID	COLLADO VILLALBA	ESPAÑA	27	DESCUENTO 53%			
+1313	Refer Sum. Elect. e Iluminación, S.L.	1313	Pelayo, 51    -	28004	MADRID	MADRID	ESPAÑA	27	DESCUENTO 45%			
+2139	ON-OFF ELECLUZ MADRID SL	2139	PZA NUESTRA SEÑORA DEL TRANSITO 14   -	28043	MADRID	MADRID	ESPAÑA	27	DESCUENTO 50%			
+1972	RODRIGUEZ BOLADO MADRID	1971	REINA MERCEDES 19   -	28020	MADRID	MADRID	ESPAÑA	27	DESCUENTO 54%			
+2298	CORPORACION EDIFINTEL	2298	C/ Veracruz, 2 1ºB    -	28937	MADRID	Mostoles	ESPAÑA	27				
+1922	ROVIA SUMINISTROS ELÉCTRICOS S.L.	1922	Avda Catalunya 1   -	28703	MADRID	San Sebastián de los Reyes	ESPAÑA	27	DESCUENTO 54%			
+2265	Saltoki Collado Villalba	1844	Pol. 29 C/ Calibre nº1    -	28400	MADRID	COLLADO VILLALBA	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1844	SALTOKI Leganes	1844	C/ Esteban Terradas 22 (P.I Sra. de Butarque)    -	28914	MADRID	LEGANES	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1876	SALTOKI Mostoles	1844	Poligono nº6. Calle Puerto Navafria 21   -	28935	MADRID	MOSTOLES	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1927	SANHER OBRAS Y PROYECTOS S.L.	1927	C/ MACHAQUITO   1A -	28043	MADRID	MADRID	ESPAÑA	27	DESCUENTO 45%			
+220	Secen, S.A.	220	Cardenal Mendoza 41   -	28011	MADRID	MADRID	ESPAÑA	27	DESCUENTO 45%			
+2990	Segura e Hijos, S.A	2990	Avda. Tenerife nº16    -	28703	MADRID	San Sebastián de los Reyes	ESPAÑA	27	DESCUENTO 55%			
+1606	SEIEC 45, S.L.	1606	C/ Esteban Collantes, 45 (local)    -	28017	MADRID	MADRID	ESPAÑA	27	DESCUENTO 54%			
+1719	Serycon Tecnicas de Cont. y Proy.	1719	Travesia General Martinez Benito 4   -	28680	MADRID	San Martin de Valdeiglesias	ESPAÑA	27	DESCUENTO 54%			
+2279	SHOWROOM BARRAL	2279	AV DE LA CAÑADA 46   -	28823	MADRID	Dorvil- Coslada	ESPAÑA	27	DESCUENTO 55%			
+1365	Solar Home Construcciones, S.L.	1365	C/ Belvis de Jarama, 4 local    -	28806	MADRID	ALCALA DE HENARES	ESPAÑA	27	DESCUENTO 54%			
+1342	Splitmania, S.L.	1342	Pol. Ind. Neisa. Av. Andalucía Km 10,2    -	28021	MADRID	Madrid	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1424	Stil- Afca, S.A.	1424	Ampelido, 29-31. (Entrada Mª Carmen, 70)    -	28011	MADRID	MADRID	ESPAÑA	27	DESCUENTO 45%			
+1299	Sueto Valdemoro	242	Pol. Ind. Albresa. C/ Roma, naves 1-49-50    -	28340	MADRID	VALDEMORO	ESPAÑA	27	DESCUENTO 54%			
+2892	SUM ELECTRICOS ESSAN VILLALBA	1674	PI 29C/ KANNA 5   -	28400	MADRID	COLLADO VILLALBA	ESPAÑA	27	DESCUENTO 52%			
+1328	Sum. El. Alcalá. Alcalá de Henares	1328	Pol. Sta. Rosa. C/ Francisco Alonso, 15 naves 12 y 13 -	28806	MADRID	ALCALA DE HENARES	ESPAÑA	27	DESCUENTO 45%			
+1329	Sum. El. Alcalá. Arganda	1328	C/ Nevada, 12    -	28500	MADRID	ARGANDA DEL REY	ESPAÑA	27	DESCUENTO 45%			
+1675	Sum. El. Essan San Fernando- Madrid	1674	C/ Sierra de Guadarrama, 21    -	28830	MADRID	S. FERNANDO DE HENARES	ESPAÑA	27	DESCUENTO 52%			
+1427	Sum. Elec. Jarama Colmenar	1318	C/ Del Oro, 88. Pol. Ind. Sur    -	28770	MADRID	COLMENAR VIEJO	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1318	Sum. Elect. Jarama, S.L.	1318	Pol. El Nogal. Travesía Villa- Esther, 1    -	28110	MADRID	Algete	ESPAÑA	27	DESCUENTO TARIFA 55%			
+2986	Jorge Gomendio Kindelan 620101205	1581	C/Jazmin 84 bajo A    -	28109	MADRID	Alcobendas	ESPAÑA	27				
+181	Sum. Eléctricos Manzanares, S.L.	181	Paseo de la Esperanza 18   -	28005	MADRID	MADRID	ESPAÑA	27	DESCUENTO 54%			
+291	Sum. Eléctricos F.S.A., S.L. (EXTINGUIDA - RG 23/11/2016)	291	Pol. Ind. Las Fronteras c/ C Nave 24    -	28990	MADRID	TORREJÓN DE VELASCO	ESPAÑA	27	DESCUENTO 54%			
+1725	Sum. Eléctricos Guardeño, S.L.	1725	C/ Eduardo Torroja, 25    -	28914	MADRID	LEGANES	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1465	Sum. Indust. Coslada, SIECSA	1465	CI C/ Estaciones, 16 P.I. Las Monjas    -	28850	MADRID	TORREJÓN DE ARDOZ	ESPAÑA	27	DESCUENTO 45%			
+1471	Sum. Paseo de la Dirección, S.L.	1471	Paseo de la Dirección, 322    -	28019	MADRID	MADRID	ESPAÑA	27	DESCUENTO 54%			
+1348	Sum.Electricos Antra,S.L.	1348	Pol. Cobo Calleja. C/ Valdeón, 12 nave A    -	28947	MADRID	FUENLABRADA	ESPAÑA	27	DESCUENTO 52%			
+1276	Sumel, S.L.	1276	C/ Antonio Acuña 3   -	28009	MADRID	Madrid	ESPAÑA	27	DESCUENTO 54%			
+1436	Suministris Eléctricos Gilsanz, S.L.	1436	C/ José María de Pereda, nº 52    -	28017	MADRID	MADRID	ESPAÑA	27	DESCUENTO 54%			
+1803	Suministros Alcosan S.L.	1803	Paseo de La Chopera 22-24    -	28100	MADRID	ALCOBENDAS	ESPAÑA	27	DESCUENTO 55%			
+2985	Suministros de Material Electrico  MTP, S.L.	2985	C/ Eduardo Torroja, 32    -	28936	MADRID	Mostoles	ESPAÑA	27	DESCUENTO 55%			
+1324	Suministros Electricos Nav	1324	Pol. Ind Alparrache C/ Charcones 25 Nave 30    -	28600	MADRID	Navalcarnero	ESPAÑA	27	DESCUENTO 45%			
+1325	Suministros Electricos Navalcarnero	1325	C/ Destornillador 4-6-8 Pol. Ind P-29    -	28400	MADRID	COLLADO VILLALBA	ESPAÑA	27	DESCUENTO 45%			
+325	Suminitros Elect. Atocha	325	Ronda de Atocha, 28   -	28012	MADRID	MADRID	ESPAÑA	27	DESCUENTO 43%			
+324	Supermelec, S.A.	324	Camino Hormigueras, 151-153    -	28031	MADRID	MADRID	ESPAÑA	27	DESCUENTO 54%			
+1315	Torres Iluminación, S.L.	1315	Cebreros 152   -	28011	MADRID	MADRID	ESPAÑA	27	DESCUENTO 54%			
+1216	Tradelectric 2000, S.L.	1216	Carmen Bruguera 27   -	28026	MADRID	MADRID	ESPAÑA	27	DESCUENTO 43%			
+3234	ROBERTO RODRIGUEZ VILA	3234	CATALPAS 19   -	28502	MADRID		ESPAÑA	27	DESCUENTO 50%			
+3245	WELCON SOLUTIONS ENERGY SL	3245	CANTERAS 23   -	28694	MADRID	Chapineria	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1029	ABM Málaga	35	Pol. Ind. San Luis c/ La Orotava, 6    -	29006	MÁLAGA	MÁLAGA	ESPAÑA	21	DESCUENTO 56%			
+1284	Carlos Alcaraz Málaga	1284	P. I. Guadalhorce. C/Azucarera- Intelhorce 14   -	29004	MÁLAGA	MALAGA	ESPAÑA	21	DESCUENTO 54%			
+1286	Carlos Alcaraz Marbella	1284	Pol. Ind. La Hermita. C/Oro 24   -	29600	MÁLAGA	MARBELLA	ESPAÑA	21	DESCUENTO 54%			
+299	CEF Almacen Material, S.A.	299	Avd. Virgen del Rocio-Centro comercial la Colonia 34   -	29670	MÁLAGA	San pedro Alcantara	ESPAÑA	21	DESCUENTO 52%			
+1858	CEF Antequera	299	Avda. Principal 5-A Pol. Ind. Antequera    -	29200	MÁLAGA	Antequera	ESPAÑA	21	DESCUENTO 52%			
+1883	CEF Centro Logístico Andalucia	299	C/ Nabucco 19-21 (P. I. Alameda)    -	29006	MÁLAGA	MÁLAGA	ESPAÑA	21	DESCUENTO 52%			
+2910	CEF ESTEPONA	299	PI MARTIN MENDEZ C/ FRANKLIN 10    -	29680	MÁLAGA	Estepona	ESPAÑA	21	DESCUENTO 52%			
+1979	CEF FUENGIROLA	299	PI MOLINO DEL VIENTO,MANZANA D,NAVE 3    -	29651	MÁLAGA	MIJAS-COSTA	ESPAÑA	21	DESCUENTO 52%			
+1136	CEF Málaga	299	C/Nabucco, 17-19-21 (P.I. Alameda)    -	29006	MÁLAGA	MÁLAGA	ESPAÑA	21	DESCUENTO 52%			
+2296	CEF MARBELLA	299	Pol. Ind. La Ermita C/ Cuarzo nº 22    -	29600	MÁLAGA	MARBELLA	ESPAÑA	21	DESCUENTO 52%			
+2837	DIEGO DIAZ LOPEZ SL	2837	COIN 4   -	29670	MÁLAGA	San pedro Alcantara	ESPAÑA	21	DESCUENTO 55%			
+1253	Elecam Malaga	270	Eduardo Queipo de Llano Caballero-P.Guad. 39   -	29004	MÁLAGA	MALAGA	ESPAÑA	21	DESCUENTO 45%			
+3346	Electro-Stocks Marbella	1458	PI La Ermita C/ Uranio 29-31    -	29603	MÁLAGA	Marbella	ESPAÑA	21	Descuento 58%			
+3347	Electro-Stocks Málaga	1458	C. Azucarera-Interlhorce Barriada El Tarajal 17 Nave  D-E  -	29004	MÁLAGA	MALAGA	ESPAÑA	21	Descuento 58%			
+3324	Electrostocks Antequera	1458	Ctra Córdoba km 523    -	29200	MÁLAGA	Antequera	ESPAÑA	21	Descuento 58%			
+1975	ELEKTRA ANDALUCIA XXI SL	1975	PI GUALDALHORCE CTRA AZUCARERA-INTELHORCE 14   -	29004	MÁLAGA	MALAGA	ESPAÑA	21	DESCUENTO 56%			
+1470	Gómez Moreno Mijas, S.L.	1470	Camino de Coín, 1    -	29649	MÁLAGA	Mijas- Costa	ESPAÑA	21	DESCUENTO TARIFA 55%			
+1862	José Mora Sánchez	1862	C/ Nerja, 1037 Urb. Pinos de Alhaurín    -	29130	MÁLAGA	ALHAURIN DE LA TORRE	ESPAÑA	21	DESCUENTO 54%			
+2782	Decoracion y Acrista SL	2782	Juan Martinez Montañez 1   -	29004	MÁLAGA	MALAGA	ESPAÑA	21	DESCUENTO 50%			
+2847	VEMATEL SA	2847	"Parque Empresarial El Pinillo""Antonio de Nebrija 25   -"""	29620	MÁLAGA	Torremolinos	ESPAÑA	21	DESCUENTO 55%			
+1783	Enerf Energie Efficient (Raduan)	1783	C/ Cabo Ruiz Rodríguez, nº3    -	52005	MELILLA	Melilla	ESPAÑA	20				
+222	Isolamientos García	222	J. Antonio Garcia Dos Reis    -		MIrandela - PORTUGAL	Cabanela 5370- 070	ESPAÑA	30	DESCUENTO 40%			
+1037	ABM Murcia	35	C/ Ecuador, parc 8-18, naves A1 y A2 (P. I Oeste)    -	30820	MURCIA	ALCANTARILLA	ESPAÑA	31	DESCUENTO 56%			
+2049	AME LORCA	1317	CERRO DE LA  MUELA P.I. LOS PEÑONES 3   -	30800	MURCIA	LORCA	ESPAÑA	31	DESCUENTO TARIFA 55%			
+1850	AME Murcia	1317	P. Ind. Canovas C/Pinatar (Zona San Pío X) 5   -	30010	MURCIA	MURCIA	ESPAÑA	31	DESCUENTO TARIFA 55%			
+3233	ANTONIO NAVARRO RUIZ	3233	FEDERICO GUIRAO 17  BJ -	30570	MURCIA	Beniajan	ESPAÑA	31	DESCUENTO 45%			
+1723	Antonio Tornero Silla, S.L.	1723	Pol. Ind. Oeste. C/ Fortuna, nave D5    -	30820	MURCIA	ALCANTARILLA	ESPAÑA	31	DESCUENTO 54%			
+2081	ASISTENCIA HOGAR LEVANTE SL	2081	CTRA MADRID-CARTAGENA KM 381 PI EL TAPIADO    -	30500	MURCIA	Molina de Segura	ESPAÑA	31	DESCUENTO 48%			
+1473	CEF Alcantarilla Grupo Levante	299	C/ Venezuela, parc. 1/12ª (P.I. Oeste)    -	30820	MURCIA	ALCANTARILLA	ESPAÑA	31	DESCUENTO 52%			
+1694	CEF Cartagena Grupo Levante	299	Pol. Cabezo Beaza. C/ Berlin D9    -	30353	MURCIA	Cartagena	ESPAÑA	31	DESCUENTO 52%			
+1746	CEF San Javier	299	Pol. Ind. Los Urreas, C/ Sierra Sta. Ana , nº9    -	30730	MURCIA	SAN JAVIER	ESPAÑA	31	DESCUENTO 52%			
+1635	CEF San Javier Grupo Levante (Duplicado)	299	Pol- Los Urreas. C/ Santa Ana, 9    -	30730	MURCIA	SAN JAVIER	ESPAÑA	31	DESCUENTO 52%			
+1777	Codimel,S.A. Poligono	1777	Pol.Ind.Oeste Avda.Fco.Salzillo Naves 30/20    -	30169	MURCIA	SAN GINES	ESPAÑA	31	DESCUENTO 54%			
+2854	Comercial Electrodomesticos MPC	2854	Av Gines Campos 1   -	30840	MURCIA	Alhama de Murcia	ESPAÑA	31	DESCUENTO 55%			
+306	Comercial Parraga, S.L.	306	Av Pio Baroja Edif 5 estrellas bajo sn    -	30011	MURCIA	MURCIA	ESPAÑA	31	DESCUENTO 54%			
+1207	Mefesa	1207	Av/ de la Juventud Pol. Ind. Parc.2/4.Nave A    -	30110	MURCIA	Cabezo de Torres	ESPAÑA	31	DESCUENTO 50 %			
+1923	CONTAC-CLIMA S.L.	1923	P.I.  CABEZO DE TORRES PARC 10-12 NAVE 1    -	30110	MURCIA	Cabezo de Torres	ESPAÑA	31	DESCUENTO 45%			
+130	Diego Mendoza, S.L.	130	C/ Ramón y Cajal, 8    -	30204	MURCIA	CARTAGENA	ESPAÑA	31	DESCUENTO 45%			
+1917	Ditelmur 2012 S.L.L.	1917	P.I. Cabezo Cortado Avda. Jose Bautista Frutos 28   -	30100	MURCIA	ESPINARDO	ESPAÑA	31	DESCUENTO 52%			
+1772	DOMOLEDS. Juan Carlos Carrillo	1768	Avda. Santa Eulalia, 6 bajo    -	30850	MURCIA	TOTANA	ESPAÑA	31	DESCUENTO TARIFA 55%			
+1534	ELCOM CARTAGENA,S.L.	1534	Pl.Cabezo Beaza. C/Amsterdam, R-92,93,94    -	30353	MURCIA	Cartagena	ESPAÑA	31	DESCUENTO 55%			
+1590	Elcom Lorca	1525	Pol. Los Peñones, nave 4 y 5    -	30800	MURCIA	LORCA	ESPAÑA	31	DESCUENTO 55%			
+1525	ELCOM Material Electrico e Ind., S.L.	1525	C/ Carril de Parra, 35    -	30160	MURCIA	La Cueva- Monteag.	ESPAÑA	31	DESCUENTO 55%			
+1244	ELECTR.ANDREU,S.L.	1244	Mariano Vergara 27   -	30003	MURCIA	MURCIA	ESPAÑA	31	DESCUENTO 35%			
+69	Electricidad Dicasa, S.L	69	Ctra. Alicante. Edif. Torkas, Bloque C 2  BAJO -	30730	MURCIA	SAN JAVIER	ESPAÑA	31	DESCUENTO 45%			
+1813	Electro-Stock Lorca	1458	C/ Sierra de la almera 4-5   -	30800	MURCIA	LORCA	ESPAÑA	31	DESCUENTO 56%			
+1953	Electro-Stocks Cartagena	1458	C/ Amsterdam 76-77    -	30353	MURCIA	Cartagena	ESPAÑA	31	DESCUENTO 56%			
+1191	Electro-Stocks Murcia, S.L.	1458	Ctra. Alicante. Pol. Peñamar    -	30007	MURCIA	Zarandona	ESPAÑA	31	DESCUENTO 56%			
+151	Electrodomésticos Tomás, S.L	151	Real 78   -	30382	MURCIA	JAVALI NUEVO	ESPAÑA	31	DESCUENTO 40%			
+1335	Electrofil Cartagena	1258	C/ Tirso de Molina, 7    -	30290	MURCIA	CARTAGENA	ESPAÑA	31	DESCUENTO 54%			
+1334	Electrofil Murcia- Espinardo	1258	Pol. Ind. Juan Carlos I. Calle Central s/n    -	30100	MURCIA	ESPINARDO	ESPAÑA	31	DESCUENTO 54%			
+143	GEMUR, S.A.	143	Ctra. de Madrid, Km. 384.aptdo. 58    -	30100	MURCIA	ESPINARDO	ESPAÑA	31	DESCUENTO 43%			
+129	GRUDESA	129	Pol. Camposol,2 . Naves 4-5    -	30006	MURCIA	PUENTE TOCINOS	ESPAÑA	31	DESCUENTO 48%			
+1806	Guerin Cartagena	292	C/ Bratislava Parc R-16/17 P.I. Cabezo Beaza    -	30353	MURCIA	Cartagena	ESPAÑA	31	DESCUENTO 54%			
+1234	Guerin Murcia	292	P.I. Oeste. C/ Saavedra Fajardo P22-09, nave 5C    -	30169	MURCIA	SAN GINES	ESPAÑA	31	DESCUENTO 54%			
+1648	Suministros Guerrero, C.B.	1648	Antonio Flores Guillamón, 2- bajo    -	30100	MURCIA	ESPINARDO	ESPAÑA	31	DESCUENTO 40 %			
+219	Imdyco Parts, S.L.	219	Ctra. Madrid. Pol Ind La Estrella Km 381    -	30500	MURCIA	Molina de Segura	ESPAÑA	31	DESCUENTO 35%			
+1742	Mayoristamotor, S.A.	1742	Ctra. Madrid km 387,8    -	30100	MURCIA	ESPINARDO	ESPAÑA	31	DESCUENTO 50%			
+1758	Establecimientos Bima, S.L.	1758	Carmen, 32    -	30201	MURCIA	Cartagena	ESPAÑA	31	DESCUENTO 40%			
+152	Mat. El. y Electrod. Fco. Andreu, S.A	152	Senda de Granada. Carril del Francés, 4    -	30100	MURCIA	ESPINARDO	ESPAÑA	31	DESCUENTO 54%			
+1804	Novelec Cartago	1804	C/ Amsterdam 92 P.I. Cabezo Beaza    -	30353	MURCIA	Cartagena	ESPAÑA	31	DESCUENTO 56%			
+1787	Novelec Segura,S.L	1786	Av. Del Decubrimiento nave 3 4   -	30820	MURCIA	ALCANTARILLA	ESPAÑA	31	DESCUENTO 56%			
+1952	Iluminled Caravaca S.L.	1952	C/ Casa Cañones 2   -	30410	MURCIA	Navares-Caravaca	ESPAÑA	31	DESCUENTO 50%			
+2996	Pedro Pelluz Fernandez 617338801	3027	Avda de la Ñora, nº185b    -	3009	MURCIA	Murcia	ESPAÑA	31	DESCUENTO 55%			
+3027	Pedro Pelluz Fernández	3027	Av de la Ñora 185b   -	30009	MURCIA	Murcia	ESPAÑA	31	DESCUENTO 55%			
+1757	"Ponciano y Francisco Marin Ros y Otro,C.B Ferreteria Marin"""""	1757	c/ Concepcion 20   -	30710	MURCIA	LOS ALCAZARES	ESPAÑA	31	DESCUENTO 40%			
+168	Representaciones Cumosa	168	Sauce 6  4ºA -	30011	MURCIA	MURCIA	ESPAÑA	31	DESCUENTO 54%			
+3151	SANCHEZ SANCHEZ ESTABLECIMIENTOS SL	3151	MAESTRO MARTINEZ 43   -	30562	MURCIA	Ceutí	ESPAÑA	31	DESCUENTO 45%			
+2814	BRICO FERMIN MURCIA	2814	Av Zarandona 41   -	30007	Murcia	Zarandona	ESPAÑA	31				
+2048	SINELEC CAMPOSOL SL	2048	C/ MAYOR ,16 NAVE 38-40 PI CAMPOSOL    -	30006	MURCIA	PUENTE TOCINOS	ESPAÑA	31	DESCUENTO 54%			
+2815	BRICO FERMIN MOLINA DE SEGURA	2815	PI Tapiado C/ Limon 1   -	30500	MURCIA	Molina de Segura	ESPAÑA	31				
+2816	BRICO FERMIN LORCA	2815	PI Peñones 20 (Junto Peugeot) Ctra Pto Lumbreras    -	30800	MURCIA	LORCA	ESPAÑA	31				
+202	Vera Meseguer, S.A.	202	Ctra. El Palmar 148   -	30010	MURCIA	MURCIA	ESPAÑA	31	DESCUENTO 35%			
+1961	ABM MUTILVA BAJA	35	C/ E Edif 1 Of 2D    -	31192	NAVARRA	MUTILVA BAJA	ESPAÑA	28	DESCUENTO 56%			
+1067	ABM Tudela	35	Pol. Ind. Las Labradas, parcela 4-5    -	31500	NAVARRA	TUDELA	ESPAÑA	28	DESCUENTO 56%			
+1151	Electro-Stocks Navarra S.A. (NO)	1458	P.G. Tallunxe II C/ D 41   -	31110	NAVARRA	Noaín	ESPAÑA	28	Descuento 58%			
+1738	Elektra S.A Pamplona	1225	Pol.Landaben, calle K    -	31012	NAVARRA	Iruña	ESPAÑA	28	DESCUENTO 56%			
+1340	Elektra S.A Tudela	1225	Fuente Canónigos 10   -	31500	NAVARRA	TUDELA	ESPAÑA	28	DESCUENTO 56%			
+1765	Hispanofil Pamplona	24	P.I.Mutilva Baja c/ A nave 58    -	31192	NAVARRA	MUTILVA BAJA	ESPAÑA	28	DESCUENTO TARIFA 55%			
+3152	Saltoki Pamplona	1782	Pg Landaben C/A sn    -	31012	NAVARRA	Iruña	ESPAÑA	28	DESCUENTO TARIFA 55%			
+217	Samatel Navarra	217	Pol. Ind. Mutilva c/ H, Nave 5    -	31192	NAVARRA	MUTILVA BAJA	ESPAÑA	28	DESCUENTO 54%			
+1362	Suministros El. Urgón- Castejón	1361	Carretera Nacional 113, Km 77    -	31590	NAVARRA	Castejon	ESPAÑA	28	DESCUENTO 45%			
+1361	Suministros Elect. Urgón, S.A.	1361	Pol. Cordovilla-Pamplona, C/A 18 bajo 1    -	31191	NAVARRA	Cordovilla- Pamplona	ESPAÑA	28	DESCUENTO 45%			
+1058	ABM Orense	35	P.C. Barreiros Vial G Nave 2    -	32915	OURENSE	San Cibrao das Viñas	ESPAÑA	29	DESCUENTO 56%			
+1542	Baladrón Ourense	13	Dr. Temes Fernández, 32    -	32004	OURENSE	OURENSE	ESPAÑA	29	DESCUENTO 54%			
+1001	Orvilux Orense	40	Ramón Otero Pedrayo 18   -	32004	OURENSE	OURENSE	ESPAÑA	29	DESCUENTO 50 %	5%		
+1822	Digamel Ourense	1816	Rio Camba 9  Bajo -	32001	OURENSE	Ourense	ESPAÑA	29	DESCUENTO 54%			
+1633	Eleko Orense	13	Crta N-525 PK 232,4 Esquina Rúa A Granxa    -	32911	OURENSE	San Cibrao Das Viñas	ESPAÑA	29	DESCUENTO 54%			
+1658	Kilovatio Ourense	1651	Pol. Ind. do 21. Rua Tecelans, 3 N-5-6    -	32001	OURENSE	Ourense	ESPAÑA	29	Descuento 58%			
+1021	ABM Palencia	35	C/ Guipúzcoa, 4. (Pol. Ntra Sra de los Ángeles)    -	34003	PALENCIA	PALENCIA	ESPAÑA	28	DESCUENTO 56%			
+1277	Elektra S.A Palencia	1225	C/ Extremadura (P.I Los Ángeles) 22   -	34004	PALENCIA	Palencia	ESPAÑA	28	DESCUENTO 56%			
+1706	Novelec Carrion S.L.	1706	Pol. Ind. Nuestra Señora de los Ángeles C/ Sevilla 29   -	34004	PALENCIA		ESPAÑA	28	DESCUENTO 56%			
+1059	ABM Vigo	35	Pol Ind. Raposeira Ctra. Lameiro, 29  Sárdoma    -	36214	PONTEVEDRA	VIGO	ESPAÑA	29	DESCUENTO 56%			
+40	Orvilux Electricidad Vigo, S.L.	40	Marqués de Valterra 37   -	36202	PONTEVEDRA	Vigo	ESPAÑA	29	DESCUENTO 50%	5%		
+1539	Baladron Pontevedra	13	Pol. del Bao, 21 parc 6    -	36157	PONTEVEDRA	PONTEVEDRA	ESPAÑA	29	DESCUENTO 54%			
+1540	Baladrón Vigo	13	C/ La Paz 8 interior    -	36202	PONTEVEDRA	Vigo	ESPAÑA	29	DESCUENTO 54%			
+264	Transporte Martínez Souto, S.L.	264	Alto de Puxeiros S/N   -	36415	PONTEVEDRA	Mos	ESPAÑA	29				
+1874	DIELECTRO INDUSTRIAL - VIGO	90	Avda. Madrid - A Raposeira    -	36214	PONTEVEDRA	VIGO	ESPAÑA	29	DESCUENTO 54%			
+1838	Digamel Arousa S.L.	1838	Rua Albarran Pol.Ind. Trabanca 2-4   -	36600	PONTEVEDRA	Villagarcia de Arousa	ESPAÑA	29	DESCUENTO 50%			
+1816	Digamel Pontevedra	1816	Rua do costado 5   -	36162	PONTEVEDRA	Sta Margarita Mourente	ESPAÑA	29	DESCUENTO 52%			
+1821	Digamel Porriño	1816	Rua C,Parcela 185 Pol.Ind. A Granxa 185   -	36400	PONTEVEDRA	PORRIÑO	ESPAÑA	29	DESCUENTO 54%			
+1819	Digamel S.A.	1816	Baixada o Capitan,Lavadores 41   -	36214	PONTEVEDRA	VIGO	ESPAÑA	29	DESCUENTO 54%			
+1820	Digamel Vigo	1816	Baixada o Capitan, Lavadores 41   -	36214	PONTEVEDRA	VIGO	ESPAÑA	29	DESCUENTO 54%			
+1450	Distelga Vigo	1293	Av. Ricardo Mella. 288    -	36331	PONTEVEDRA	Vigo	ESPAÑA	29	DESCUENTO 45%			
+1161	Electro-Stocks Vigo (NO)	1458	C/ Camiño de Raposeira 14 B   -	36214	PONTEVEDRA	VIGO	ESPAÑA	29	Descuento 58%			
+14	Eleko Galicia Mos- Pontevedra	13	Avda. Rebullón S/N   -	36416	PONTEVEDRA	MOS	ESPAÑA	29	DESCUENTO 54%			
+1679	Eleko Vigo- La Paz	13	C/ La Paz, nº 8    -	36202	PONTEVEDRA	Vigo	ESPAÑA	29	DESCUENTO 54%			
+1754	Es muy facil tecnología, S.L.	1754	Rua das Pontes, vial A Ofic-119. Pol Porto Molle    -	36350	PONTEVEDRA	Nigran	ESPAÑA	29	DESCUENTO 53%			
+1608	Galektra Vigo	1608	Ctra. Fragosiño, 36    -	36214	PONTEVEDRA	Sárdoma- Vigo	ESPAÑA	29	DESCUENTO 56%			
+1676	Genyal Soluciones de Energía, S.A.	1676	Estrada de Lameiro, 44    -	36214	PONTEVEDRA	VIGO	ESPAÑA	29	DESCUENTO 54%			
+1376	Kilovatio Arousa,S.L.	1458	"c/Barbeitos 7,Rubianes""    -"""	36619	PONTEVEDRA	Villagarcia de Arousa	ESPAÑA	29	DESCUENTO 56%			
+1657	Kilovatio Arousa	1651	Rua Barbeitos, 7. Rubianes    -	36619	PONTEVEDRA	Villagarcia de Arousa	ESPAÑA	29	Descuento 58%			
+1656	Kilovatio Porriño	1651	Domingo Bueno, 12    -	36400	PONTEVEDRA	PORRIÑO	ESPAÑA	29	Descuento 58%			
+1652	Kilovatio Vigo	1651	Carreter de los Molinos, 7-9    -	36213	PONTEVEDRA	VIGO	ESPAÑA	29	Descuento 58%			
+1446	Metalux Vigo	34	Cño. Raposeira 16   -	36214	PONTEVEDRA	VIGO	ESPAÑA	29	Descuento 58%			
+1893	GOA IBERICA TECNOLOGÍAS S.L.	1893	Av Portuaria de Bouzas (ZFV) C7    -	36208	PONTEVEDRA	Vigo	ESPAÑA	29				
+1702	Rande Suministros, S.L.L.	1702	C/ Lameiro, 41 nave 8    -	36214	PONTEVEDRA	VIGO	ESPAÑA	29	DESCUENTO 54%			
+279	Tesla Mat. Electrico, S.L.	279	Avda. Alcalde Portanet, 20 Bajo    -	36210	PONTEVEDRA	VIGO	ESPAÑA	29	DESCUENTO 54%			
+302	Cleanvita, LDA.	302	Av. Liberdade 1054   -		PORTUGAL	3711 S. Joao Da Madeira	ESPAÑA	30	DESCUENTO 54%			
+93	Ferreirolux, Lda.	93	Rua Barbosa du Bucage    -		PORTUGAL	Arcozelo- Barcelos	ESPAÑA	30	DESCUENTO 45%			
+1321	Noveletats Electriques,S.A	1321	Prat Salit 9   -	AD500	PRINCIPADO DE ANDORRA	Santa Coloma	ESPAÑA	23	DESCUENTO 56%			
+1020	ABM Salamanca	35	Pol. I. Villares de la Reina, Ctra. Valladolid 80   -	37184	SALAMANCA	VILLARES DE LA REINA	ESPAÑA	28	DESCUENTO 56%			
+1199	Armeza Salamanca	290	Pol. Los Villares. C/ José Méndez 9   -	37184	SALAMANCA	VILLARES DE LA REINA	ESPAÑA	28	DESCUENTO 54%			
+1814	Cadielsa Salamanca SLU	1743	Ronda Marte, s/n C/ Venus    -	37184	SALAMANCA	VILLARES DE LA REINA	ESPAÑA	28	DESCUENTO 54%			
+1357	Sum. Eléctricos Viherpa, S.L.	1357	Pol. Ind. Los Villares. C/ Valdelamaestra 10-12   -	37184	SALAMANCA	VILLARES DE LA REINA	ESPAÑA	28				
+1204	Dismeva Salamanca	1631	Pol. Ind. Los Villares. C/ Villalba 33-35   -	37184	SALAMANCA	VILLARES DE LA REINA	ESPAÑA	28	DESCUENTO 54%			
+1863	Electricidad OVELUX S.L.U.	1863	C/ Obispo Zarranza y Pueyo, 4    -	37700	SALAMANCA	BEJAR	ESPAÑA	28	DESCUENTO 54%			
+1192	Electro-Stocks Salamanca, S.L (NO)	1458	P.I. Los Villares de la Reina C/ Medina 13   -	37184	SALAMANCA	VILLARES DE LA REINA	ESPAÑA	28	Descuento 58%			
+1527	Helmatel,S.L.	1527	Pol. I. Villares de la Reina. C/Cascajales, 35-39    -	37184	SALAMANCA	VILLARES DE LA REINA	ESPAÑA	28	DESCUENTO 55%			
+1442	Hispanofil Salamanca	24	Pol. Los Villares. C/ Hernán Cortés, 16    -	37184	SALAMANCA	VILLARES DE LA REINA	ESPAÑA	28	DESCUENTO 55%			
+1733	Novelec Helmántico, S.L.	1733	Pol. Ind. Montalbo II. C/ Tercera, 32    -	37188	SALAMANCA	Carbajosa de la Sagrada	ESPAÑA	28	DESCUENTO 56%			
+1388	ABM Tenerife	35	C/ Francisco Arozena Quintero (P.I Costa Sur) 4   -	38009	SANTA CRUZ DE TENERIFE	SANTA CRUZ DE TENERIFE	ESPAÑA	20	DESCUENTO 56%			
+309	Ayumar S.A.	309	C/ España 1 Bajo  -	38710	SANTA CRUZ DE TENERIFE	BREÑA LA PALMA	ESPAÑA	20	DESCUENTO 54%			
+1237	MEDIACION CANARIAS,S.L.	1237	AVDA ISLAS CANARIAS 82   -	38007	SANTA CRUZ DE TENERIFE	STA CRUZ DE TENERIFE	ESPAÑA	20				
+1492	Hermanos de Luis Rodríguez, S.L.	1492	C/ Los Guinchos, 66 B    -	38712	SANTA CRUZ DE TENERIFE	Breña Baja- La Palma	ESPAÑA	20	DESCUENTO 54%			
+74	Procalor, S.L.	74	Sta. Amelia (La Torre) 14   -	38108	SANTA CRUZ DE TENERIFE	TACO (LA LAGUNA)	ESPAÑA	20	DESCUENTO 54%			
+1468	Gareth Bishop	1468	Cra. a Bades, 1 km. Valverde del Majano    -	40140	SEGOVIA	Valverde del Majano	ESPAÑA	27				
+1152	Electro-Stocks Segovia (NO)	1458	P.I. Hontoria Av/ Hontoria 27   -	40195	SEGOVIA	Segovia	ESPAÑA	27	Descuento 58%			
+2136	HISPANOFIL SEGOVIA	24	PI HONTORIA AV HONTORIA 5   -	40195	SEGOVIA	HONTORIA	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1737	Novelec Eresma S.L.	1737	Pol. El Cerro de Segovia. Guadarrama, 53    -	40006	SEGOVIA	SEGOVIA	ESPAÑA	27	DESCUENTO 56%			
+1674	Suministros El. Essan, S.L.	1674	Pol. Ind. El cerro. C/ Somosierra, 4    -	40006	SEGOVIA	SEGOVIA	ESPAÑA	27	DESCUENTO 52%			
+1030	ABM Sevilla	35	C/ Metalurgia, 83 (P.I Calonge)    -	41007	SEVILLA	SEVILLA	ESPAÑA	21	DESCUENTO 56%			
+1554	Casa Marquez,S.A.	1554	Roberto Osborne,149 P.I.C.A.    -	41007	SEVILLA	SEVILLA	ESPAÑA	21	DESCUENTO 55%			
+1701	Comp. Frigoríficos Carlos, S.L.	1701	C/ Nuevas Profesiones, nº3    -	41007	SEVILLA	SEVILLA	ESPAÑA	21	DESCUENTO 54%			
+1160	Electro-Stock Sevilla, S.L.	1458	Avenida Montes Sierra, 40.P.I. Carretera Amarilla 40   -	41007	SEVILLA	SEVILLA	ESPAÑA	21	DESCUENTO 56%			
+128	Electrofil Andalucía, S.A	128	Avda. Fdez. Murube 8   -	41007	SEVILLA	Pol. Ind. Ctra. Amarilla	ESPAÑA	21	DESCUENTO 54%			
+1976	ELEKTRA ANDALUCIA XXI S.L. (Sevilla)	1975	P. Ind. Carretera Amarilla, Avda. Roberto Osborne 17   -	41007	SEVILLA	SEVILLA	ESPAÑA	21	DESCUENTO 56%			
+1616	Comercial del Sur, S.A.	1616	Pol. Carretera Amarilla. Avda. Fdez. Murube 12-B   -	41007	SEVILLA	SEVILLA	ESPAÑA	21	DESCUENTO 50 %			
+1614	Orbasa	1614	C/ Virgen de la Cinta, 30    -	41011	SEVILLA	Sevilla	ESPAÑA	21	DESCUENTO 54%			
+2005	Indesclima	2005	Avda. Kansas City, 30 L-20    -	41007	SEVILLA	SEVILLA	ESPAÑA	21	DESCUENTO 50%			
+1075	Ramos Sierra Sevilla	42	P. Ctra. Amarilla Av. Manuel Fdez. Murube 26   -	41007	SEVILLA	SEVILLA	ESPAÑA	21	DESCUENTO 53%			
+2589	SPLITMANIA SEVILLA PISA SL	1342	PI PISA C/ ARTESANIA 20 NAVE 2 MOD B    -	41927	SEVILLA	MAIRENA DE ALJARAFE	ESPAÑA	21	DESCUENTO TARIFA 55%			
+1010	ABM Soria	35	C/N, Parc 283, nave 7-8 (P.I Las Casas)    -	42005	SORIA	SORIA	ESPAÑA	20	DESCUENTO 56%			
+17	Electricidad Guerra	17	Pol. Ind. Las Casas.C/ E R-123, R-125      -	42005	SORIA	SORIA	ESPAÑA	20	DESCUENTO 56%			
+1973	JAB ARAGON DAM SORIA SL	1799	PI LAS CASAS CALLE E 135   -	42005	SORIA	SORIA	ESPAÑA	20	DESCUENTO TARIFA 55%			
+1964	ABM REUS	35	P.I. MSA FERRER    -	43205	TARRAGONA	REUS	ESPAÑA	23	DESCUENTO 56%			
+2889	AME REUS	1317	C/ RECASENS I MERCADE 21 Y 23    -	43206	TARRAGONA	REUS	ESPAÑA	23	DESCUENTO 55%			
+1481	AME Tortosa	1317	Enric D´Osso, 17 -19    -	43500	TARRAGONA	TORTOSA	ESPAÑA	23	DESCUENTO TARIFA 55%			
+1410	Electro Suministro Tarragona	42	Pol.Francoli Parc. 17 Nau 34    -	43006	TARRAGONA	Tarragona	ESPAÑA	23	DESCUENTO 53%			
+1907	Electro-stocks Amposta	1458	C/ Barcelona 38-40    -	43870	TARRAGONA	AMPOSTA	ESPAÑA	23	Descuento 58%			
+1182	Electro-Stocks Delta, S.L.	1458	Pol. Ind. Tosses. C/ Amsterdam, 2    -	43870	TARRAGONA	AMPOSTA	ESPAÑA	23	DESCUENTO 56%			
+1185	Electro-Stocks Reus, S.A.	1458	P.I. Mas Batlle C/ Recasens i Mercarder 67   -	43206	TARRAGONA	REUS	ESPAÑA	23	DESCUENTO 56%			
+1345	Ferretería y Sanitarios Prats, S.L.	1345	C/ Sant Magi 24   -	43700	TARRAGONA	EL VENDRELL	ESPAÑA	23	DESCUENTO 45%			
+1748	Guerin  Tortosa	292	Pol.Pla De L' Estacio parc.2    -	43520	TARRAGONA	Roquetes	ESPAÑA	23	DESCUENTO 54%			
+1460	Materiales Baltasar, S.L.	1460	Avda. Generalitat, 100    -	43500	TARRAGONA	TORTOSA	ESPAÑA	23	DESCUENTO 40%			
+1900	Novelec Baix Camp	1900	C/ Recasens i Mercader 65    -	43206	TARRAGONA	REUS	ESPAÑA	23	DESCUENTO 56%			
+1400	Prats Industrial 2006, S.L.	1400	Pol. Ind. Els Masets. Av. Masets, 19    -	43719	TARRAGONA	Bellvei	ESPAÑA	23	DESCUENTO 45%			
+3130	MANOMANO PRIME	3130	Avda. de les Puntes s/n Pol. Ind. Constant    -	43120	TARRAGONA	Constantí	ESPAÑA	23				
+1437	Tainco Industrial Tarragona	1437	Pol. Pla de L´Estacio, parc 2    -	43520	TARRAGONA	Roquetes	ESPAÑA	23	DESCUENTO 54%			
+1064	ABM Teruel	35	Carretra San Julián 83   -	44003	TERUEL	TERUEL	ESPAÑA	20	DESCUENTO 56%			
+1747	AME Teruel	1317	Cra. San Julian 85   -	44003	TERUEL	TERUEL	ESPAÑA	20	DESCUENTO TARIFA 55%			
+1433	Electro-Stoks Alcañiz S.L	1458	Camino de la Estanca 45-47    -	44600	TERUEL	ALCAÑIZ	ESPAÑA	20	DESCUENTO 56%			
+1845	JAB Teruel  Activa Multisectorial S.L.	1799	C/ Ollerias del Calvario 51   -	44003	TERUEL	TERUEL	ESPAÑA	20	DESCUENTO TARIFA 55%			
+1014	ABM Talavera de la Reina	35	C/ Luis Braille, 15 (P. ILa Floresta)    -	45600	TOLEDO	TALAVERA DE LA REINA	ESPAÑA	27	DESCUENTO 56%			
+1013	ABM Toledo	35	C/ Jarama 15, Nave 10 (Pol Ind. de Toledo)    -	45007	TOLEDO	Toledo	ESPAÑA	27	DESCUENTO 56%			
+1464	AME  Toledo	1317	Pol. Ind. Sta. M. Benquerencia C/ Jarama, 25    -	45007	TOLEDO	Toledo	ESPAÑA	27	DESCUENTO TARIFA 55%			
+211	Artelec, S.A.	211	Pol. Ind. Jessica, Nave 8    -	45518	TOLEDO	GERINDOTE	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1649	Comercial Foncamo, S.A.	1649	C/ Río Marchés, nº73 poligono industrial    -	45007	TOLEDO	Toledo	ESPAÑA	27	DESCUENTO 54%			
+1423	Sum. Elect. Jimenez, S.A.	1423	Pol. Ind. Mari-Fé. C/ Panaderos, 23    -	45600	TOLEDO	TALAVERA DE LA REINA	ESPAÑA	27	DESCUENTO 40%			
+1802	Dimel Castilla Toledo	24	C/ Rio Marches 79    -	45007	TOLEDO	Toledo	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1903	ELECBEL S.L.	1903	C/ MINAS 1   -	45500	TOLEDO	TORRIJOS	ESPAÑA	27	DESCUENTO 52%			
+1510	Ansalca, S.L.	1510	C/ Juán Carlos I, nº 16    -	45940	TOLEDO	Valmojado	ESPAÑA	27				
+1517	Sanian Construcciones, S.L.	1517	C/ Juán Carlos I, nº 16    -	45940	TOLEDO	Valmojado	ESPAÑA	27				
+1332	López Baena Toledo	277	Pol. Toledo. C/ Península de Barataria, parc 22   -		TOLEDO	Toledo	ESPAÑA	27	DESCUENTO 54%			
+236	Pablo Luengo, S.L.	236	Gredos 1   -	45600	TOLEDO	TALAVERA DE LA REINA	ESPAÑA	27	DESCUENTO 55%			
+1485	Ramos Sierra Toledo	42	P. I. Sta. María de Benquerencia. Río Jarama 62   -	45007	TOLEDO	Toledo	ESPAÑA	27	DESCUENTO 53%			
+1354	Splitmania Toledo	1342	C/ Jarama s/n    -		TOLEDO	Toledo	ESPAÑA	27	DESCUENTO TARIFA 55%			
+189	Sum. Eléctricos Morales. Talavera	189	Ctra. Cervera Km. 1800    -	45600	TOLEDO	TALAVERA DE LA REINA	ESPAÑA	27	DESCUENTO TARIFA 55%			
+1665	Sum. Industriales Suelju, S.L.	1665	Pol. Ind. La Foresta. C/ Luis Braille, 21    -	45600	TOLEDO	TALAVERA DE LA REINA	ESPAÑA	27	DESCUENTO 55%			
+233	Tecnoelectro Mat. Electro, S.L.	233	Pol. Ind. Toledo. C/Río Jarama, par 79    -	45007	TOLEDO	Toledo	ESPAÑA	27	DESCUENTO 55%			
+3160	ARMANDO CORREGIDOR GONZALEZ	3160	Av Salvador Allende 4  7 - A	45600	TOLEDO	TALAVERA DE LA REINA	ESPAÑA	27	DESCUENTO 50%			
+1232	Turlelux, S.L.	1232	Pol.Ind.Antonio del Rincón nave 33   -	45222	TOLEDO	BOROX	ESPAÑA	27	DESCUENTO 45%			
+3238	DOMINIOS ELECTRICOS SL	3238	POL INDUSTRIAL ARBOLEDAS II C/TEJO 8   -	45200	TOLEDO	ILLESCAS	ESPAÑA	27	DESCUENTO 50%			
+1039	ABM Valencia	35	C/ Dels Gremis, 13 Pol. Ind. Vara de Quart    -	46014	VALENCIA	VALENCIA	ESPAÑA	33	DESCUENTO 56%			
+1317	AME Catarroja	1317	Pol. Ind. Catarroja. C/ 32,  nº 208    -	46470	VALENCIA	Catarroja	ESPAÑA	33	DESCUENTO TARIFA 55%			
+1379	AME Gandía	1317	C/ Pintor Sorolla, 38    -	46702	VALENCIA	Gandía	ESPAÑA	33	DESCUENTO TARIFA 55%			
+1374	AME Sagunto	1317	Pol. Ind. Ingruinsa- C/Laminación 40   -	46520	VALENCIA	Puerto Sagunto	ESPAÑA	33	DESCUENTO TARIFA 55%			
+1829	AME Valencia	1317	C/ Enguera 17   - Bajo	46018	VALENCIA	CATARROJA	ESPAÑA	33	DESCUENTO TARIFA 55%			
+1761	AME XATIVA	1317	POL.Ind.Cami D´ El Estret,parc. nº 9    -	46800	VALENCIA	XATIVA	ESPAÑA	33	DESCUENTO TARIFA 55%			
+1630	Asensio Domingo, S.L.	1630	C/ Luis Lamarca, 40-42 bajos    -	Valencia	VALENCIA		ESPAÑA	33	DESCUENTO 54%			
+1587	Ballester Ferrer, S.L.U.	1587	C/ Roll del Colomer, 12    -	46138	VALENCIA	Valencia	ESPAÑA	33	DESCUENTO 54%			
+283	Comelsa, S.A.	283	Avda. Valencia s/n   -	46210	VALENCIA	PICANYA	ESPAÑA	33	DESCUENTO 48%			
+2888	CEF GANDIA	299	PI BENIETO C/ DEL TRANSPORTE,22 NAVE 31    -	46700	VALENCIA	GANDIA	ESPAÑA	33	DESCUENTO 52%			
+1421	Sunenergy	1421	Plza de la Reina, 19 entlo    -	46003	VALENCIA	VALENCIA	ESPAÑA	33				
+1486	Electrodomésticos Rafa Molins, S.L.	1486	C/ José Mª Haro, 33 bajo    -	46022	VALENCIA	VALENCIA	ESPAÑA	33				
+1279	Electro-Stocks Massanassa (Valencia)	1458	Avda. Pista de Silla, 34    -	46470	VALENCIA	Massanasa	ESPAÑA	33	DESCUENTO 56%			
+1267	Electro-Stocks Xátiva	1458	Pol. Ind. L´Estret. Cami L´Estret del Sorio, 15    -	46800	VALENCIA	XATIVA	ESPAÑA	33	DESCUENTO 56%			
+1672	Gestión y Fluidos de Agua Bemar, S.L.	1672	Avda. Poeta Emilio Baró, nº 62- 3    -	46020	VALENCIA	VALENCIA	ESPAÑA	33	DESCUENTO 54%			
+1827	Grupo Peisa	1827	Avda. Alcodar 13   -	46701	VALENCIA	Gandia	ESPAÑA	33	DESCUENTO 45%			
+3053	Grupo Sindel, S.A.	3053	Pol. Ind. Vara de Quart. C/ Traginers 12    -	46014	VALENCIA	VALENCIA	ESPAÑA	33	DESCUENTO 55%			
+1857	JAB Levante Activa Multisectorial S.L.	1857	Ind. Massanassa C/ Medi Ambient 6   -	46470	VALENCIA	MASSANASSA	ESPAÑA	33	DESCUENTO TARIFA 55%			
+1851	JM Doorsecurity	1851	Pol.Ind. El Oliveral Calle LL 8  3 -	46019	VALENCIA	Ribarroja del Turia	ESPAÑA	33	DESCUENTO 54%			
+1768	AME Santo Domingo	1490	C/Santo Domingo Savio 96-98   -	46019	VALENCIA	VALENCIA	ESPAÑA	33	DESCUENTO 55%			
+313	Llorens Miro, S.A.	313	Doctor Merenciano 51   -	46025	VALENCIA	VALENCIA	ESPAÑA	33	DESCUENTO 43%			
+1836	GRUPO E23W Distribuciones S.L.	1836	Plaza La Safor 3  Bj -	46014	VALENCIA	VALENCIA	ESPAÑA	33	DESCUENTO 50%			
+1425	Midelec 2005, S.L.	1425	Pol. Ind. Sepes, C/ Pitágoras, nave 133    -	46520	VALENCIA	SAGUNTO	ESPAÑA	33	DESCUENTO 54%			
+1734	Novelec Turia, S.L.	1734	Pol. Ind. Catarroja. Calle 31, 1    -	46470	VALENCIA	Catarroja	ESPAÑA	33	DESCUENTO 56%			
+1710	Ofertecnic, S.L.U.	1710	Avinguda de l´Oest, 19    -	46417	VALENCIA	Riola	ESPAÑA	33	DESCUENTO 54%			
+1970	IBERHIELO 1111 SL	1970	POL ZAMARRA C/ RIU XUQUER 48   -	46960	VALENCIA	Aldaya	ESPAÑA	33				
+1826	Peisa Alzira	1827	C/ Teixidors 3,Poligono Num. 1    -	46600	VALENCIA	Alcira	ESPAÑA	33	DESCUENTO 45%			
+1076	Ramos Sierra Valencia	42	P. Horno de Alcedo Av. De los Trabajadores 21   -	46026	VALENCIA	VALENCIA	ESPAÑA	33	DESCUENTO 53%			
+2753	PEISA VALENCIA SA	2753	POLIGONO ALQUERÍA DE MORET C/ LA MARTINA 16   -	46210	VALENCIA	PICANYA	ESPAÑA	33				
+1713	Sesaelec - Valencia	1713	Cl. Sant Agusti 39   -	46470	VALENCIA	MASSANASSA	ESPAÑA	33	DESCUENTO 54%			
+1577	Suministros Algemesí, S.L.	1577	Ctra de Alginet s/n (frente Copal)    -	46680	VALENCIA	Algemesí	ESPAÑA	33	DESCUENTO 54%			
+1700	Valektra XXI Catarroja	1722	Cami del Port,146    -	46470	VALENCIA	Catarroja	ESPAÑA	33	DESCUENTO 55%			
+1896	Valektra XXI Puerto de Sagunto	1722	C/ Forjas (P.I Ingruinsa) 5   -	46520	VALENCIA	SAGUNTO	ESPAÑA	33	DESCUENTO 55%			
+1592	Valencia Interiores Cocinas, S.L	1592	Eduardo Boscá, 6    -	46023	VALENCIA	Valencia	ESPAÑA	33	DESCUENTO 54%			
+1017	ABM Valladolid	35	C/ Acetileno, 12 - Sector el Carrascal    -	47012	VALLADOLID	VALLADOLID	ESPAÑA	28	DESCUENTO 56%			
+1743	Cadielsa Valladolid, S.L.U.	1743	Pol- San Cristóbal. C/ Plomo, 1    -	47012	VALLADOLID	VALLADOLID	ESPAÑA	28	DESCUENTO 54%			
+249	Dismeva Valladolid	1631	Pol. San Cristóbal. C/ Plomo 6, Nave 5    -	47012	VALLADOLID	VALLADOLID	ESPAÑA	28	DESCUENTO 54%			
+1186	Electro-Stocks Valladolid S.L	1458	Pol. I. Cerro de San Cristóbal. C/ Plata 64   -	47012	VALLADOLID	VALLADOLID	ESPAÑA	28	Descuento 58%			
+1620	Elektra S.A Valladolid	1225	Acetileno 22-24   -	47012	VALLADOLID	VALLADOLID	ESPAÑA	28	DESCUENTO 56%			
+1790	Novelec Pucela,S.L.	1790	C/ Pilar Miro, 29 (antes Fernandez Ladreda)    -	47008	VALLADOLID	Valladolid	ESPAÑA	28	DESCUENTO 56%			
+1762	Ynstalia Valladolid, S.L.	1762	c/Zanfona 1   -	47012	VALLADOLID	VALLADOLID	ESPAÑA	28	DESCUENTO 54%			
+1959	ABM VALLE DE TRÁPAGA	35	CARRETERA EL JUNCAL (Edif Fuentes Bajo) SN   -	48510	VIZCAYA	Trápaga	ESPAÑA	28	DESCUENTO 56%			
+1254	Baimen Erandio	1254	Ribera de Erandio 3   -	48950	VIZCAYA	Erandio	ESPAÑA	28	DESCUENTO 56%			
+1583	Comercial Etxegorri s.l.	1583	Exegorri 3   -	48950	VIZCAYA	Erandio- Bilbao	ESPAÑA	28	DESCUENTO 54%			
+1402	Electro- Stocks Bizkaia, S.L (NO)	1458	P. I. Ibarzaharra, Manzana 4-  Pabellón 11    -	48510	VIZCAYA	Trápaga	ESPAÑA	28	Descuento 58%			
+1650	Erka Bizcaia, S.L.	1288	Larrondo Beheko Etorbidea-Pab 2-3-4 2   -	48180	VIZCAYA	Loiu	ESPAÑA	28	DESCUENTO 54%			
+314	Euro Electro Industial, S.A.	314	Pol. Erlexte. Plat. J. Fase 2    -	48960	VIZCAYA	GALDAKAO	ESPAÑA	28	DESCUENTO 45%			
+1855	Mundos Molbé Hogar S.L.	1855	C/Circo Amateru 3 3º C    -	48004	VIZCAYA		ESPAÑA	28	DESCUENTO 51%			
+1898	José Antonio López	1898	C/ Manuel Andrés 6  3º - Izq	48910	VIZCAYA	Sestao	ESPAÑA	28				
+1977	Distribuciones Kanetsu SL	1977	Barrondo 9   -	48450	VIZCAYA	Etxebarri	ESPAÑA	28	DESCUENTO 50%			
+1971	RODRIGUEZ BOLADO SA	1971	AV SABINO ARANA 29   -	48013	VIZCAYA	BILBAO	ESPAÑA	28	DESCUENTO 54%			
+290	Armeza Zamora	290	Pol. Ind. La Hiniesta, parc 37    -	49025	ZAMORA	ZAMORA	ESPAÑA	28	DESCUENTO 54%			
+1166	Electro-Stocks Zamora, S.L.	1458	Ctra. de la Hiniesta 120 Duplicado 120    -	49024	ZAMORA	Zamora	ESPAÑA	28	DESCUENTO 56%			
+1704	Montajes El. Piorno, S.L.	1703	Carretera Salamanca, 180    -	49210	ZAMORA	ALMEIDA	ESPAÑA	28	DESCUENTO 54%			
+1736	Novelec Duero, S.L.	1736	Pol. La Hiniesta, C/ La Cierva, 20 B    -	49024	ZAMORA	Zamora	ESPAÑA	28	DESCUENTO 56%			
+1560	Sumeleza, S.L.	1560	Pol. La Hiniesta C/ Pico de Pájaro 17   -	49025	ZAMORA	ZAMORA	ESPAÑA	28	DESCUENTO 54%			
+3236	Zamatel 2006 S.L.	3236	C/Villalpando, 23 . Pol. Ind. Los Arenales    -	49023	ZAMORA	Zamora	ESPAÑA	28	DESCUENTO 54%			
+1062	ABM Ejea	35	Parque Comercial Bañera Cno. Trillar s/n loc 7-8    -	50600	ZARAGOZA	EJEA	ESPAÑA	20	DESCUENTO 56%			
+1061	ABM Zaragoza	35	C/ Argualas (P.I Argualas) s/n, Naves 26-28    -	50012	ZARAGOZA	ZARAGOZA	ESPAÑA	20	DESCUENTO 56%			
+1852	AldimeROMA	1852	Santander 28  Bajo - Dcha	50010	ZARAGOZA	ZARAGOZA	ESPAÑA	20	DESCUENTO 54%			
+1356	Cardeluz, S.L.	1356	Pol. Ind., calle A- parcela D    -	50500	ZARAGOZA	Tarazona	ESPAÑA	20	DESCUENTO 54%			
+294	Diela Lighting, S.L.	294	Monasterio Poblet, 14- 16    -	50013	ZARAGOZA	ZARAGOZA	ESPAÑA	20	DESCUENTO 54%			
+241	Elect. y Luz Aragón, S.L.	241	La Paz 28   -	50008	ZARAGOZA	ZARAGOZA	ESPAÑA	20	DESCUENTO 45%			
+1413	Electro- Stocks Zaragoza, S.L	1458	c/ Isabel de Santo Domingo 25 (P.I El Pilar)    -	50014	ZARAGOZA	ZARAGOZA	ESPAÑA	20	DESCUENTO 56%			
+1341	Elektra Aragón	1341	Carretera Cogullada 8   -	50014	ZARAGOZA	ZARAGOZA	ESPAÑA	20	DESCUENTO 56%			
+1211	Guerin Zaragoza	292	Pol. Molino del Pilar. C/Farenheit 14-16   -	50015	ZARAGOZA	ZARAGOZA	ESPAÑA	20	DESCUENTO 54%			
+1440	Hispanofil Zaragoza	24	Po. Alcalde Caballero. Virgen Buen Acuerdo nav21 -23  -	50014	ZARAGOZA	ZARAGOZA	ESPAÑA	20	DESCUENTO TARIFA 55%			
+1309	Ignacio Menaya Moreno	1309	Av/ Juan Carlos I 9  11 - B	50009	ZARAGOZA	ZARAGOZA	ESPAÑA	20	DESCUENTO 40%			
+1799	JAB Aragón Activa Multisectorial S.L.	1799	C/ Argualas sn P.I. Argualas nave 11    -	50012	ZARAGOZA	ZARAGOZA	ESPAÑA	20	DESCUENTO TARIFA 55%			
+1859	JAB Cinco Villas Activa Multisectorial S.L.	1859	Ind. Valdeferrin C/ 1 Parcela R, 96    -	50600	ZARAGOZA	EJEA	ESPAÑA	20	DESCUENTO TARIFA 55%			
+33	Maelza, S.L.	33	Santander 28   -	50010	ZARAGOZA	ZARAGOZA	ESPAÑA	20	DESCUENTO 54%			
+1837	Novelec Ebro S.L.	1837	C/ Escatron 39-41    -	50014	ZARAGOZA	ZARAGOZA	ESPAÑA	20	DESCUENTO 56%			
+323	Oslo Iluminación, S.A.	323	AV. Puerta Sancho, 29 local    -	50003	ZARAGOZA	ZARAGOZA	ESPAÑA	20	DESCUENTO 45%			
+2744	EUROCLIMA	2744	-			MARRUECOS	ESPAÑA	20	DESCUENTO 55%			
+1582	Porton 6	1582	-				ESPAÑA	20				
+2145	FARHO UK LIMITED	2145	Unit 34 Chancerygate Business Goulds Close    -	MK1 1EQ		Milton Keynes	ESPAÑA	20	Descuento 65%			
+2183	LUIS PINTO	2179	-				ESPAÑA	20	DESCUENTO 60%			
+1943	M Calderero Construcciones SL	1880	-				ESPAÑA	20	DESCUENTO 43%			
+1810	MATERIAL PROMOCIONAL	1810	-				ESPAÑA	20				
+2146	NOVELEC RIAS BAIXAS  SL	2146	-				ESPAÑA	20	DESCUENTO 56%			
+2721	ELISA DEL CASTILLO	2721	-				ESPAÑA	20				
+1662	FARHO USA Corp.	1662	3325 N. W.  70th Avenue    -			Miami- FL 33122	ESTADOS UNIDOS	20				
+1693	Maximus Hvac Sales Inc.	1693	65 Euchid Ave.    -			Massapequa- New York	ESTADOS UNIDOS	20				
+1696	Zipnet Solutions	1696	1513 South Perry St.    -			Montgomery AL 36104	ESTADOS UNIDOS	20				
+1615	Frico, SAS	1615	53 Avenue Carnot- Bat M6.    -	69250		Neuville sur Saône	FRANCIA	20				
+1760	SARL Barrau Pes	1760	33 Rue Pierre Jonain    -	17200		Royan	FRANCIA	20	DESCUENTO 50%			
+1466	H- Technika, Kft	1466	8000 Székesfehérvár    -			Budai út 151	HUNGRIA	20	DESCUENTO 53%			
+1457	South Coast Sales	1457	1 Daughcloyne Court. Dauhcloyne Ind. Estate    -			Wilton. Cork	IRLANDA	20	DESCUENTO 60%			
+1419	EF90, S.r.l.	1419	Via Torre Pernice 13 C    -	18033	Italia	Camporrosso- IMPERIA	ITALIA	20	DESCUENTO 60%			
+3304	NEOS STUDIO SRL	3304	Via dei Macelli 7   -	51100	Italia	Pistoia	ITALIA	20				
+1479	Eleczar SARL	1479	12 Avenue Abou Ali Ben Rahhal V.N.    -			Meknes	MARRUECOS	20	DESCUENTO 54%			
+1894	BLINDMART S DE RL DE CV	1894	FLAVIO ZAVALA 8-8A   -	54090	TLANEPANTLA EDO. DE MEX	SAN JERONIMO TEPETLACALCO	MEXICO	20				
+2273	H.F.C. Limited de Mexico S.A. de C.V.	2273	Porton del Prado 4. Lomas Country    -	52779		Huixquiluican	MEXICO	20	DESCUENTO 52%			
+1856	Sac Texas Inc.	1856	Oriente 172#340 Int 5 Col.Moctezuma 2A Sección Del    -	15530		Venustiano Carranza	MEXICO	20	DESCUENTO 54%			
+1431	Parex Industries Limited	1431	5 Tolich Place,    -			Henderson 0610. Auckland	NUEVA ZELANDA	20				
+1789	Integ, S.A.C	1788	Calle Uno Oeste,of.404,Urbaniz.Corpac,San Isidro 061   -	107*5838	Peru	Lima	PERU	20	DESCUENTO 55%			
+1602	Biuro Techhniczno Handlowe Elmes	1602	12- 205 Bialystok    -		POLONIA	ul. Nowowarszawska 59	POLONIA	20	DESCUENTO 54%			
+1599	MK PHU Jolanta	1599	45- 368 Opole    -		POLONIA	ul. Ozimska 53	POLONIA	20	DESCUENTO 54%			
+1603	New Instal Polonia	1603	42- 500 Bedzin    -		POLONIA	ul. Boleslawa Chobrego 12-18	POLONIA	20	DESCUENTO 54%			
+1600	"P.P.H.U. AVI"" Sp, z.o.o."""	1600	92-103 Lodz    -		POLONIA	ul. Brzezinska 16	POLONIA	20	DESCUENTO 54%			
+1601	Robmex Firma	1601	31-530 Krakow    -		POLONIA	ul Sw Lazarza 13	POLONIA	20	DESCUENTO 54%			
+2769	MPM	2769	Ul Brzozoua 3    -	05-822 	Polonia	Milanowek	POLONIA	20				
+1568	Indextrade Polonia	1568	UI Rozana 26    -			42 290 Blachownia	POLONIA	20				
+1549	Intelilar, Lda	1549	Rua da Escola, 21- cv. Cha- Tavarede    -		PORTUGAL	3080-847 Figueira da Foz	PORTUGAL	30	DESCUENTO 54%			
+1562	Antonio da Costa Carvallo y Ca., Lda.	1562	Rua da Escola, 508    -			4755-407 Pereira- BCL	PORTUGAL	30	DESCUENTO 54%			
+1659	Aspilusa, Lda.	1659	Zona Ind. Casal Marco. Quinta das Rosas Arm. 12    -			2840-13 Aldeia de Paio Pires	PORTUGAL	30	DESCUENTO 54%			
+1988	BIOCASCA, LDA	1988	Quinta dos Pinheiros    -	5400		Chaves	PORTUGAL	30	DESCUENTO 52%			
+1557	Chama y Arte-Comercio Fogoes y Lareiras,	1557	Rua Dr Vale Guimaraes- Sao Benardo    -	3810-248		Aveiro- PORTUGAL	PORTUGAL	30	DESCUENTO 54%			
+1545	Electro Solto Novo	1545	C/ Solto Novo, 343- 173 y 174    -			4730- 343 Vila Verde	PORTUGAL	30	DESCUENTO 54%			
+1581	Particular 1	1581	-				PORTUGAL	30				
+2547	LICO HELENO, LDA	2547	ALAMEDA DA ENCARNAÇAO, 18    -	1800-180		LISBOA	PORTUGAL	30	DESCUENTO 43%			
+1591	MBSolar Energias Renovables, Lda	1591	Rubiaes- Antas    -			4940-682 Paredes de Coura	PORTUGAL	30	DESCUENTO 54%			
+2521	Naturcontraste Loa	2521	Avda. DR. SA Carneiro, 93    -	3700-255		S. J. Madeira	PORTUGAL	30	DESCUENTO 55%			
+1551	Nortenete Sist. de Comunicaçoes, S.A.	1551	Estaçao-CS do Camino Ferro 2ªand   -			4900-563 Viana do Castelo	PORTUGAL	30	DESCUENTO 54%			
+1535	Octavio Jose Carvallo Barreiro	1535	C/ Codeseda, 625    -			4940- Paredes de Coura	PORTUGAL	30	DESCUENTO 54%			
+2013	TIBA COMÉRCIO E INDÚSTIRA	2013	PARQUE PROCLAMA-QUINTA DA AREIA    -	2830-481		BARREIRO	PORTUGAL	30	DESCUENTO 50%			
+3022	TORNEIRAS OFA SA	3022	Rua Helidoro Salgado 370 Aptdo 75    -			4786-909	PORTUGAL	30				
+1881	Devon Eco Energy	1881	Riverside 2, Quay Road, 6   -	TQ12 4PJ 	Devon	Newton Abbot	REINO UNIDO	20				
+1872	Farho UK NO	2145	Units 3&4 Celtic Place Athena Drive    -	DN31 2UE		Grimsby	REINO UNIDO	20	Descuento 65%			
+1493	Lincs Electrical Whol.  Gainsboroug	1493	Unit 5A. Appian Way    -	DN31 2UJ		Grimsby- Lincolnshire	REINO UNIDO	20	DESCUENTO 63%			
+1779	Valenciana de Representaciones	1779	Dumbravei Street, 1 Ap.3    -	610202		Piatra Nemt	RUMANIA	20				
+1432	SC I&C Arro Grup, S.R.L.	1432	Alexandru Vitzu NR17, Sector 5    -			Bucuresti	RUMANIA	20	DESCUENTO 54%			
+1610	Damertur	1610	Colonia 981 Piso 8    -			Montevideo	URUGUAY	20				
+1518	Lincs Jersey	1493	The Alliance Building. Plat Douet Road    -		JERSEY	St. Clement. JE2 6PN		20	DESCUENTO 63%			
+1503	Lincs Grimsby	1493	Units 1, Celtic Place. Athena Drive    -	DN31 2UE	Reino Unido	Grimsby. N.E. Lincolnshire		20	DESCUENTO 63%			
+1646	Climadesign	1646	Calle Piura, 868    -			Miraflores		20	DESCUENTO 60%			
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												
+												

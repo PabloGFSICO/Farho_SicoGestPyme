@@ -1,0 +1,642 @@
+﻿Public Class frmInfcomprasproveedor
+    ' Para usar el sicoform hay que entrar en el codigo del designer del formulario y cambiar
+    ' Inherits System.Windows.Forms.Form
+    ' por
+    ' Inherits SicontrolesWindowsNET.Forms.SICOForm
+
+
+#Region "Declaraciones"
+    Dim peImpr As ePermisosEspeciales
+
+    Private vIndice As Short
+    Dim vCancela_Impresion As Boolean
+    Dim VMes As String
+    Dim vBene As Double = 0
+    Public Vregistro As DataRow
+    '=====================================================
+    Dim vValorMes As New ComboBox
+    Dim vTituloAlmacen As String
+    Dim vSumaCosto As Double = 0
+    Dim vSumaVentas As Double = 0
+
+    Dim vCosto(12)
+    Dim vMesvta As Integer
+
+
+#End Region
+
+
+
+    ' Esta region Se puede omitir si solo se crea un array para cada tipo, ya que se puede coger del formulario
+#Region "Configuracion de controles (Obligatorio para hacer array de controles)"
+    ''    ''' <summary>
+    ''    ''' Configura los eventos y los controles
+    ''    ''' </summary>
+    ''    ''' <remarks></remarks>
+    Private Sub sbConfigurar_ArraysCtrl()
+        'abtnConsulta = New SicontrolesWindowsNET.General.ArrayControles(Of SicontrolesWindowsNET.Boton.SicoBoton)("btnConsulta", Me)
+
+        ''Botones Consulta
+        'For Each btnConsulta As SicontrolesWindowsNET.Boton.SicoBoton In abtnConsulta
+        '    AddHandler btnConsulta.SICOBoton_OnClick, AddressOf Me.btnConsulta_Click
+        'Next
+    End Sub
+
+
+    '    ''' <summary>
+    '    ''' Elimina los manejadores de eventos
+    '    ''' </summary>
+    '    ''' <remarks></remarks>
+    Private Sub sbEliminar_Manejadores_Eventos()
+        'RemoveHandler
+
+        'Botones Consulta
+        ' * Aqui se destruyen los eventos definidos en el Configurar_ArrayCtrl()
+        'For Each btnConsulta As SicontrolesWindowsNET.Boton.SicoBoton In abtnConsulta
+        '    RemoveHandler btnConsulta.SICOBoton_OnClick, AddressOf Me.btnConsulta_Click
+        'Next
+    End Sub
+
+#End Region
+
+
+
+
+
+
+#Region "Botonera"
+
+    Private Sub oBotonera_SICOBoton_OnClick(ByVal sender As Object, ByVal e As System.EventArgs) Handles oBotonera.SICOBoton_OnClick
+
+        Try
+            vIndice = oBotonera.SelectedIndex
+
+            Select Case vIndice
+                Case 0 'Impresora
+                    LP.Pantalla = False
+
+                Case 1 'Pantalla                
+                    LP.Pantalla = True
+
+                Case 2 'Fin
+                    Me.Close()
+                    Exit Sub
+            End Select
+
+            sbLectura()
+
+        Catch ex As Exception
+            sbOnERROR(Name, ex.ToString)
+        End Try
+
+    End Sub
+
+#End Region
+
+
+
+#Region "Formulario"
+
+    Private Sub Me_FormClosing(ByVal sender As Object, ByVal e As System.Windows.Forms.FormClosingEventArgs) Handles Me.FormClosing
+
+        Try
+
+            If Me.WindowState <> FormWindowState.Minimized Then e.Cancel = LP.EstadoCancelarListado
+            sbEliminar_Manejadores_Eventos()
+            sbCerrarTablas(Me)
+        Catch ex As Exception
+            sbOnERROR(Name, ex.ToString)
+        End Try
+
+    End Sub
+
+    Private Sub Me_Load(ByVal sender As Object, ByVal e As System.EventArgs) Handles Me.Load
+
+        Try
+            '---- Hacemos que se usen los arrays de controles ----
+            Me.UsarArrysControles = True
+            Me.InicializarArraysControles()
+            sbConfigurar_ArraysCtrl()
+            '-----------------------------------------------------
+
+            sbInicializacionListado(LP)
+            LP.MuestraCero = True
+
+            If fnAbrirTablas() = False Then vSalir = True : Exit Sub
+
+            Mespase.Items.Add("Todos los Meses") : vValorMes.Items.Add("00")
+
+            If vConfig.SistemaFiscalInternacional = True Then
+                Mespase.Items.Add("Abril") : vValorMes.Items.Add("04")
+                Mespase.Items.Add("Mayo") : vValorMes.Items.Add("05")
+                Mespase.Items.Add("Junio") : vValorMes.Items.Add("06")
+                Mespase.Items.Add("Julio") : vValorMes.Items.Add("07")
+                Mespase.Items.Add("Agosto") : vValorMes.Items.Add("08")
+                Mespase.Items.Add("Septiembre") : vValorMes.Items.Add("09")
+                Mespase.Items.Add("Octubre") : vValorMes.Items.Add("10")
+                Mespase.Items.Add("Noviembre") : vValorMes.Items.Add("11")
+                Mespase.Items.Add("Diciembre") : vValorMes.Items.Add("12")
+                Mespase.Items.Add("Enero") : vValorMes.Items.Add("01")
+                Mespase.Items.Add("Febrero") : vValorMes.Items.Add("02")
+                Mespase.Items.Add("Marzo") : vValorMes.Items.Add("03")
+            Else
+                Mespase.Items.Add("Enero") : vValorMes.Items.Add("01")
+                Mespase.Items.Add("Febrero") : vValorMes.Items.Add("02")
+                Mespase.Items.Add("Marzo") : vValorMes.Items.Add("03")
+                Mespase.Items.Add("Abril") : vValorMes.Items.Add("04")
+                Mespase.Items.Add("Mayo") : vValorMes.Items.Add("05")
+                Mespase.Items.Add("Junio") : vValorMes.Items.Add("06")
+                Mespase.Items.Add("Julio") : vValorMes.Items.Add("07")
+                Mespase.Items.Add("Agosto") : vValorMes.Items.Add("08")
+                Mespase.Items.Add("Septiembre") : vValorMes.Items.Add("09")
+                Mespase.Items.Add("Octubre") : vValorMes.Items.Add("10")
+                Mespase.Items.Add("Noviembre") : vValorMes.Items.Add("11")
+                Mespase.Items.Add("Diciembre") : vValorMes.Items.Add("12")
+            End If
+
+            Mespase.SelectedIndex = 0
+
+        Catch ex As Exception
+            sbOnERROR(Name, ex.ToString)
+        End Try
+
+    End Sub
+
+    Private Sub Me_Shown(ByVal sender As Object, ByVal e As System.EventArgs) Handles Me.Shown
+
+        If vSalir = True Then
+            vSalir = False
+            Me.Close()
+        End If
+
+        Cursor = Cursors.Default
+
+    End Sub
+
+#End Region
+
+
+
+#Region "LP"
+
+    Private Sub LP_FinalListado() Handles LP.FinalListado
+        Mespase.Focus()
+    End Sub
+
+    Private Sub LP_ListadoCancelado() Handles LP.ListadoCancelado
+        vCancela_Impresion = True
+    End Sub
+
+    Private Sub LP_SeleccionarImpresora(ByVal DestinoListado As String) Handles LP.SeleccionarImpresora
+
+        Try
+            If String.IsNullOrEmpty(DestinoListado) Then
+                If fnDialogoSeleccionaImpresora(9, 3) = True Then
+                    LP.Impresora = vIMPRESORA_Seleccionada
+                Else
+                    LP.CancelaListado = True
+                End If
+            End If
+        Catch ex As Exception
+            sbOnERROR(Name, ex.ToString)
+        End Try
+
+    End Sub
+
+#End Region
+
+
+
+    '========================================================================================================
+
+
+
+#Region "Funciones"
+
+    Private Function fnAbrirTablas() As Boolean
+
+        fnAbrirTablas = False
+
+        Try
+
+            fnAbrirTablas = True
+        Catch ex As Exception
+            sbOnERROR(Name, ex.ToString)
+        End Try
+
+    End Function
+
+#End Region
+
+
+
+#Region "Procedimientos"
+
+    Private Sub sbCabecera()
+
+        Application.DoEvents()
+
+        Try
+            If vConfig.LogoInformes <> "" Then
+                If IO.File.Exists(vDirectorio & "\Imagenes\" & vConfig.LogoInformes) = True Then
+                    LP.BmpMembrete = Image.FromFile(vDirectorio & "\Imagenes\" & vConfig.LogoInformes)
+                Else
+                    LP.BmpMembrete = Nothing
+                End If
+            End If
+
+            LP.MargenIzdo = vMargenIzquierdo
+            LP.NumeroCabeceras = 1
+
+            If Mespase.Text <> "Todos los Meses" Then
+                LP.MaximoNumeroColumnas = 3
+                LP.Columnas(0) = 3
+            Else
+                LP.MaximoNumeroColumnas = 15
+                LP.Columnas(0) = 15
+            End If
+
+
+            '---- Cargo los textos ----------------------------
+            LP.Col(0, 0).Cabecera = "Cód."
+            LP.Col(0, 0).Caracteres = 2
+
+            LP.Col(1, 0).Cabecera = "Nombre"
+            LP.Col(1, 0).Caracteres = 60
+
+            If Mespase.Text <> "Todos los Meses" Then
+                LP.Col(2, 0).Cabecera = "Costo"
+                LP.Col(2, 0).Caracteres = 10
+                LP.Col(2, 0).TipoCol = SicoLstNet2013.clsColumnaListado.TipoColumna.Tipo_Numero : LP.Col(2, 0).Decimales = 2
+            Else
+                LP.Col(0, 0).Cabecera = "Código"
+                LP.Col(0, 0).Caracteres = 2
+
+                LP.Col(1, 0).Cabecera = "Nombre"
+                LP.Col(1, 0).Caracteres = 25
+
+                If vConfig.SistemaFiscalInternacional = True Then
+                    LP.Col(2, 0).Cabecera = "Abril"
+                    LP.Col(3, 0).Cabecera = "Mayo"
+                    LP.Col(4, 0).Cabecera = "Junio"
+                    LP.Col(5, 0).Cabecera = "Julio"
+                    LP.Col(6, 0).Cabecera = "Agosto"
+                    LP.Col(7, 0).Cabecera = "Septiembre"
+                    LP.Col(8, 0).Cabecera = "Octubre"
+                    LP.Col(9, 0).Cabecera = "Noviembre"
+                    LP.Col(10, 0).Cabecera = "Diciembre"
+                    LP.Col(11, 0).Cabecera = "Enero"
+                    LP.Col(12, 0).Cabecera = "Febrero"
+                    LP.Col(13, 0).Cabecera = "Marzo"
+                Else
+                    LP.Col(2, 0).Cabecera = "Enero"
+                    LP.Col(3, 0).Cabecera = "Febrero"
+                    LP.Col(4, 0).Cabecera = "Marzo"
+                    LP.Col(5, 0).Cabecera = "Abril"
+                    LP.Col(6, 0).Cabecera = "Mayo"
+                    LP.Col(7, 0).Cabecera = "Junio"
+                    LP.Col(8, 0).Cabecera = "Julio"
+                    LP.Col(9, 0).Cabecera = "Agosto"
+                    LP.Col(10, 0).Cabecera = "Septiembre"
+                    LP.Col(11, 0).Cabecera = "Octubre"
+                    LP.Col(12, 0).Cabecera = "Noviembre"
+                    LP.Col(13, 0).Cabecera = "Diciembre"
+                End If
+
+                LP.Col(2, 0).Caracteres = 12
+                LP.Col(2, 0).TipoCol = SicoLstNet2013.clsColumnaListado.TipoColumna.Tipo_Numero : LP.Col(2, 0).Decimales = 2
+
+                LP.Col(3, 0).Caracteres = 12
+                LP.Col(3, 0).TipoCol = SicoLstNet2013.clsColumnaListado.TipoColumna.Tipo_Numero : LP.Col(3, 0).Decimales = 2
+
+                LP.Col(4, 0).Caracteres = 12
+                LP.Col(4, 0).TipoCol = SicoLstNet2013.clsColumnaListado.TipoColumna.Tipo_Numero : LP.Col(4, 0).Decimales = 2
+
+                LP.Col(5, 0).Caracteres = 12
+                LP.Col(5, 0).TipoCol = SicoLstNet2013.clsColumnaListado.TipoColumna.Tipo_Numero : LP.Col(5, 0).Decimales = 2
+
+                LP.Col(6, 0).Caracteres = 12
+                LP.Col(6, 0).TipoCol = SicoLstNet2013.clsColumnaListado.TipoColumna.Tipo_Numero : LP.Col(6, 0).Decimales = 2
+
+                LP.Col(7, 0).Caracteres = 12
+                LP.Col(7, 0).TipoCol = SicoLstNet2013.clsColumnaListado.TipoColumna.Tipo_Numero : LP.Col(7, 0).Decimales = 2
+
+                LP.Col(8, 0).Caracteres = 12
+                LP.Col(8, 0).TipoCol = SicoLstNet2013.clsColumnaListado.TipoColumna.Tipo_Numero : LP.Col(8, 0).Decimales = 2
+
+                LP.Col(9, 0).Caracteres = 12
+                LP.Col(9, 0).TipoCol = SicoLstNet2013.clsColumnaListado.TipoColumna.Tipo_Numero : LP.Col(9, 0).Decimales = 2
+
+                LP.Col(10, 0).Caracteres = 12
+                LP.Col(10, 0).TipoCol = SicoLstNet2013.clsColumnaListado.TipoColumna.Tipo_Numero : LP.Col(10, 0).Decimales = 2
+
+                LP.Col(11, 0).Caracteres = 12
+                LP.Col(11, 0).TipoCol = SicoLstNet2013.clsColumnaListado.TipoColumna.Tipo_Numero : LP.Col(11, 0).Decimales = 2
+
+                LP.Col(12, 0).Caracteres = 12
+                LP.Col(12, 0).TipoCol = SicoLstNet2013.clsColumnaListado.TipoColumna.Tipo_Numero : LP.Col(12, 0).Decimales = 2
+
+                LP.Col(13, 0).Caracteres = 12
+                LP.Col(13, 0).TipoCol = SicoLstNet2013.clsColumnaListado.TipoColumna.Tipo_Numero : LP.Col(13, 0).Decimales = 2
+
+                LP.Col(14, 0).Cabecera = "Total Año"
+                LP.Col(14, 0).Caracteres = 14
+                LP.Col(14, 0).TipoCol = SicoLstNet2013.clsColumnaListado.TipoColumna.Tipo_Numero : LP.Col(14, 0).Decimales = 2
+
+
+            End If
+            '--------------------------------------------------
+
+            LP.PropiedadesTxtLibre(0, SicoLstNet2013.Listador.TipoLinea.TipoInfo, "Mes......: " & Mespase.Text, "0000000000", "Consolas", "08SNN")
+
+            LP.Titulo = "INFORME COMPRAS MENSUAL PROVEEDORES"
+
+
+
+            LP.ImprimeCabecera(0)
+
+        Catch ex As Exception
+            sbOnERROR(Name, ex.ToString)
+        End Try
+
+    End Sub
+
+    Private Sub sbDetalle()
+
+        Try
+            Application.DoEvents()
+
+            If LP.HojasTotales = 0 Then sbCabecera()
+
+            LP.Col(0, 0).Detalle = lsTablas(iAux1).Lector("Codigo")
+            Vregistro = lsTablas(iVen).LeerRegistro_GetRow(lsTablas(iPro).Tabla_Parseada, "Codigo='" & lsTablas(iAux1).Lector("Codigo") & "'")
+            If IsNothing(Vregistro) = False Then
+                LP.Col(1, 0).Detalle = Vregistro("NombreComercial")
+            Else
+                LP.Col(1, 0).Detalle = "Proveedor no Existe"
+            End If
+
+            LP.Col(2, 0).Detalle = lsTablas(iAux1).Lector("TotCosto")
+            vSumaCosto = vSumaCosto + lsTablas(iAux1).Lector("TotCosto")
+
+            LP.ImprimeDetalle(0)
+
+        Catch ex As Exception
+            sbOnERROR(Name, ex.ToString)
+        End Try
+
+    End Sub
+
+    Private Sub sbDetalle_Meses()
+
+        Try
+            Application.DoEvents()
+
+            If LP.HojasTotales = 0 Then sbCabecera()
+
+            LP.Col(0, 0).Detalle = lsTablas(iAux1).Lector("Codigo")
+            Vregistro = lsTablas(iVen).LeerRegistro_GetRow(lsTablas(iPro).Tabla_Parseada, "Codigo='" & lsTablas(iAux1).Lector("Codigo") & "'")
+            If IsNothing(Vregistro) = False Then
+                LP.Col(1, 0).Detalle = Vregistro("NombreComercial")
+            Else
+                LP.Col(1, 0).Detalle = "Proveedor no Existe"
+            End If
+
+            If vConfig.SistemaFiscalInternacional = True Then
+                LP.Col(2, 0).Detalle = lsTablas(iAux1).Lector("TotCosto04")
+                LP.Col(3, 0).Detalle = lsTablas(iAux1).Lector("TotCosto05")
+                LP.Col(4, 0).Detalle = lsTablas(iAux1).Lector("TotCosto06")
+                LP.Col(5, 0).Detalle = lsTablas(iAux1).Lector("TotCosto07")
+                LP.Col(6, 0).Detalle = lsTablas(iAux1).Lector("TotCosto08")
+                LP.Col(7, 0).Detalle = lsTablas(iAux1).Lector("TotCosto09")
+                LP.Col(8, 0).Detalle = lsTablas(iAux1).Lector("TotCosto10")
+                LP.Col(9, 0).Detalle = lsTablas(iAux1).Lector("TotCosto11")
+                LP.Col(10, 0).Detalle = lsTablas(iAux1).Lector("TotCosto12")
+                LP.Col(11, 0).Detalle = lsTablas(iAux1).Lector("TotCosto01")
+                LP.Col(12, 0).Detalle = lsTablas(iAux1).Lector("TotCosto02")
+                LP.Col(13, 0).Detalle = lsTablas(iAux1).Lector("TotCosto03")
+            Else
+                LP.Col(2, 0).Detalle = lsTablas(iAux1).Lector("TotCosto01")
+                LP.Col(3, 0).Detalle = lsTablas(iAux1).Lector("TotCosto02")
+                LP.Col(4, 0).Detalle = lsTablas(iAux1).Lector("TotCosto03")
+                LP.Col(5, 0).Detalle = lsTablas(iAux1).Lector("TotCosto04")
+                LP.Col(6, 0).Detalle = lsTablas(iAux1).Lector("TotCosto05")
+                LP.Col(7, 0).Detalle = lsTablas(iAux1).Lector("TotCosto06")
+                LP.Col(8, 0).Detalle = lsTablas(iAux1).Lector("TotCosto07")
+                LP.Col(9, 0).Detalle = lsTablas(iAux1).Lector("TotCosto08")
+                LP.Col(10, 0).Detalle = lsTablas(iAux1).Lector("TotCosto09")
+                LP.Col(11, 0).Detalle = lsTablas(iAux1).Lector("TotCosto10")
+                LP.Col(12, 0).Detalle = lsTablas(iAux1).Lector("TotCosto11")
+                LP.Col(13, 0).Detalle = lsTablas(iAux1).Lector("TotCosto12")
+            End If
+
+            vSumaCosto = lsTablas(iAux1).Lector("TotCosto01") + lsTablas(iAux1).Lector("TotCosto02") + lsTablas(iAux1).Lector("TotCosto03") + lsTablas(iAux1).Lector("TotCosto04") + lsTablas(iAux1).Lector("TotCosto05") + lsTablas(iAux1).Lector("TotCosto06") + lsTablas(iAux1).Lector("TotCosto07") + lsTablas(iAux1).Lector("TotCosto08") + lsTablas(iAux1).Lector("TotCosto09") + lsTablas(iAux1).Lector("TotCosto10") + lsTablas(iAux1).Lector("TotCosto11") + lsTablas(iAux1).Lector("TotCosto12")
+            LP.Col(14, 0).Detalle = vSumaCosto
+            LP.ImprimeDetalle(0)
+
+            vMesvta = 0
+            For m As Integer = 1 To 12
+                vMesvta = vMesvta + 1
+                vCosto(vMesvta) = vCosto(vMesvta) + lsTablas(iAux1).Lector(m)
+            Next
+
+        Catch ex As Exception
+            sbOnERROR(Name, ex.ToString)
+        End Try
+
+    End Sub
+
+
+    Private Sub sbLectura()
+        Dim vFiltroVendedor As String = ""
+        Dim vFiltroMes As String = ""
+        Dim vFiltroSuma As String = ""
+        Dim vFiltro As String = ""
+        Dim vFiltroTodosMEses As String = ""
+
+        Try
+            vCancela_Impresion = False
+            LP.CancelaListado = False
+            If Mespase.Text <> "Todos los Meses" Then
+                LP.Apaisado = False
+            Else
+                LP.Apaisado = True
+            End If
+
+            '================================================================================
+            ' Valores para que grabe el fichero log
+            '================================================================================
+            'Dim vEvento As New System.Diagnostics.StackTrace()
+            'LP.GrabarLog = True
+            'LP.ModuloLog = Name
+            'LP.ProcedimientoLog = vEvento.GetFrame(1).GetMethod.Name '"sbLectura"
+            'LP.AccionLog = "Consulta recepciones"
+            'LP.UsuarioLog = vCodOper
+            'LP.PathLog = vDirectorio & "\log"
+
+            sbIniciarValoresLogLOPD(LP, Name, "Informe mensual de compras a proveedores", peImpr.Email)
+            '================================================================================
+
+            LP.IniciarListado(vImpresoraListador.Impresora, vImpresoraListador.PrintableArea, vImpresoraListador.PaperSize)
+
+            If LP.CancelaListado = True Then
+                LP.FinListado()
+                Exit Sub
+            End If
+
+            vSumaCosto = 0 : vSumaVentas = 0
+
+            For i As Short = 0 To 12
+                vCosto(i) = 0
+            Next
+
+
+
+            '=====================================================================================
+            'CREAR EL FILTRO
+            '=====================================================================================
+            ' Mes
+            If Mespase.Text <> "Todos los Meses" Then
+                VMes = vValorMes.Items(Mespase.SelectedIndex)
+                vFiltroMes = "Mes='" & VMes & "'"
+            End If
+            '=====================================================================================
+
+
+
+            vFiltroSuma = "codigo,mes, isnull(sum(costo),0) as TotCosto"
+
+            If Mespase.Text <> "Todos los Meses" Then
+                vFiltro = vFiltroMes
+            End If
+
+            fnAbreTablaAux(iAux1, IcomprasProv, Me.Name)
+            If Mespase.Text <> "Todos los Meses" Then
+                vSQL = "SELECT " & vFiltroSuma & " FROM " & lsTablas(iAux1).Tabla_Parseada & " WHERE " & vFiltro & " Group by codigo,mes ORDER BY codigo,Mes "
+
+                Try
+                    lsTablas(iAux1).Lector_Cargar(vSQL)
+                    If IsNothing(lsTablas(iAux1).Lector) = False Then
+                        Do Until lsTablas(iAux1).Lector.Read = False
+                            sbDetalle()
+                            If vCancela_Impresion = True Then Exit Do
+                        Loop
+                    End If
+                Catch ex As Exception
+                    sbOnERROR(Name, ex.ToString)
+                End Try
+            Else
+                vFiltroTodosMEses = ""
+                For I As Short = 1 To 12
+                    If vFiltroTodosMEses = "" Then
+                        vFiltroTodosMEses = "(select isnull(sum(costo),0) from " & lsTablas(iAux1).Tabla_Parseada & " WHERE Mes='" & I.ToString.PadLeft(2, "0") & "' and codigo=a.codigo) as TotCosto" & I.ToString.PadLeft(2, "0")
+                    Else
+                        vFiltroTodosMEses = vFiltroTodosMEses + ",(select isnull(sum(costo),0) from " & lsTablas(iAux1).Tabla_Parseada & " WHERE Mes='" & I.ToString.PadLeft(2, "0") & "' and codigo=a.codigo) as TotCosto" & I.ToString.PadLeft(2, "0")
+                    End If
+                Next
+
+                vSQL = "SELECT codigo," & vFiltroTodosMEses & " FROM " & lsTablas(iAux1).Tabla_Parseada & " a Group by codigo ORDER BY codigo "
+
+                Try
+                    lsTablas(iAux1).Lector_Cargar(vSQL)
+                    If IsNothing(lsTablas(iAux1).Lector) = False Then
+                        Do Until lsTablas(iAux1).Lector.Read = False
+                            sbDetalle_Meses()
+                            If vCancela_Impresion = True Then Exit Do
+                        Loop
+                    End If
+                Catch ex As Exception
+                    sbOnERROR(Name, ex.ToString)
+                End Try
+            End If
+
+            lsTablas(iAux1).Lector_Cerrar()
+            '=====================================================================================================
+
+            If LP.HojasTotales > 0 Then
+                If Mespase.Text <> "Todos los Meses" Then
+                    LP.Totales.ColumnasTotal = "02"
+                    LP.Totales.Detalle = Format(vSumaCosto)
+                    LP.Totales.ColumnaTexto = 1
+                    LP.Totales.TotTexto = "Total Compras.:"
+                    LP.Totales.AlineaTexto = SicoLstNet2013.clsTotalesListado.AlinearTexto.Tot_Izquierda
+                    LP.Totales.Linea = True
+                    LP.Totales.Fuente = New Font(LP.FuentePantalla, FontStyle.Bold)
+                    LP.Totales.Fuente = New Font(LP.FuentePantalla.Name, LP.FuentePantalla.Size, FontStyle.Bold) 'Cabecera en Negrita                
+                    LP.ImprimeTotal(0)
+                Else
+                    LP.Totales.ColumnasTotal = "02|03|04|05|06|07|08|09|10|11|12|13|14"
+                    Dim vCadenaSuma As String = ""
+                    vSumaCosto = 0
+
+                    If vConfig.SistemaFiscalInternacional = True Then
+                        '---- ABRIR - DICIEMBRE --------------------
+                        For m As Short = 4 To 12
+                            If vCadenaSuma = "" Then
+                                vCadenaSuma = Format(vCosto(m))
+                            Else
+                                vCadenaSuma = vCadenaSuma + "|" + Format(vCosto(m))
+                            End If
+                            vSumaCosto = vSumaCosto + vCosto(m)
+                        Next
+                        '---------------------------------------------
+
+                        '---- ENERO - MARZO --------------------------
+                        For m As Short = 1 To 3
+                            If vCadenaSuma = "" Then
+                                vCadenaSuma = Format(vCosto(m))
+                            Else
+                                vCadenaSuma = vCadenaSuma + "|" + Format(vCosto(m))
+                            End If
+                            vSumaCosto = vSumaCosto + vCosto(m)
+                        Next
+                        '----------------------------------------------
+                    Else
+                        For m As Short = 1 To 12
+                            If vCadenaSuma = "" Then
+                                vCadenaSuma = Format(vCosto(m))
+                            Else
+                                vCadenaSuma = vCadenaSuma + "|" + Format(vCosto(m))
+                            End If
+                            vSumaCosto = vSumaCosto + vCosto(m)
+                        Next
+                    End If
+
+                    LP.Totales.Detalle = vCadenaSuma + "|" + Format(vSumaCosto)
+                    LP.Totales.ColumnaTexto = 1
+
+                    LP.Totales.TotTexto = "Total Compras.:"
+                    LP.Totales.AlineaTexto = SicoLstNet2013.clsTotalesListado.AlinearTexto.Tot_Izquierda
+                    LP.Totales.Linea = True
+                    LP.Totales.Fuente = New Font(LP.FuentePantalla, FontStyle.Bold)
+                    LP.Totales.Fuente = New Font(LP.FuentePantalla.Name, LP.FuentePantalla.Size, FontStyle.Bold) 'Cabecera en Negrita                
+                    LP.ImprimeTotal(0)
+                End If
+            End If
+
+            LP.FinListado()
+
+        Catch ex As Exception
+            sbOnERROR(Name, ex.ToString)
+            LP.ListadoEnCurso = 1
+        End Try
+
+    End Sub
+
+    Private Sub sbMirarPermisosEspeciales()
+        ' Aquí se mira si tiene permisos para hacer F2, F3, F5
+        ' y Si hay que enviar un email al Supervisor cada vez que haga un F2, F3, F5
+
+        peImpr.Email = fnMira_Acceso(eTipoAcceso.Acceso, 14, 47, False)
+
+        ' Pongo el Acceso del Articulo
+        fnMira_Acceso(eTipoAcceso.Acceso, 9, 11)
+
+    End Sub
+
+#End Region
+
+
+
+
+End Class

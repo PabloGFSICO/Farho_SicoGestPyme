@@ -1,0 +1,3 @@
+Nº DE SERIE DEL DIA DE LA AVERIA:
+aassdddcccc = a=año / s=semana / d=dia / c=contador
+2050345cccc
